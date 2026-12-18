@@ -1,0 +1,982 @@
+[
+  {
+    "num": 67,
+    "word": "charge",
+    "ipa": "[tʃardʒ]",
+    "meaning": "n. 主管，掌管  v. 控訴",
+    "hook": "原義「裝載重擔」→ 扛起責任／把罪名加在人身上",
+    "cards": [
+      {
+        "phrase": "charge with",
+        "pos": "v.",
+        "zh": "控告；委以責任",
+        "syn": "accuse of",
+        "emojis": "⚖️👉📋",
+        "caption": "把罪名或重任加到身上",
+        "examples": [
+          {
+            "en": "At the police station he is formally **charged with** murder.",
+            "zh": "在警察局他被正式指控犯有謀殺罪。"
+          },
+          {
+            "en": "The nurse was **charged with** the care of the children.",
+            "zh": "孩子們被託付給保姆照顧。"
+          }
+        ]
+      },
+      {
+        "phrase": "in charge of",
+        "pos": "prep.",
+        "zh": "負責",
+        "syn": "responsible for",
+        "emojis": "🧑‍💼📋✅",
+        "caption": "站在管理職位上負責",
+        "examples": [
+          {
+            "en": "He is the manager **in charge of** sales.",
+            "zh": "他是負責銷售的經理。"
+          }
+        ]
+      },
+      {
+        "phrase": "take charge of",
+        "pos": "v.",
+        "zh": "負起責任",
+        "syn": "take over",
+        "emojis": "🙋‍♂️💼🔑",
+        "caption": "主動接手扛起責任",
+        "examples": [
+          {
+            "en": "He will **take charge of** the job for me during my absence.",
+            "zh": "我不在時工作將由他負責。"
+          }
+        ]
+      },
+      {
+        "phrase": "on the charge of",
+        "pos": "prep.",
+        "zh": "因涉嫌～罪",
+        "syn": "accused of",
+        "emojis": "🚔📄🔒",
+        "caption": "背負罪名遭到逮捕",
+        "examples": [
+          {
+            "en": "He was arrested **on the charge of** robbery.",
+            "zh": "他因涉嫌搶劫而被捕。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "charge off",
+        "zh": "歸因於"
+      },
+      {
+        "en": "be responsible for",
+        "zh": "負責"
+      },
+      {
+        "en": "accuse of",
+        "zh": "控告"
+      },
+      {
+        "en": "answer for",
+        "zh": "對～負責(後果)"
+      }
+    ]
+  },
+  {
+    "num": 68,
+    "word": "chase",
+    "ipa": "[tʃes]",
+    "meaning": "n. 追趕，追擊  vt. 追趕，追逐",
+    "hook": "原指「獵人追趕獵物」→ 追擊敵人、追夢或徒勞",
+    "cards": [
+      {
+        "phrase": "chase (after) rainbows",
+        "pos": "v.",
+        "zh": "作白日夢",
+        "syn": "daydream",
+        "emojis": "🏃🌈💭",
+        "caption": "追著摸不到的彩虹空想",
+        "examples": [
+          {
+            "en": "Stop sitting there **chasing rainbows**. Get out and do some work!",
+            "zh": "別坐著空想了，出去做些事吧。"
+          }
+        ]
+      },
+      {
+        "phrase": "in chase of",
+        "pos": "prep.",
+        "zh": "追逐",
+        "syn": "in pursuit of",
+        "emojis": "🏃💨🎯",
+        "caption": "緊緊跟在後面追擊目標",
+        "examples": [
+          {
+            "en": "We started **in chase of** the enemy.",
+            "zh": "我們開始追擊敵人。"
+          }
+        ]
+      },
+      {
+        "phrase": "a wild goose chase",
+        "pos": "n.",
+        "zh": "徒勞",
+        "syn": "futile search",
+        "emojis": "🏃🪿❌",
+        "caption": "追抓飛走的野雁做白工",
+        "examples": [
+          {
+            "en": "It was **a wild goose chase**.",
+            "zh": "這是白費力氣。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "for nothing",
+        "zh": "白費力氣"
+      },
+      {
+        "en": "in vain",
+        "zh": "徒然"
+      },
+      {
+        "en": "in pursuit of",
+        "zh": "追求，追趕"
+      },
+      {
+        "en": "build castles in the air",
+        "zh": "做白日夢，空中樓閣"
+      }
+    ]
+  },
+  {
+    "num": 69,
+    "word": "choose",
+    "ipa": "[tʃuz]",
+    "meaning": "v. 選擇，選定",
+    "hook": "「挑選並決定」→ 從中選出、隨意選擇或無從選擇",
+    "cards": [
+      {
+        "phrase": "choose out",
+        "pos": "v.",
+        "zh": "選出",
+        "syn": "pick out",
+        "emojis": "🖐️📦✨",
+        "caption": "從一堆裡面挑出來",
+        "examples": [
+          {
+            "en": "You must **choose out** of these.",
+            "zh": "你必須從中做出選擇。"
+          }
+        ]
+      },
+      {
+        "phrase": "as you choose",
+        "pos": "adv.",
+        "zh": "隨你便；任君選擇",
+        "syn": "as you wish",
+        "emojis": "🤷‍♂️🛣️👍",
+        "caption": "照你自己的心意決定",
+        "examples": [
+          {
+            "en": "You my do **as you choose**.",
+            "zh": "你喜歡怎麼做就怎麼做。"
+          }
+        ]
+      },
+      {
+        "phrase": "pick and choose",
+        "pos": "v.",
+        "zh": "挑三揀四",
+        "syn": "be choosy",
+        "emojis": "🧐🔍🍎",
+        "caption": "左挑右選拿不定主意",
+        "examples": [
+          {
+            "en": "I'm never the one to **pick and choose**.",
+            "zh": "我向來不是個愛挑三揀四的人。"
+          }
+        ]
+      },
+      {
+        "phrase": "cannot choose but",
+        "pos": "adv.",
+        "zh": "不得不；必須",
+        "syn": "have to",
+        "emojis": "🚫🔀📌",
+        "caption": "沒有別的選項只能照做",
+        "examples": [
+          {
+            "en": "He **cannot choose but** to stay on.",
+            "zh": "他不得不待下去。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "help oneself",
+        "zh": "隨意（取食）"
+      },
+      {
+        "en": "mark out",
+        "zh": "選出，明確標示"
+      },
+      {
+        "en": "cannot help doing",
+        "zh": "不得不，禁不住"
+      },
+      {
+        "en": "make free with",
+        "zh": "任意使用"
+      }
+    ]
+  },
+  {
+    "num": 70,
+    "word": "clear",
+    "ipa": "[klɪr]",
+    "meaning": "adj. 清晰的，清澈的  v. 掃除，清除",
+    "hook": "原義「明亮無遮蔽」→ 把障礙掃光、散開或弄明白",
+    "cards": [
+      {
+        "phrase": "clear away",
+        "pos": "v.",
+        "zh": "收拾，清除",
+        "syn": "remove",
+        "emojis": "🧹🗑️✨",
+        "caption": "把垃圾雜物全掃走",
+        "examples": [
+          {
+            "en": "Our job is to **clear away** the rubbish.",
+            "zh": "我們的工作是清除這些垃圾。"
+          }
+        ]
+      },
+      {
+        "phrase": "clear off",
+        "pos": "v.",
+        "zh": "散開，過去；滾開",
+        "syn": "disperse",
+        "emojis": "🌧️➡️☀️",
+        "caption": "烏雲散開或叫人快走開",
+        "examples": [
+          {
+            "en": "I hope the rain will soon **clear off**.",
+            "zh": "我希望雨快點停下來。"
+          },
+          {
+            "en": "You've no right to be here. **Clear off**!",
+            "zh": "你無權在這裡。走開！"
+          }
+        ]
+      },
+      {
+        "phrase": "clear up",
+        "pos": "v.",
+        "zh": "清理；查清，弄明白",
+        "syn": "tidy / clarify",
+        "emojis": "🧽🔍💡",
+        "caption": "徹底整理乾淨或查明真相",
+        "examples": [
+          {
+            "en": "She told her son to **clear up** the mess he has made.",
+            "zh": "她要兒子清理好他弄得亂七八糟的東西。"
+          },
+          {
+            "en": "The police hope to **clear** the matter **up** quickly.",
+            "zh": "警察希望迅速查清這件事情。"
+          }
+        ]
+      },
+      {
+        "phrase": "clear out",
+        "pos": "v.",
+        "zh": "清除；離開",
+        "syn": "empty / leave",
+        "emojis": "📤🔥🚢",
+        "caption": "掏空清乾淨或啟航離開",
+        "examples": [
+          {
+            "en": "**Clear out** yesterday's cinders before you make the fire.",
+            "zh": "生火前先把昨天的爐渣清除乾淨。【cinder ['sɪndɚ] n. 煤渣，灰燼】"
+          },
+          {
+            "en": "The ship **cleared out** at midnight.",
+            "zh": "那條船是在午夜起航的。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "get clear of",
+        "zh": "脫離，擺脫"
+      },
+      {
+        "en": "tidy up",
+        "zh": "收拾，整理"
+      },
+      {
+        "en": "go away",
+        "zh": "走開"
+      },
+      {
+        "en": "get rid of",
+        "zh": "擺脫"
+      }
+    ]
+  },
+  {
+    "num": 71,
+    "word": "cold",
+    "ipa": "[kod]",
+    "meaning": "n. 寒冷，感冒  adj. 寒冷的",
+    "hook": "「低溫冰冷」引申為情緒退縮、無情冷漠或身體受寒",
+    "cards": [
+      {
+        "phrase": "blow hot and cold",
+        "pos": "v.",
+        "zh": "反覆改變意思；三心二意",
+        "syn": "vacillate",
+        "emojis": "🔥❄️🔄",
+        "caption": "一下吹熱一下吹冷超反覆",
+        "examples": [
+          {
+            "en": "They **blow hot and cold** just as you do.",
+            "zh": "他們也像你一樣三心二意的。"
+          }
+        ]
+      },
+      {
+        "phrase": "get cold feet",
+        "pos": "v.",
+        "zh": "【口】沮喪，害怕",
+        "syn": "lose nerve",
+        "emojis": "🦶🧊😰",
+        "caption": "緊張到腳底發涼不敢上",
+        "examples": [
+          {
+            "en": "Some people always **get cold feeted** when they take a test.",
+            "zh": "有些人當他們去考試的時候，總是感到害怕。"
+          }
+        ]
+      },
+      {
+        "phrase": "be left out in the cold",
+        "pos": "v.",
+        "zh": "受冷落",
+        "syn": "be ignored",
+        "emojis": "🧍❄️🚪",
+        "caption": "被關在門外吹冷風受冷落",
+        "examples": [
+          {
+            "en": "Why am I always **left out in the cold**?",
+            "zh": "我為什麼總是受到冷落？"
+          }
+        ]
+      },
+      {
+        "phrase": "catch cold",
+        "pos": "v.",
+        "zh": "傷風，感冒",
+        "syn": "catch a chill",
+        "emojis": "🌬️🤧🤒",
+        "caption": "吹到冷風受寒打噴嚏感冒",
+        "examples": [
+          {
+            "en": "You'll **catch cold** if you don't put on more clothes.",
+            "zh": "你不多穿點衣服會感冒的。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "stone cold",
+        "zh": "冷冰冰的"
+      },
+      {
+        "en": "cold shoulder",
+        "zh": "冷落，冷漠待人"
+      },
+      {
+        "en": "look blue",
+        "zh": "沮喪"
+      },
+      {
+        "en": "worry about",
+        "zh": "擔心，害怕"
+      }
+    ]
+  },
+  {
+    "num": 72,
+    "word": "color",
+    "ipa": "['kʌlɚ]",
+    "meaning": "n. 顏色，臉色",
+    "hook": "「色彩與旗幟」→ 臉色變化、身體氣色、凱旋或染色曲解",
+    "cards": [
+      {
+        "phrase": "change color",
+        "pos": "v.",
+        "zh": "臉色變青或變紅",
+        "syn": "blush / pale",
+        "emojis": "😳🎨🎭",
+        "caption": "情緒激動臉部突然變色",
+        "examples": [
+          {
+            "en": "I watched his face **changing color** as he heard the news.",
+            "zh": "我看見他聽到這個消息時，臉色一下子變了。"
+          }
+        ]
+      },
+      {
+        "phrase": "off-color",
+        "pos": "adj.",
+        "zh": "氣色不好",
+        "syn": "unwell",
+        "emojis": "🤢🤒🪫",
+        "caption": "臉色失去光彩身體微恙",
+        "examples": [
+          {
+            "en": "I'm **off-color** today.",
+            "zh": "今天我感到不舒服。"
+          }
+        ]
+      },
+      {
+        "phrase": "come off with flying colors",
+        "pos": "v.",
+        "zh": "凱旋；大功告成",
+        "syn": "succeed",
+        "emojis": "🚩🏆🎉",
+        "caption": "旗幟高高飄揚凱旋成功",
+        "examples": [
+          {
+            "en": "John **comes off with flying colors** in any effort he made.",
+            "zh": "約翰所做的任何努力都極為成功。"
+          }
+        ]
+      },
+      {
+        "phrase": "give a false color to",
+        "pos": "v.",
+        "zh": "曲解原意；歪曲形像",
+        "syn": "distort",
+        "emojis": "🖌️📰🤥",
+        "caption": "塗上假色彩歪曲事實",
+        "examples": [
+          {
+            "en": "Newspapers often **give a false color to** the news they report.",
+            "zh": "報紙經常曲解其所報導的新聞。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "change one's countenance",
+        "zh": "變臉色"
+      },
+      {
+        "en": "make free with",
+        "zh": "擅用，曲解"
+      },
+      {
+        "en": "with flying colors",
+        "zh": "出色地，成功地"
+      },
+      {
+        "en": "under the weather",
+        "zh": "不舒服；悶悶不樂"
+      }
+    ]
+  },
+  {
+    "num": 73,
+    "word": "come",
+    "ipa": "[kʌm]",
+    "meaning": "vi. 來臨，到達，開始",
+    "hook": "核心動作「朝著這裡移動到達」→ 產生、發生或偶然遇見",
+    "cards": [
+      {
+        "phrase": "come into being",
+        "pos": "v.",
+        "zh": "形成，產生",
+        "syn": "emerge",
+        "emojis": "🌱➡️🌍",
+        "caption": "從無到有走進存在之中",
+        "examples": [
+          {
+            "en": "When did the world **come into being**?",
+            "zh": "世界是什麼時候形成的？"
+          }
+        ]
+      },
+      {
+        "phrase": "come across",
+        "pos": "v.",
+        "zh": "偶然發現，遇到",
+        "syn": "run into",
+        "emojis": "🚶‍♂️💥👋",
+        "caption": "走過對面剛好撞見熟人",
+        "examples": [
+          {
+            "en": "We've just **came across** an old friend we haven't seen for ages.",
+            "zh": "我們剛碰到了一位多年不見的老朋友。"
+          }
+        ]
+      },
+      {
+        "phrase": "come about",
+        "pos": "v.",
+        "zh": "發生",
+        "syn": "happen",
+        "emojis": "🔄⚡❓",
+        "caption": "事情轉了過來就發生了",
+        "examples": [
+          {
+            "en": "How did all this **come about**?",
+            "zh": "這一切是如何發生的？"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "shape up",
+        "zh": "形成，成型"
+      },
+      {
+        "en": "take place",
+        "zh": "發生"
+      },
+      {
+        "en": "run across",
+        "zh": "偶然發現；遇到"
+      },
+      {
+        "en": "live through",
+        "zh": "經歷過"
+      }
+    ]
+  },
+  {
+    "num": 74,
+    "word": "come",
+    "ipa": "[kʌm]",
+    "meaning": "vi. 來臨，到達，開始",
+    "hook": "「移動接近並完成」→ 來訪恢復、熬過難關或突然出現",
+    "cards": [
+      {
+        "phrase": "come around",
+        "pos": "v.",
+        "zh": "訪問；恢復健康",
+        "syn": "visit / recover",
+        "emojis": "🚶🏠🩺",
+        "caption": "繞過來探望或恢復清醒",
+        "examples": [
+          {
+            "en": "Won't you **come around** and see me some time?",
+            "zh": "你是不是抽時間來看看我？"
+          },
+          {
+            "en": "This patient will **come around** very soon.",
+            "zh": "這位病人很快即可痊癒。"
+          }
+        ]
+      },
+      {
+        "phrase": "come in for",
+        "pos": "v.",
+        "zh": "接受",
+        "syn": "receive",
+        "emojis": "🚪🤲🌾",
+        "caption": "走進門來直接領受成果",
+        "examples": [
+          {
+            "en": "Others toiled and you just **came in for** their harvest.",
+            "zh": "別人辛苦勞作，你們卻坐享其成。"
+          }
+        ]
+      },
+      {
+        "phrase": "come through",
+        "pos": "v.",
+        "zh": "經歷（災難、危險）",
+        "syn": "survive",
+        "emojis": "🌪️🏃🏁",
+        "caption": "穿過重重考驗平安出來",
+        "examples": [
+          {
+            "en": "He has **came through** two world wars.",
+            "zh": "他經歷了兩次世界大戰。"
+          }
+        ]
+      },
+      {
+        "phrase": "come up",
+        "pos": "v.",
+        "zh": "發生；出現",
+        "syn": "arise",
+        "emojis": "⬆️💡❗",
+        "caption": "從底下浮上來突然出現",
+        "examples": [
+          {
+            "en": "I expect something to **come up** soon.",
+            "zh": "我預料不久就會發生什麼事。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "pay a call on (sb.)",
+        "zh": "訪問(某人)"
+      },
+      {
+        "en": "recover from",
+        "zh": "恢復"
+      },
+      {
+        "en": "go through",
+        "zh": "經歷"
+      },
+      {
+        "en": "take place",
+        "zh": "發生"
+      }
+    ]
+  },
+  {
+    "num": 75,
+    "word": "close",
+    "ipa": "[kloz]",
+    "meaning": "n.&v. 關，關閉，結束",
+    "hook": "「把門關上、距離拉近」→ 倒閉拒絕、緊密團結或接近結束",
+    "cards": [
+      {
+        "phrase": "close its doors",
+        "pos": "v.",
+        "zh": "倒閉，破產",
+        "syn": "go bankrupt",
+        "emojis": "🏪🔒📉",
+        "caption": "大門永遠關上店家倒閉",
+        "examples": [
+          {
+            "en": "Business was so bad that the store had to **close its doors**.",
+            "zh": "生意很不景氣，該店只好倒閉。"
+          }
+        ]
+      },
+      {
+        "phrase": "close the door on",
+        "pos": "v.",
+        "zh": "拒之門外，斷絕希望",
+        "syn": "reject",
+        "emojis": "🚪✋🚫",
+        "caption": "把門關上不給對方機會",
+        "examples": [
+          {
+            "en": "We should not **close the door on** a hard working person.",
+            "zh": "我們不應該將辛勤工作的人拒之門外。"
+          }
+        ]
+      },
+      {
+        "phrase": "close ranks",
+        "pos": "v.",
+        "zh": "團結",
+        "syn": "unite",
+        "emojis": "🧑‍🤝‍🧑🛡️💪",
+        "caption": "隊伍靠攏站緊一致對外",
+        "examples": [
+          {
+            "en": "If they're criticized, they tend to **close ranks**.",
+            "zh": "要是遭到批評，他們便會團結一致對外。"
+          }
+        ]
+      },
+      {
+        "phrase": "come/bring to a close",
+        "pos": "v.",
+        "zh": "結束，用完",
+        "syn": "end",
+        "emojis": "📖🔚🎬",
+        "caption": "走到終點順利畫下句點",
+        "examples": [
+          {
+            "en": "The conference will **come to a close** this afternoon.",
+            "zh": "今天下午會議閉幕。"
+          },
+          {
+            "en": "Let's **bring** this chapter **to a close**.",
+            "zh": "讓我們結束這一章吧！"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "close upon",
+        "zh": "差不多，接近"
+      },
+      {
+        "en": "hang/hold together",
+        "zh": "團結一致"
+      },
+      {
+        "en": "close down",
+        "zh": "關門，停業"
+      },
+      {
+        "en": "close in",
+        "zh": "接近，包圍"
+      }
+    ]
+  },
+  {
+    "num": 76,
+    "word": "command",
+    "ipa": "[kə'mænd]",
+    "meaning": "n. 命令  v. 命令，指揮，支配",
+    "hook": "com(全)+mand(手)＝掌握在手→指揮、自制與精通",
+    "cards": [
+      {
+        "phrase": "have a good command of",
+        "pos": "v.",
+        "zh": "精通，擅長",
+        "syn": "master",
+        "emojis": "🧠🗣️🏆",
+        "caption": "語言掌握得心應手很精通",
+        "examples": [
+          {
+            "en": "Does he **have a good command of** English?",
+            "zh": "他精通英語嗎？"
+          }
+        ]
+      },
+      {
+        "phrase": "at command",
+        "pos": "adj.",
+        "zh": "可使用的",
+        "syn": "available",
+        "emojis": "🧰✋⚡",
+        "caption": "隨時聽候調遣立刻可用",
+        "examples": [
+          {
+            "en": "He has a great number of English idioms **at command**.",
+            "zh": "他懂得大量的英語慣用語。"
+          }
+        ]
+      },
+      {
+        "phrase": "command oneself",
+        "pos": "v.",
+        "zh": "自制",
+        "syn": "control oneself",
+        "emojis": "🧘‍♂️🛡️💭",
+        "caption": "管住自己情緒不失控",
+        "examples": [
+          {
+            "en": "No who cannot **command himself** shall not command others.",
+            "zh": "正人先正己。"
+          }
+        ]
+      },
+      {
+        "phrase": "under (the) command of",
+        "pos": "adj.",
+        "zh": "在～指揮下",
+        "syn": "led by",
+        "emojis": "🎖️👇🪖",
+        "caption": "聽從將軍號令受其指揮",
+        "examples": [
+          {
+            "en": "The army is **under the command of** General Smith.",
+            "zh": "這支軍隊由史密斯將軍指揮。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "be at sb's command",
+        "zh": "聽命於(某人)"
+      },
+      {
+        "en": "be good at",
+        "zh": "擅長於～"
+      },
+      {
+        "en": "take command of",
+        "zh": "指揮，統率"
+      },
+      {
+        "en": "be well up in",
+        "zh": "精通"
+      }
+    ]
+  },
+  {
+    "num": 77,
+    "word": "common",
+    "ipa": "['kamən]",
+    "meaning": "adj. 共同的，普通的  n. 普通，共通",
+    "hook": "com(共)+mun(義務)＝大眾共有→共通、常識或粗俗",
+    "cards": [
+      {
+        "phrase": "(as) common as muck",
+        "pos": "adj.",
+        "zh": "沒教養的",
+        "syn": "vulgar",
+        "emojis": "💩🗣️😒",
+        "caption": "像泥土一樣低俗沒教養",
+        "examples": [
+          {
+            "en": "When she starts talking you'll realize that she's **as common as muck**.",
+            "zh": "她一開口，你就會明白這人缺乏教養。"
+          }
+        ]
+      },
+      {
+        "phrase": "common touch",
+        "pos": "n.",
+        "zh": "平易近人的特性",
+        "syn": "approachability",
+        "emojis": "🤝😊👥",
+        "caption": "能與一般大眾打成一片",
+        "examples": [
+          {
+            "en": "A politician should have the **common touch**.",
+            "zh": "政治家要有平易近人的美德。"
+          }
+        ]
+      },
+      {
+        "phrase": "in common (with)",
+        "pos": "prep.",
+        "zh": "與～有共同點",
+        "syn": "shared with",
+        "emojis": "🧩🤝🧩",
+        "caption": "兩人交集擁有很多共同點",
+        "examples": [
+          {
+            "en": "I have a lot **in common with** Paul.",
+            "zh": "我和保羅有許多共同點。"
+          }
+        ]
+      },
+      {
+        "phrase": "common sense",
+        "pos": "n.",
+        "zh": "常識",
+        "syn": "good judgment",
+        "emojis": "💡🧠✅",
+        "caption": "人人都懂的基本生活常識",
+        "examples": [
+          {
+            "en": "**Common sense** is worth more than dead learning.",
+            "zh": "常識比死學問更重要。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "play down to",
+        "zh": "擺出一幅平易近人的姿態"
+      },
+      {
+        "en": "out of the common",
+        "zh": "不平常的；非凡的"
+      },
+      {
+        "en": "be similar to",
+        "zh": "類似"
+      },
+      {
+        "en": "ill-bred",
+        "zh": "沒教養的"
+      }
+    ]
+  },
+  {
+    "num": 78,
+    "word": "company",
+    "ipa": "['kʌmpənɪ]",
+    "meaning": "n. 公司，陪伴",
+    "hook": "com(共)+pan(麵包)＝一起吃飯→陪伴、同伴與分離",
+    "cards": [
+      {
+        "phrase": "in the company of",
+        "pos": "prep.",
+        "zh": "在～陪同下",
+        "syn": "accompanied by",
+        "emojis": "🚶‍♂️🤝🎖️",
+        "caption": "有重要人物在旁一同陪同",
+        "examples": [
+          {
+            "en": "He reviewed a guard of honor **in the company of** the President.",
+            "zh": "他在總統的陪同下檢閱了儀仗隊。"
+          }
+        ]
+      },
+      {
+        "phrase": "part company",
+        "pos": "v.",
+        "zh": "分離，別離",
+        "syn": "split up",
+        "emojis": "🚶⬅️➡️🚶‍♀️",
+        "caption": "意見分歧各走各的分道揚鑣",
+        "examples": [
+          {
+            "en": "On that question, I'm afraid I'll **part company** with you.",
+            "zh": "在那個問題上，恐怕我和你有分歧。"
+          }
+        ]
+      },
+      {
+        "phrase": "for company",
+        "pos": "adv.",
+        "zh": "陪伴",
+        "syn": "as a companion",
+        "emojis": "👫🚉💬",
+        "caption": "一路作伴陪你走到車站",
+        "examples": [
+          {
+            "en": "I'll go with you as far as the station **for company**.",
+            "zh": "我會陪伴你一直到車站。"
+          }
+        ]
+      },
+      {
+        "phrase": "present company excepted",
+        "pos": "adv.",
+        "zh": "在場者除外",
+        "syn": "excluding those here",
+        "emojis": "👥🙋‍♀️🚫",
+        "caption": "吐槽別人但在場各位除外",
+        "examples": [
+          {
+            "en": "I think most people are politically naive, **present company excepted** of course.",
+            "zh": "我以為大多數人在政治上是幼稚的，當然不包括在座各位。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "in company (with)",
+        "zh": "一起，一同"
+      }
+    ]
+  }
+]

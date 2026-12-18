@@ -1,0 +1,968 @@
+[
+  {
+    "num": 111,
+    "word": "fight",
+    "ipa": "[faɪt]",
+    "meaning": "v. 打仗",
+    "hook": "揮拳交鋒到底→對抗/肉搏/擊退/壓制",
+    "cards": [
+      {
+        "phrase": "fight against",
+        "pos": "v.",
+        "zh": "對抗",
+        "syn": "oppose",
+        "emojis": "⚔️🛡️💥",
+        "caption": "雙方迎面相抗＝對抗",
+        "examples": [
+          {
+            "en": "The two countries were leagued together to **fight against** another country.",
+            "zh": "這兩個國家結成同盟國來對付另一個國家。"
+          }
+        ]
+      },
+      {
+        "phrase": "fight it out",
+        "pos": "v.",
+        "zh": "一決雌雄，徹底解決",
+        "syn": "settle",
+        "emojis": "🥊🔥🏁",
+        "caption": "打到分出勝負＝一決雌雄",
+        "examples": [
+          {
+            "en": "He set his teeth and prepared to **fight it out**.",
+            "zh": "他咬緊牙關準備決一死戰。【set one's teeth v. 咬緊牙關】"
+          }
+        ]
+      },
+      {
+        "phrase": "fight down",
+        "pos": "v.",
+        "zh": "努力抑制，克服",
+        "syn": "suppress",
+        "emojis": "😰👊⬇️",
+        "caption": "把焦躁壓下去＝努力抑制",
+        "examples": [
+          {
+            "en": "He tried to **fight down** his anxiety.",
+            "zh": "他努力克制他的焦慮。"
+          }
+        ]
+      },
+      {
+        "phrase": "fight off",
+        "pos": "v.",
+        "zh": "擊退，克服",
+        "syn": "repel",
+        "emojis": "🛡️💥🏃",
+        "caption": "把來犯者打退＝擊退",
+        "examples": [
+          {
+            "en": "They were determined to be united as one and **fight off** the invaders.",
+            "zh": "他們決心團結一致，打敗侵略者。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "fight hand to hand",
+        "zh": "交手戰，肉搏"
+      },
+      {
+        "en": "hold back",
+        "zh": "克制"
+      },
+      {
+        "en": "do or die",
+        "zh": "決一死戰，盡力而為"
+      },
+      {
+        "en": "beat back",
+        "zh": "擊退"
+      }
+    ]
+  },
+  {
+    "num": 112,
+    "word": "fill",
+    "ipa": "[fɪl]",
+    "meaning": "v. 填充",
+    "hook": "空間倒滿填進去→填表/加滿/擠滿街道",
+    "cards": [
+      {
+        "phrase": "fill in",
+        "pos": "v.",
+        "zh": "填充",
+        "syn": "complete",
+        "emojis": "📝✏️📄",
+        "caption": "空欄填進文字＝填充",
+        "examples": [
+          {
+            "en": "First make an outline and then **fill in** the content.",
+            "zh": "先擬好大綱，再填上內容。"
+          }
+        ]
+      },
+      {
+        "phrase": "fill out",
+        "pos": "v.",
+        "zh": "填寫",
+        "syn": "complete",
+        "emojis": "📋🖊️✅",
+        "caption": "把表格整張寫滿＝填寫",
+        "examples": [
+          {
+            "en": "It took me quite a while to **fill out** the questionnaire.",
+            "zh": "填寫那份問卷花了我好長一段時間。【questionnaire [ˌkwɛstʃənˈɛr] n. 調查表】"
+          }
+        ]
+      },
+      {
+        "phrase": "fill up",
+        "pos": "v.",
+        "zh": "填補；裝滿；淤積",
+        "syn": "pack",
+        "emojis": "⛽🚗💯",
+        "caption": "從底一路裝到滿＝裝滿",
+        "examples": [
+          {
+            "en": "**Fill up** the tank, please! My car is running out of petrol.",
+            "zh": "請把油箱加滿，我的車沒油了。【run out of v. 用完】"
+          },
+          {
+            "en": "Towards evening, peddlers selling various fancy goods would **fill up** the street.",
+            "zh": "傍晚的時候，兜售各種別緻小工藝品的小販常會充滿了街道。【peddler [ˈpɛdlɚ] n. 小販】"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "make out",
+        "zh": "填寫"
+      },
+      {
+        "en": "top up",
+        "zh": "加滿"
+      },
+      {
+        "en": "tie up",
+        "zh": "綁牢，阻塞"
+      },
+      {
+        "en": "block up",
+        "zh": "阻礙，封鎖"
+      }
+    ]
+  },
+  {
+    "num": 113,
+    "word": "fire",
+    "ipa": "[ˈfaɪr]",
+    "meaning": "v. 射擊；點火",
+    "hook": "火光與子彈噴發→點火生氣/連珠發射",
+    "cards": [
+      {
+        "phrase": "fire away",
+        "pos": "v.",
+        "zh": "不停地射擊；連珠炮般地接下去(特指談話或提問)",
+        "syn": "rattle on",
+        "emojis": "🗣️💥🔫",
+        "caption": "像機槍連發不停＝連珠炮說",
+        "examples": [
+          {
+            "en": "It is useless to **fire away** with such trivial details.",
+            "zh": "喋喋不休地談這些瑣碎的細節是無用的。"
+          }
+        ]
+      },
+      {
+        "phrase": "fire up",
+        "pos": "v.",
+        "zh": "生火；突然發怒",
+        "syn": "ignite",
+        "emojis": "🔥🪵😡",
+        "caption": "點燃爐火也點怒火＝生火發怒",
+        "examples": [
+          {
+            "en": "It's cold. We'd better **fire up** the stove.",
+            "zh": "天氣太冷了，我們最好把爐火生起來。"
+          },
+          {
+            "en": "I don't see why you need **fire up** when I admire his riding.",
+            "zh": "我不明白我稱讚他的騎術，你幹嘛要發火。"
+          }
+        ]
+      },
+      {
+        "phrase": "fire off",
+        "pos": "v.",
+        "zh": "發射；提問",
+        "syn": "launch",
+        "emojis": "🚀❓🎤",
+        "caption": "子彈或問題射出＝發射/提問",
+        "examples": [
+          {
+            "en": "They will **fire off** a signal flare.",
+            "zh": "他們將發射一顆信號彈。"
+          },
+          {
+            "en": "You will have opportunity to **fire off** questions at the end of the lecture.",
+            "zh": "演講結束後，你們將有機會提問。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "in succession",
+        "zh": "接連地"
+      },
+      {
+        "en": "bring up (a question)",
+        "zh": "提問"
+      },
+      {
+        "en": "flare up",
+        "zh": "動怒"
+      },
+      {
+        "en": "make a fire",
+        "zh": "生火"
+      }
+    ]
+  },
+  {
+    "num": 114,
+    "word": "first",
+    "ipa": "[fɜst]",
+    "meaning": "adv. 首先  n. 第一",
+    "hook": "排在最前頭的位置→首要、自始至終、遲早",
+    "cards": [
+      {
+        "phrase": "first of all",
+        "pos": "adv.",
+        "zh": "首先，第一",
+        "syn": "initially",
+        "emojis": "1️⃣☝️📋",
+        "caption": "全部之中排第一＝首先",
+        "examples": [
+          {
+            "en": "We should **first of all** try to induce the young people's study interest and initiative.",
+            "zh": "我們首先要啟發學生的學習興趣和主動性。"
+          }
+        ]
+      },
+      {
+        "phrase": "first and foremost",
+        "pos": "adv.",
+        "zh": "首先，第一",
+        "syn": "primarily",
+        "emojis": "🥇✍️📖",
+        "caption": "最前面又最重要＝首要地",
+        "examples": [
+          {
+            "en": "He's written many different kinds of things, but he's **first and foremost** a novelist.",
+            "zh": "他寫了很多不同種類的東西，但他首先是一位最出色的小說家。"
+          }
+        ]
+      },
+      {
+        "phrase": "first and last",
+        "pos": "adv.",
+        "zh": "總之；主要地；始終；完全",
+        "syn": "altogether",
+        "emojis": "🔄🎨💯",
+        "caption": "從頭到尾貫穿＝總之/始終",
+        "examples": [
+          {
+            "en": "**First and last**, it is important to know oneself.",
+            "zh": "總而言之，人貴有自知之明。"
+          },
+          {
+            "en": "He is an artist **first and last**.",
+            "zh": "他是個純粹的藝術家。"
+          }
+        ]
+      },
+      {
+        "phrase": "first or last",
+        "pos": "adv.",
+        "zh": "遲早",
+        "syn": "sooner or later",
+        "emojis": "⏳🎯✅",
+        "caption": "不是早就是晚＝遲早",
+        "examples": [
+          {
+            "en": "We will achieve our objective **first or last**.",
+            "zh": "我們早晚會達到目的。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "above all",
+        "zh": "首要地"
+      },
+      {
+        "en": "all along",
+        "zh": "自始自終"
+      },
+      {
+        "en": "first midst and last",
+        "zh": "始終"
+      },
+      {
+        "en": "sooner or later",
+        "zh": "遲早"
+      }
+    ]
+  },
+  {
+    "num": 115,
+    "word": "fish",
+    "ipa": "[fɪʃ]",
+    "meaning": "n. 魚  v. 釣魚；摸索尋找",
+    "hook": "撒網伸手水裡撈→摸索尋找/掏出/渾水摸魚",
+    "cards": [
+      {
+        "phrase": "fish for",
+        "pos": "v.",
+        "zh": "摸索尋找",
+        "syn": "seek",
+        "emojis": "🎣🔍🏛️",
+        "caption": "下鉤探尋獵物＝摸索尋找",
+        "examples": [
+          {
+            "en": "He tried hard to **fish for** political capital.",
+            "zh": "他拼命撈取政治資本。"
+          }
+        ]
+      },
+      {
+        "phrase": "fish out",
+        "pos": "v.",
+        "zh": "撈出；摸索出；掏出",
+        "syn": "pull out",
+        "emojis": "🤏👖💵",
+        "caption": "像撈魚般掏出來＝撈出/掏出",
+        "examples": [
+          {
+            "en": "Just like trying to **fish out** the moon from the bottom of the sea, it is impossible to invite him to take up an official post.",
+            "zh": "想請他上任，就如同海底撈月一般不可能。"
+          },
+          {
+            "en": "He dove into his pocket and **fish out** ten dollars.",
+            "zh": "他突然把手伸進衣袋，掏出10塊錢來。"
+          }
+        ]
+      },
+      {
+        "phrase": "fish in troubled waters",
+        "pos": "v.",
+        "zh": "渾水摸魚，趁火打劫",
+        "syn": "exploit",
+        "emojis": "🌊🌀🐟",
+        "caption": "水攪渾了好抓魚＝趁火打劫",
+        "examples": [
+          {
+            "en": "They were clearly seeking to **fish in troubled waters**.",
+            "zh": "顯然他們意圖混水摸魚。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "feel about",
+        "zh": "摸索"
+      },
+      {
+        "en": "cry stinking fish",
+        "zh": "叫賣臭魚，暴露自己的缺點"
+      },
+      {
+        "en": "pick out",
+        "zh": "選出"
+      },
+      {
+        "en": "like a fish out of water",
+        "zh": "如魚離水，不適應"
+      }
+    ]
+  },
+  {
+    "num": 116,
+    "word": "fit",
+    "ipa": "[fɪt]",
+    "meaning": "adj. 合適的，健康的  v. 適合，適應",
+    "hook": "尺寸形狀剛剛好→擠進安排/配合適應/配備",
+    "cards": [
+      {
+        "phrase": "fit in",
+        "pos": "v.",
+        "zh": "安排(空間)；騰出(時間)；適應環境",
+        "syn": "squeeze in",
+        "emojis": "🚗🪑📅",
+        "caption": "空位硬擠得進去＝安排/騰出",
+        "examples": [
+          {
+            "en": "Can you **fit in** another person? Is there any room in the car?",
+            "zh": "再擠個人進來行嗎？車裡還有空間嗎？"
+          },
+          {
+            "en": "Can you **fit in** a visit to me?",
+            "zh": "你能找個時間來看我嗎？"
+          }
+        ]
+      },
+      {
+        "phrase": "fit in with",
+        "pos": "v.",
+        "zh": "適合，符合；適應",
+        "syn": "match",
+        "emojis": "🧩🤝📆",
+        "caption": "拼圖嚴絲合縫＝符合/配合",
+        "examples": [
+          {
+            "en": "It's a good idea, but it doesn't **fit in with** our plans.",
+            "zh": "這個想法不錯，但和我們的計畫不相符。"
+          },
+          {
+            "en": "I will change my timetable to **fit in with** yours.",
+            "zh": "我會改變我的時間表來配合你。"
+          }
+        ]
+      },
+      {
+        "phrase": "fit out",
+        "pos": "v.",
+        "zh": "裝備，配備",
+        "syn": "equip",
+        "emojis": "🚢🧰⚓",
+        "caption": "整套裝備補齊＝裝備配備",
+        "examples": [
+          {
+            "en": "He started to **fit out** a ship in secret.",
+            "zh": "他開始秘密地裝備船隻。【in secret adv. 秘密地】"
+          }
+        ]
+      },
+      {
+        "phrase": "fit up",
+        "pos": "v.",
+        "zh": "裝備，裝置",
+        "syn": "install",
+        "emojis": "🏠💡🔧",
+        "caption": "把設施裝妥到位＝裝置",
+        "examples": [
+          {
+            "en": "They **fit up** the house with electric light.",
+            "zh": "他們在屋裡裝上了電燈。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "be seasoned with",
+        "zh": "適應"
+      },
+      {
+        "en": "as fit as a fiddle",
+        "zh": "身體狀況極佳"
+      },
+      {
+        "en": "fit like a glove",
+        "zh": "完全相合，恰恰好"
+      },
+      {
+        "en": "keep fit",
+        "zh": "保持健康"
+      }
+    ]
+  },
+  {
+    "num": 117,
+    "word": "fix",
+    "ipa": "[fɪks]",
+    "meaning": "v. 固定，修理",
+    "hook": "釘牢固定不再動→決定選定/安排修好解決",
+    "cards": [
+      {
+        "phrase": "fix up",
+        "pos": "v.",
+        "zh": "安排；修理；解決，商妥",
+        "syn": "arrange",
+        "emojis": "📅🔧🚗",
+        "caption": "把事擺平修妥＝安排/修理",
+        "examples": [
+          {
+            "en": "We must **fix up** the next meeting before we leave.",
+            "zh": "動身之前，我們必須為下次會議做好安排。"
+          },
+          {
+            "en": "My dad likes to **fix up** old cars.",
+            "zh": "我爸爸喜歡修理舊汽車。"
+          }
+        ]
+      },
+      {
+        "phrase": "fix on",
+        "pos": "v.",
+        "zh": "確定，決定",
+        "syn": "decide on",
+        "emojis": "🎯📖👆",
+        "caption": "目光定住不動＝選定/決定",
+        "examples": [
+          {
+            "en": "What made you **fix on** that book?",
+            "zh": "你怎麼會選定了那本書？"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "deal with",
+        "zh": "安排，處理"
+      },
+      {
+        "en": "patch up",
+        "zh": "修補，修理"
+      },
+      {
+        "en": "work out",
+        "zh": "解決"
+      },
+      {
+        "en": "check with",
+        "zh": "與～協商"
+      }
+    ]
+  },
+  {
+    "num": 118,
+    "word": "flash",
+    "ipa": "[flæʃ]",
+    "meaning": "n. 閃光，閃現，瞬間  v. 閃光，閃現，反射",
+    "hook": "電光一閃即逝→閃過腦海/倒敘/怒火迸發",
+    "cards": [
+      {
+        "phrase": "flash back",
+        "pos": "v.",
+        "zh": "倒敘，回到過去某一情節",
+        "syn": "recall",
+        "emojis": "🎬⏪👶",
+        "caption": "畫面閃回過去＝倒敘",
+        "examples": [
+          {
+            "en": "The film **flashed back** to the hero's childhood.",
+            "zh": "電影回到了男主角的兒童時代。"
+          }
+        ]
+      },
+      {
+        "phrase": "flash in the pan",
+        "pos": "phr.",
+        "zh": "[俚]曇花一現",
+        "syn": "short-lived",
+        "emojis": "🍳✨💨",
+        "caption": "鍋裡閃一下就滅＝曇花一現",
+        "examples": [
+          {
+            "en": "The most pop singers are a **flash in the pan**.",
+            "zh": "大多數的流行歌手都是曇花一現。"
+          }
+        ]
+      },
+      {
+        "phrase": "flash out",
+        "pos": "v.",
+        "zh": "勃然大怒",
+        "syn": "flare up",
+        "emojis": "⚡😡💢",
+        "caption": "火氣瞬間噴出＝勃然大怒",
+        "examples": [
+          {
+            "en": "He **flashed out** at a stupid remark.",
+            "zh": "他因為一句愚蠢的話而勃然大怒。"
+          }
+        ]
+      },
+      {
+        "phrase": "flash into",
+        "pos": "v.",
+        "zh": "閃現",
+        "syn": "occur to",
+        "emojis": "💡⚡🧠",
+        "caption": "靈光閃進腦海＝閃現",
+        "examples": [
+          {
+            "en": "How many times did the idea **flash into** your mind?",
+            "zh": "那個想法在你的腦海裡閃過了多少次呢？"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "cut back to",
+        "zh": "倒敘"
+      },
+      {
+        "en": "(in) a split second",
+        "zh": "一瞬間"
+      },
+      {
+        "en": "bring back",
+        "zh": "回想起，憶起"
+      },
+      {
+        "en": "hit the roof",
+        "zh": "大怒"
+      }
+    ]
+  },
+  {
+    "num": 119,
+    "word": "flesh",
+    "ipa": "[flɛʃ]",
+    "meaning": "n. 肉體  v. 使長肉，賦以血肉",
+    "hook": "血肉之軀的增減→長肉充實/消瘦/親身出現",
+    "cards": [
+      {
+        "phrase": "flesh and blood",
+        "pos": "n.",
+        "zh": "肉體",
+        "syn": "human nature",
+        "emojis": "🩸💪😫",
+        "caption": "血肉組成的身軀＝肉體",
+        "examples": [
+          {
+            "en": "It's more than **flesh and blood** can bear.",
+            "zh": "此非血肉之軀所能忍受。"
+          }
+        ]
+      },
+      {
+        "phrase": "flesh out",
+        "pos": "v.",
+        "zh": "充實增加～的內容，使有血有肉",
+        "syn": "elaborate",
+        "emojis": "🦴➕🥩",
+        "caption": "骨架添上血肉＝充實內容",
+        "examples": [
+          {
+            "en": "This report isn't detailed enough; it needs to be **fleshed out**.",
+            "zh": "這個報告不夠詳細，還需要增加內容。"
+          }
+        ]
+      },
+      {
+        "phrase": "in the flesh",
+        "pos": "adv.",
+        "zh": "親自",
+        "syn": "in person",
+        "emojis": "🧑👀🤝",
+        "caption": "真人帶著肉身現身＝親自",
+        "examples": [
+          {
+            "en": "I have never seen him **in the flesh**.",
+            "zh": "我從未見過他本人。"
+          }
+        ]
+      },
+      {
+        "phrase": "lose flesh",
+        "pos": "v.",
+        "zh": "消瘦",
+        "syn": "lose weight",
+        "emojis": "📉😟🦴",
+        "caption": "身上肉漸漸少了＝消瘦",
+        "examples": [
+          {
+            "en": "He has been **losing flesh** ever since the death of his wife.",
+            "zh": "自他妻子死後，他日漸消瘦。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "make one's flesh creep",
+        "zh": "使人不寒而慄，令人毛骨悚然"
+      },
+      {
+        "en": "all flesh",
+        "zh": "芸芸眾生"
+      },
+      {
+        "en": "in person",
+        "zh": "親自"
+      },
+      {
+        "en": "lose weight",
+        "zh": "減重"
+      }
+    ]
+  },
+  {
+    "num": 120,
+    "word": "fling",
+    "ipa": "[flɪŋ]",
+    "meaning": "v. 投，擲",
+    "hook": "用力一揮拋出去→扔向/投入/甩掉/捨棄",
+    "cards": [
+      {
+        "phrase": "fling at",
+        "pos": "v.",
+        "zh": "扔向",
+        "syn": "throw at",
+        "emojis": "🖐️💩🎯",
+        "caption": "朝目標用力甩去＝扔向",
+        "examples": [
+          {
+            "en": "Come, therefore, and let us **fling** mud **at** them.",
+            "zh": "這下可好了，我們朝他們扔泥巴吧！"
+          }
+        ]
+      },
+      {
+        "phrase": "fling into",
+        "pos": "v.",
+        "zh": "投入，急派",
+        "syn": "throw into",
+        "emojis": "👥💨💼",
+        "caption": "整個人拋進任務＝投入",
+        "examples": [
+          {
+            "en": "We will **fling** everyone available **into** this work.",
+            "zh": "我們將把所有人力投入這項工作。"
+          }
+        ]
+      },
+      {
+        "phrase": "fling off",
+        "pos": "v.",
+        "zh": "擺脫，離去，甩掉",
+        "syn": "shake off",
+        "emojis": "⛓️💥🏃",
+        "caption": "用力甩開束縛＝擺脫",
+        "examples": [
+          {
+            "en": "Henry has decided to **fling off** all restraints.",
+            "zh": "亨利決定擺脫一切束縛。"
+          }
+        ]
+      },
+      {
+        "phrase": "fling up",
+        "pos": "v.",
+        "zh": "捨棄，拋棄",
+        "syn": "give up",
+        "emojis": "🙌💨❌",
+        "caption": "雙手一揚撒手＝捨棄",
+        "examples": [
+          {
+            "en": "He decided to **fling up** the vain attempt.",
+            "zh": "他決定放棄徒勞的嘗試。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "cast off",
+        "zh": "丟棄，擺脫"
+      },
+      {
+        "en": "get rid of",
+        "zh": "擺脫，除去"
+      },
+      {
+        "en": "plough into",
+        "zh": "投入"
+      },
+      {
+        "en": "put away",
+        "zh": "放棄，拋棄"
+      }
+    ]
+  },
+  {
+    "num": 121,
+    "word": "follow",
+    "ipa": "[ˈfalo]",
+    "meaning": "v. 跟隨，接著",
+    "hook": "緊跟腳步不放手→追隨爭取/接著續演/查到底",
+    "cards": [
+      {
+        "phrase": "follow after",
+        "pos": "v.",
+        "zh": "追隨，爭取",
+        "syn": "pursue",
+        "emojis": "🏃💨🕊️",
+        "caption": "緊追在後不放＝追隨/爭取",
+        "examples": [
+          {
+            "en": "She used to **follow after** him every place he went.",
+            "zh": "以前他走到哪，她就跟到哪。"
+          },
+          {
+            "en": "They try to **follow after** a peaceful settlement.",
+            "zh": "他們盡力爭取一項和平解決辦法。"
+          }
+        ]
+      },
+      {
+        "phrase": "follow on",
+        "pos": "v.",
+        "zh": "經過一段時間後再繼續",
+        "syn": "continue",
+        "emojis": "⏸️⏱️🎶",
+        "caption": "暫停後接著上場＝繼續",
+        "examples": [
+          {
+            "en": "The second half of the concert will **follow on** in 20 minutes.",
+            "zh": "音樂會下半場會在20分鐘後繼續。"
+          }
+        ]
+      },
+      {
+        "phrase": "follow out",
+        "pos": "v.",
+        "zh": "把～查到底；貫徹執行",
+        "syn": "carry out",
+        "emojis": "🔎📋✅",
+        "caption": "一路跟到終點＝貫徹/查到底",
+        "examples": [
+          {
+            "en": "In order to get to the bottom of the case, we ought to **follow out** on all the leads.",
+            "zh": "要把這個案件搞個水落石出，我們就應該把所有線索都追查清楚。【get to the bottom of v. 弄清真相】"
+          },
+          {
+            "en": "It is important to **follow out** the doctor's directions.",
+            "zh": "貫徹醫生的指示是很重要的。"
+          }
+        ]
+      },
+      {
+        "phrase": "follow up",
+        "pos": "v.",
+        "zh": "追根究底",
+        "syn": "investigate",
+        "emojis": "🕵️📂🔎",
+        "caption": "追著線索向上查＝追根究底",
+        "examples": [
+          {
+            "en": "They **followed** the matter **up** until they got results.",
+            "zh": "他們追查此事，直到得出結果。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "carry out",
+        "zh": "貫徹，執行，實現，完成"
+      },
+      {
+        "en": "carry through",
+        "zh": "貫徹，完成；度過難關"
+      },
+      {
+        "en": "get to the bottom of sth.",
+        "zh": "追根究底"
+      },
+      {
+        "en": "stick (it) out",
+        "zh": "堅持到底"
+      }
+    ]
+  },
+  {
+    "num": 122,
+    "word": "fool",
+    "ipa": "[ful]",
+    "meaning": "n. 愚人  vi. 做傻事，遊蕩",
+    "hook": "像傻瓜一樣亂晃亂玩→閒蕩/虛度/愚弄/玩弄",
+    "cards": [
+      {
+        "phrase": "make a fool of (sb.)",
+        "pos": "v.",
+        "zh": "愚弄(某人)",
+        "syn": "trick",
+        "emojis": "🤡🫵😂",
+        "caption": "把人變小丑耍＝愚弄",
+        "examples": [
+          {
+            "en": "Don't **make a fool of** yourself.",
+            "zh": "你別出洋相了。"
+          }
+        ]
+      },
+      {
+        "phrase": "fool about",
+        "pos": "v.",
+        "zh": "閒蕩",
+        "syn": "loaf",
+        "emojis": "🚶🌀😑",
+        "caption": "漫無目的亂晃＝閒蕩",
+        "examples": [
+          {
+            "en": "It is ridiculous for you to **fool about** that way.",
+            "zh": "你那樣的混日子實在荒唐。【ridiculous [rɪˈdɪkjələs] adj. 荒謬的】"
+          }
+        ]
+      },
+      {
+        "phrase": "fool away",
+        "pos": "v.",
+        "zh": "浪費，虛度",
+        "syn": "waste",
+        "emojis": "⏳💨😴",
+        "caption": "糊裡糊塗放掉時間＝虛度",
+        "examples": [
+          {
+            "en": "Don't **fool away** your time, there's a lot of work to be done.",
+            "zh": "別浪費時間啦，要做的工作還多呢。"
+          }
+        ]
+      },
+      {
+        "phrase": "fool with",
+        "pos": "v.",
+        "zh": "擺弄，玩弄",
+        "syn": "toy with",
+        "emojis": "🤏🔫⚠️",
+        "caption": "沒事亂摸亂玩＝擺弄",
+        "examples": [
+          {
+            "en": "Don't **fool with** that gun.",
+            "zh": "別玩弄那支槍。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "dream away",
+        "zh": "虛度"
+      },
+      {
+        "en": "play the fool",
+        "zh": "做蠢事，胡鬧"
+      },
+      {
+        "en": "toy with",
+        "zh": "玩弄"
+      },
+      {
+        "en": "April fool's day",
+        "zh": "愚人節(4月1日)"
+      }
+    ]
+  }
+]

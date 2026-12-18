@@ -1,0 +1,1062 @@
+[
+  {
+    "num": 166,
+    "word": "lay",
+    "ipa": "[le]",
+    "meaning": "v. 放置",
+    "hook": "平放下去→鋪設水電、放下員工或儲備物資",
+    "cards": [
+      {
+        "phrase": "lay on",
+        "pos": "v.",
+        "zh": "供應（煤氣、水電等）；提供",
+        "syn": "supply",
+        "emojis": "🏠🚰💡✅",
+        "caption": "把水電管線鋪上去",
+        "examples": [
+          {
+            "en": "The house has water and electricity **laid on**.",
+            "zh": "這座房子有水電供應。"
+          }
+        ]
+      },
+      {
+        "phrase": "lay off",
+        "pos": "v.",
+        "zh": "臨時解雇",
+        "syn": "dismiss",
+        "emojis": "🏭📦👷‍♂️🚪",
+        "caption": "暫時把員工放一邊",
+        "examples": [
+          {
+            "en": "Was John fired or **laid off**?",
+            "zh": "約翰是被解雇了，還是被臨時辭退一段時間？"
+          }
+        ]
+      },
+      {
+        "phrase": "lay in",
+        "pos": "v.",
+        "zh": "儲藏",
+        "syn": "store",
+        "emojis": "❄️🥫📦🏠",
+        "caption": "把糧食放進倉庫裡",
+        "examples": [
+          {
+            "en": "We have **laid in** a good supply of food for the winter.",
+            "zh": "我們已儲備了足夠的糧食來過冬。"
+          }
+        ]
+      },
+      {
+        "phrase": "lay/put heads together",
+        "pos": "v.",
+        "zh": "商議",
+        "syn": "discuss",
+        "emojis": "🗣️👥💡📝",
+        "caption": "頭靠頭一起想辦法",
+        "examples": [
+          {
+            "en": "We'd better **lay our heads together** before we draw a conclusion.",
+            "zh": "在下結論之前，我們最好是一起討論一下。【draw a conclusion 得出結論】"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "lay for",
+        "zh": "等待時機（抓住、襲擊）"
+      },
+      {
+        "en": "get the sack",
+        "zh": "【美俚】被解雇"
+      },
+      {
+        "en": "keep ~ in store",
+        "zh": "儲藏"
+      },
+      {
+        "en": "check with",
+        "zh": "商議"
+      }
+    ]
+  },
+  {
+    "num": 167,
+    "word": "lay",
+    "ipa": "[le]",
+    "meaning": "v. 放置",
+    "hook": "雙手平放東西→放入心裡、攤開花費或打倒",
+    "cards": [
+      {
+        "phrase": "lay to heart",
+        "pos": "v.",
+        "zh": "認真聽；深思",
+        "syn": "heed",
+        "emojis": "👂💭❤️📌",
+        "caption": "把忠告放進心裡面",
+        "examples": [
+          {
+            "en": "I will **lay to heart** the wise counsel the teacher has given me.",
+            "zh": "我會認真聽老師給我的忠告。"
+          }
+        ]
+      },
+      {
+        "phrase": "lay out",
+        "pos": "v.",
+        "zh": "花費，付錢；打倒，擊昏",
+        "syn": "spend",
+        "emojis": "💵🥊💥😵",
+        "caption": "攤開付錢或打倒在地",
+        "examples": [
+          {
+            "en": "His money is well **laid out**.",
+            "zh": "他用錢很得當。"
+          },
+          {
+            "en": "He hit the boxer on the jaw and **laid** him **out**.",
+            "zh": "他朝那拳手的下巴一拳打去，把他打昏在地。"
+          }
+        ]
+      },
+      {
+        "phrase": "lay waste",
+        "pos": "v.",
+        "zh": "損毀；蹂躪",
+        "syn": "destroy",
+        "emojis": "⚔️🔥🌾🏚️",
+        "caption": "把土地蹂躪成荒地",
+        "examples": [
+          {
+            "en": "Enemy soldiers **laid waste** the land.",
+            "zh": "敵軍蹂躪了這塊土地。"
+          }
+        ]
+      },
+      {
+        "phrase": "lay up",
+        "pos": "v.",
+        "zh": "儲備",
+        "syn": "save",
+        "emojis": "🐝🍯❄️🫙",
+        "caption": "把物資堆高存起來",
+        "examples": [
+          {
+            "en": "Bees **lay up** honey for the winter.",
+            "zh": "蜜蜂儲備蜂蜜以過冬。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "beat down",
+        "zh": "打倒"
+      },
+      {
+        "en": "be all ears",
+        "zh": "認真聽"
+      },
+      {
+        "en": "ponder over",
+        "zh": "深思"
+      },
+      {
+        "en": "tread down",
+        "zh": "蹂躪"
+      }
+    ]
+  },
+  {
+    "num": 168,
+    "word": "lead",
+    "ipa": "[lid]",
+    "meaning": "v. 過(生活)；引導，致使",
+    "hook": "牽繩引路往前走→帶頭領路、誘騙或過生活",
+    "cards": [
+      {
+        "phrase": "lead astray",
+        "pos": "v.",
+        "zh": "領錯路，引入歧途",
+        "syn": "mislead",
+        "emojis": "😈👉🔀😵",
+        "caption": "領走偏離正軌迷路",
+        "examples": [
+          {
+            "en": "The boy was **led astray** by evil companions.",
+            "zh": "這男孩被壞朋友引入了歧途。"
+          }
+        ]
+      },
+      {
+        "phrase": "lead on",
+        "pos": "v.",
+        "zh": "欺騙，誘使",
+        "syn": "deceive",
+        "emojis": "🦊🍬🕳️😅",
+        "caption": "甜言蜜語誘騙人上鉤",
+        "examples": [
+          {
+            "en": "If you believe in telling the truth, you should never **lead** someone **on**.",
+            "zh": "如果你相信講該誠實，那麼你絕不會欺騙任何人。"
+          }
+        ]
+      },
+      {
+        "phrase": "lead off",
+        "pos": "v.",
+        "zh": "開始，帶頭",
+        "syn": "start",
+        "emojis": "🎤1️⃣🚀🗣️",
+        "caption": "站在最前頭帶領開始",
+        "examples": [
+          {
+            "en": "Who is to **lead off** the discussion?",
+            "zh": "討論由誰來帶頭發言？"
+          }
+        ]
+      },
+      {
+        "phrase": "lead the way",
+        "pos": "v.",
+        "zh": "領路，帶路",
+        "syn": "guide",
+        "emojis": "🧭🔦🥾🌲",
+        "caption": "舉火把在前方帶路",
+        "examples": [
+          {
+            "en": "The boys need someone to **lead the way** on their hike.",
+            "zh": "在徒步旅行中，這群男孩需要有人為他們領路。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "lead a dog's life",
+        "zh": "生活艱苦"
+      },
+      {
+        "en": "lead sb. by the nose",
+        "zh": "牽著～鼻子走，完全控制"
+      },
+      {
+        "en": "start off",
+        "zh": "出發，開始"
+      },
+      {
+        "en": "take in",
+        "zh": "欺騙；收進，容納"
+      }
+    ]
+  },
+  {
+    "num": 169,
+    "word": "leave",
+    "ipa": "[liv]",
+    "meaning": "v. 離開，留下",
+    "hook": "轉身離開不去管→出發遠行、停手或遺留物品",
+    "cards": [
+      {
+        "phrase": "leave alone",
+        "pos": "v.",
+        "zh": "不要碰；撇下～一個人",
+        "syn": "ignore",
+        "emojis": "✋⚙️🚫🧍",
+        "caption": "放開手別去碰或打擾",
+        "examples": [
+          {
+            "en": "**Leave** that machine **alone**.",
+            "zh": "別碰那台機器。"
+          },
+          {
+            "en": "I don't want to be **left alone**.",
+            "zh": "我不想一個人待著。"
+          }
+        ]
+      },
+      {
+        "phrase": "leave for",
+        "pos": "v.",
+        "zh": "離此而去～，往～出發",
+        "syn": "depart",
+        "emojis": "🧳✈️🍁🗺️",
+        "caption": "離開這裡往目的地去",
+        "examples": [
+          {
+            "en": "We are **leaving for** Canada next week.",
+            "zh": "下星期我們要去加拿大。"
+          }
+        ]
+      },
+      {
+        "phrase": "leave off",
+        "pos": "v.",
+        "zh": "停止；不再使用",
+        "syn": "stop",
+        "emojis": "🛑💅🧥❌",
+        "caption": "中途離開停手不做了",
+        "examples": [
+          {
+            "en": "Please **leave off** biting your nails.",
+            "zh": "請不要咬指甲。"
+          },
+          {
+            "en": "I have **left off** my overcoat.",
+            "zh": "我已經不穿大衣了。"
+          }
+        ]
+      },
+      {
+        "phrase": "leave behind",
+        "pos": "v.",
+        "zh": "遺留，留下",
+        "syn": "forget",
+        "emojis": "🚆💨☂️😱",
+        "caption": "人走東西遺留在背後",
+        "examples": [
+          {
+            "en": "I realized I'd **left** my umbrella **behind** on the train.",
+            "zh": "我意識到自己將雨傘留在火車上了。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "turn off",
+        "zh": "關掉"
+      },
+      {
+        "en": "set out",
+        "zh": "出發"
+      },
+      {
+        "en": "lose track of",
+        "zh": "忘記，失去線索"
+      },
+      {
+        "en": "strike off",
+        "zh": "免去，除去"
+      }
+    ]
+  },
+  {
+    "num": 170,
+    "word": "leave",
+    "ipa": "[liv]",
+    "meaning": "v. 離開，留下",
+    "hook": "留下空間不帶走→遺漏刪除、放手交給別人",
+    "cards": [
+      {
+        "phrase": "leave out",
+        "pos": "v.",
+        "zh": "省略；刪去；遺漏",
+        "syn": "omit",
+        "emojis": "✂️📝🕳️❌",
+        "caption": "留在外面被漏掉刪去",
+        "examples": [
+          {
+            "en": "We can **leave out** the third sentence.",
+            "zh": "我們可以刪去第三句。"
+          },
+          {
+            "en": "She **left out** an important item in her account.",
+            "zh": "她的帳目漏掉了一個重要的項目。"
+          }
+        ]
+      },
+      {
+        "phrase": "leave sb. to himself",
+        "pos": "v.",
+        "zh": "聽任某人；不去管",
+        "syn": "",
+        "emojis": "🧒🏖️🆓👀",
+        "caption": "放任自己決定不管他",
+        "examples": [
+          {
+            "en": "The children were **left** very much **to themselves** during the holidays.",
+            "zh": "孩子們在假期中可以自由活動。"
+          }
+        ]
+      },
+      {
+        "phrase": "leave (up) to",
+        "pos": "v.",
+        "zh": "讓～來決定、選擇；把某事交給～處理",
+        "syn": "entrust",
+        "emojis": "📦🤝🙋‍♂️✅",
+        "caption": "把決定權交給對方",
+        "examples": [
+          {
+            "en": "Now you just **leave** it **to** me.",
+            "zh": "現在這事你交給我好了。"
+          }
+        ]
+      },
+      {
+        "phrase": "leave on",
+        "pos": "v.",
+        "zh": "保持著，留住",
+        "syn": "keep",
+        "emojis": "🚪🚶💡🔆",
+        "caption": "離開時讓燈繼續開著",
+        "examples": [
+          {
+            "en": "Don't **leave** the light **on** when you go out.",
+            "zh": "出去時，請關燈。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "pass over",
+        "zh": "省略，忽略"
+      },
+      {
+        "en": "miss out",
+        "zh": "遺漏"
+      },
+      {
+        "en": "let be",
+        "zh": "【口】隨(他/它)去，任(他/它)那樣；聽任，不干涉"
+      },
+      {
+        "en": "leave in trust",
+        "zh": "委託"
+      }
+    ]
+  },
+  {
+    "num": 171,
+    "word": "let",
+    "ipa": "[lɛt]",
+    "meaning": "v. 假設，出租，允許，排放，讓~進入(或通過)，妨礙",
+    "hook": "鬆手開門放行→允許、放開、洩漏或惹麻煩",
+    "cards": [
+      {
+        "phrase": "let alone",
+        "pos": "v.",
+        "zh": "別管，別干涉；更不用說",
+        "syn": "",
+        "emojis": "🚲💸🚗🚫",
+        "caption": "別干涉更別說其他",
+        "examples": [
+          {
+            "en": "Please **let** my things **alone**.",
+            "zh": "請不要干涉我的事情。"
+          },
+          {
+            "en": "I can't afford a bicycle, **let alone** a car.",
+            "zh": "我連一輛自行車也買不起，更不用說買小轎車了。"
+          }
+        ]
+      },
+      {
+        "phrase": "let down",
+        "pos": "v.",
+        "zh": "放下；使～失望",
+        "syn": "disappoint",
+        "emojis": "🪟⬇️😞💔",
+        "caption": "繩子放下來讓人失望",
+        "examples": [
+          {
+            "en": "Please **let down** the blinds.",
+            "zh": "請把百葉窗放下。"
+          },
+          {
+            "en": "He won't **let** you **down**; he's very reliable.",
+            "zh": "他不會讓你失望的，他很靠得住。"
+          }
+        ]
+      },
+      {
+        "phrase": "let go",
+        "pos": "v.",
+        "zh": "釋放，放手；忽視，不注意",
+        "syn": "release",
+        "emojis": "🤲🕊️💨💃",
+        "caption": "鬆開手放飛不再拘束",
+        "examples": [
+          {
+            "en": "**Let** him **go**.",
+            "zh": "放他走。"
+          },
+          {
+            "en": "After she was married, Jane **let** herself **go** and was not pretty any more.",
+            "zh": "珍結婚以後不注意打扮自己，就不再漂亮了。"
+          }
+        ]
+      },
+      {
+        "phrase": "let in for",
+        "pos": "v.",
+        "zh": "使～捲入（債務、責任、任務等）",
+        "syn": "involve",
+        "emojis": "🚪🌪️😵📋",
+        "caption": "自己開門惹進大麻煩",
+        "examples": [
+          {
+            "en": "He's **letting** himself **in for** a lot of trouble.",
+            "zh": "他給自己惹來許多麻煩。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "let bygones be bygones",
+        "zh": "既往不咎"
+      },
+      {
+        "en": "say nothing of",
+        "zh": "更不用說"
+      },
+      {
+        "en": "lose heart",
+        "zh": "失望"
+      },
+      {
+        "en": "take part in",
+        "zh": "介入，參與"
+      }
+    ]
+  },
+  {
+    "num": 172,
+    "word": "lie",
+    "ipa": "[laɪ]",
+    "meaning": "vi. 躺，平放，位於；說謊",
+    "hook": "身體橫躺平放→靠在某處、擱置不用或成過去",
+    "cards": [
+      {
+        "phrase": "lie on/upon",
+        "pos": "v.",
+        "zh": "依賴，歸因於",
+        "syn": "depend on",
+        "emojis": "🏋️‍♂️👨‍👩‍👧💪🏆",
+        "caption": "重量全部壓在上面靠",
+        "examples": [
+          {
+            "en": "It **lies upon** him to support his family.",
+            "zh": "扶養家庭是他的責任。"
+          },
+          {
+            "en": "Your success **lies upon** your effort.",
+            "zh": "你的成功歸於你的努力。"
+          }
+        ]
+      },
+      {
+        "phrase": "lie about/around",
+        "pos": "v.",
+        "zh": "擱置不用；閒躺著不做事",
+        "syn": "idle",
+        "emojis": "📚🕸️🛋️😴",
+        "caption": "東倒西歪躺著不用",
+        "examples": [
+          {
+            "en": "That old book was **lying about** for years before I finally threw it away.",
+            "zh": "那本舊書擱放了好幾年不用，最後我把它扔掉了。"
+          },
+          {
+            "en": "Don't **lie about** all day.",
+            "zh": "別整天躺著無所事事。"
+          }
+        ]
+      },
+      {
+        "phrase": "lie behind",
+        "pos": "v.",
+        "zh": "是～理由；已成過去",
+        "syn": "cause",
+        "emojis": "🔍🕵️‍♂️🕰️🔙",
+        "caption": "藏在事件背後的理由",
+        "examples": [
+          {
+            "en": "I'm not sure what **lay behind** his remarks.",
+            "zh": "我不清楚他說這樣的話的原因是什麼。"
+          },
+          {
+            "en": "Some difficulties **lie behind** us, but greater ones lie ahead.",
+            "zh": "有些麻煩事已成過往，但更大的困難還在前面弄著。"
+          }
+        ]
+      },
+      {
+        "phrase": "lie back",
+        "pos": "v.",
+        "zh": "躺下，休息",
+        "syn": "relax",
+        "emojis": "🛋️😌☕⏳",
+        "caption": "向後躺平喘口氣休息",
+        "examples": [
+          {
+            "en": "It's not time for you to **lie back** and take life easy.",
+            "zh": "還不是你停下來享受清閒的時候。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "out of use",
+        "zh": "不被使用，廢棄"
+      },
+      {
+        "en": "slack off",
+        "zh": "鬆懈，偷懶"
+      },
+      {
+        "en": "depend on/upon",
+        "zh": "依靠"
+      },
+      {
+        "en": "hold over",
+        "zh": "延期"
+      }
+    ]
+  },
+  {
+    "num": 173,
+    "word": "live",
+    "ipa": "[lɪv]",
+    "meaning": "v. 生活，經歷",
+    "hook": "在世上呼吸走跳→糊口過活、熬過難關與倖存",
+    "cards": [
+      {
+        "phrase": "live from hand to mouth",
+        "pos": "v.",
+        "zh": "糊口度日",
+        "syn": "scrape by",
+        "emojis": "🪙✋👄🍚",
+        "caption": "領到錢馬上買飯糊口",
+        "examples": [
+          {
+            "en": "We **live from hand to mouth** because my salary is very low.",
+            "zh": "我們過著僅能糊口的生活，因為我的薪水很低。"
+          }
+        ]
+      },
+      {
+        "phrase": "live off",
+        "pos": "v.",
+        "zh": "靠～生活",
+        "syn": "feed on",
+        "emojis": "🦒🌳🍃😋",
+        "caption": "靠著吃樹葉維持生命",
+        "examples": [
+          {
+            "en": "These animals with long necks **live off** leaves of tall trees.",
+            "zh": "這些長頸動物吃大樹的樹葉來生活。"
+          }
+        ]
+      },
+      {
+        "phrase": "live out",
+        "pos": "v.",
+        "zh": "活過（一段時期）",
+        "syn": "survive",
+        "emojis": "🥶❄️🕯️🌱",
+        "caption": "撐過寒冬活到盡頭",
+        "examples": [
+          {
+            "en": "I doubt if she'll **live out** the winter.",
+            "zh": "我懷疑她是否能熬過這個冬天。"
+          }
+        ]
+      },
+      {
+        "phrase": "live through",
+        "pos": "v.",
+        "zh": "經受過；倖存",
+        "syn": "endure",
+        "emojis": "🌋🏚️🏃‍♂️💓",
+        "caption": "穿過大災難驚險倖存",
+        "examples": [
+          {
+            "en": "All those who **lived through** the earthquake still have fear in their hearts.",
+            "zh": "所有經歷過那次地震的人，至今仍心有餘悸。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "keep body and soul together",
+        "zh": "僅能維持生活"
+      },
+      {
+        "en": "let down",
+        "zh": "辜負"
+      },
+      {
+        "en": "bridge over",
+        "zh": "度過，克服"
+      },
+      {
+        "en": "put up with",
+        "zh": "忍受"
+      }
+    ]
+  },
+  {
+    "num": 174,
+    "word": "live",
+    "ipa": "[lɪv]",
+    "meaning": "v. 生活，經歷",
+    "hook": "靠食物支撐生活→依賴維生、無愧期待或接受",
+    "cards": [
+      {
+        "phrase": "live down",
+        "pos": "v.",
+        "zh": "改正(錯誤)行為而使～被人遺忘",
+        "syn": "redeem",
+        "emojis": "⛓️🚪✨🙇‍♀️",
+        "caption": "改過生活讓黑歷史被忘",
+        "examples": [
+          {
+            "en": "After her release from prison, she vowed to **live down** her crimes.",
+            "zh": "她從獄中被釋放以後，發誓改過自新。"
+          }
+        ]
+      },
+      {
+        "phrase": "live on",
+        "pos": "v.",
+        "zh": "以～為食；靠～過活",
+        "syn": "subsist on",
+        "emojis": "🍚👴💵🏠",
+        "caption": "靠著米飯或津貼過活",
+        "examples": [
+          {
+            "en": "They **live** chiefly **on** rice.",
+            "zh": "他們以米為主食。"
+          },
+          {
+            "en": "How can he manage to **live on** that pension?",
+            "zh": "依靠那點養老金他怎樣生活呢？"
+          }
+        ]
+      },
+      {
+        "phrase": "live up to",
+        "pos": "v.",
+        "zh": "不辜負（期望）；無愧於",
+        "syn": "fulfill",
+        "emojis": "👩‍👦🎯🏃‍♂️🏆",
+        "caption": "努力站到期望的高度",
+        "examples": [
+          {
+            "en": "I'll **live up to** what my mother expects of me.",
+            "zh": "我不會辜負媽媽對我的期望。"
+          }
+        ]
+      },
+      {
+        "phrase": "live with",
+        "pos": "v.",
+        "zh": "接受，忍受",
+        "syn": "accept",
+        "emojis": "🪞👴😮‍💨🤝",
+        "caption": "與現實共處學會接受",
+        "examples": [
+          {
+            "en": "You must **live with** the fact that you're no longer young.",
+            "zh": "你必須承認，你已經不年輕了。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "live by",
+        "zh": "靠～為生"
+      },
+      {
+        "en": "depend on/upon",
+        "zh": "依靠"
+      },
+      {
+        "en": "out of use",
+        "zh": "不被使用，廢棄"
+      },
+      {
+        "en": "hold over",
+        "zh": "延期"
+      }
+    ]
+  },
+  {
+    "num": 175,
+    "word": "look",
+    "ipa": "[lʊk]",
+    "meaning": "v. 看，注意",
+    "hook": "雙眼聚焦注視→向前看、回頭看、照顧與提防",
+    "cards": [
+      {
+        "phrase": "look after",
+        "pos": "v.",
+        "zh": "照顧",
+        "syn": "care for",
+        "emojis": "👀👶🛡️❤️",
+        "caption": "盯著身後照看保護",
+        "examples": [
+          {
+            "en": "Who will **look after** your children while you go out to work?",
+            "zh": "你上班時誰照料你的孩子？"
+          }
+        ]
+      },
+      {
+        "phrase": "look ahead",
+        "pos": "v.",
+        "zh": "展望；預料",
+        "syn": "foresee",
+        "emojis": "🔭🌅🏙️✨",
+        "caption": "放眼看向前方未來",
+        "examples": [
+          {
+            "en": "We are **looking ahead** to a prosperous future.",
+            "zh": "我們預料將會有一個繁榮昌盛的未來。"
+          }
+        ]
+      },
+      {
+        "phrase": "look back",
+        "pos": "v.",
+        "zh": "回顧過去，回想；停止不前，畏縮",
+        "syn": "recall",
+        "emojis": "🚶‍♂️🔙📸💭",
+        "caption": "轉頭回看過去或退縮",
+        "examples": [
+          {
+            "en": "As John **looked back**, his life seemed good to him.",
+            "zh": "約翰回顧過去的生活時，他覺得過得不錯。"
+          },
+          {
+            "en": "Don't **look back**, you will succeed.",
+            "zh": "不要畏縮，你一定會成功的。"
+          }
+        ]
+      },
+      {
+        "phrase": "look about/around",
+        "pos": "v.",
+        "zh": "環顧，提防；四處尋找",
+        "syn": "search",
+        "emojis": "👀🔄🚦🏠",
+        "caption": "轉頭環顧四周提防",
+        "examples": [
+          {
+            "en": "**Look about** before you cross the street.",
+            "zh": "過馬路前，要環顧四周。"
+          },
+          {
+            "en": "I'm **looking about** for a house.",
+            "zh": "我正在找房子。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "look black at",
+        "zh": "怒視"
+      },
+      {
+        "en": "watch out",
+        "zh": "提防，密切注視"
+      },
+      {
+        "en": "sit by",
+        "zh": "守護照料；袖手旁觀"
+      },
+      {
+        "en": "glare at",
+        "zh": "怒視"
+      }
+    ]
+  },
+  {
+    "num": 176,
+    "word": "look",
+    "ipa": "[lʊk]",
+    "meaning": "v. 看，注意",
+    "hook": "眼神投向高低處→低看輕視、探望或勇敢直視",
+    "cards": [
+      {
+        "phrase": "look down upon",
+        "pos": "v.",
+        "zh": "輕視",
+        "syn": "despise",
+        "emojis": "🧐👇🙄😤",
+        "caption": "從高處往下看輕視人",
+        "examples": [
+          {
+            "en": "Jack **looked down upon** Alf for his poor manners.",
+            "zh": "傑克因阿爾夫舉止粗魯而瞧不起他。"
+          }
+        ]
+      },
+      {
+        "phrase": "look in on",
+        "pos": "v.",
+        "zh": "拜訪",
+        "syn": "visit",
+        "emojis": "🚶‍♂️🚪👵💐",
+        "caption": "順路探頭進去拜訪",
+        "examples": [
+          {
+            "en": "On his way downtown, Jim **looked in on** his aunt.",
+            "zh": "吉姆在進城的路上順道看望了他的姑母。"
+          }
+        ]
+      },
+      {
+        "phrase": "look ~ in the eye/face",
+        "pos": "v.",
+        "zh": "直視；勇敢面對",
+        "syn": "confront",
+        "emojis": "👁️⚡🦁💪",
+        "caption": "直視對方雙眼不退縮",
+        "examples": [
+          {
+            "en": "Mary **looked** the gangster **in the eye**, and he turned away without hurting her.",
+            "zh": "瑪麗面對歹徒面無懼色，結果歹徒逃走，沒有傷害她。【gangster ['gæŋstə] n. <美俗>歹徒】"
+          }
+        ]
+      },
+      {
+        "phrase": "look for",
+        "pos": "v.",
+        "zh": "尋找；期待",
+        "syn": "seek",
+        "emojis": "🔎💼🙏👀",
+        "caption": "四處張望尋找或期待",
+        "examples": [
+          {
+            "en": "He is **looking for** a job.",
+            "zh": "他在找工作。"
+          },
+          {
+            "en": "Don't **look for** any help from him.",
+            "zh": "別期待他會幫助你。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "look down one's nose at",
+        "zh": "鄙視，瞧不起"
+      },
+      {
+        "en": "look up to",
+        "zh": "仰望，尊敬"
+      },
+      {
+        "en": "in search of",
+        "zh": "尋找"
+      },
+      {
+        "en": "call on",
+        "zh": "拜訪"
+      }
+    ]
+  },
+  {
+    "num": 177,
+    "word": "look",
+    "ipa": "[lʊk]",
+    "meaning": "v. 看，注意",
+    "hook": "睜眼仔細端詳→向外小心、旁觀、瀏覽與檢查",
+    "cards": [
+      {
+        "phrase": "look (up)on",
+        "pos": "v.",
+        "zh": "旁觀；看待",
+        "syn": "regard",
+        "emojis": "👀🔧🧍💭",
+        "caption": "站在旁邊看或這樣看",
+        "examples": [
+          {
+            "en": "I **looked on** as they tried to fix the machine which had broken down.",
+            "zh": "當他們在修理壞掉的機器時，我在一旁看著。"
+          },
+          {
+            "en": "I don't know how you **look upon** this matter.",
+            "zh": "我不知道你怎麼看待這件事。"
+          }
+        ]
+      },
+      {
+        "phrase": "look out",
+        "pos": "v.",
+        "zh": "小心，留意；尋找",
+        "syn": "watch out",
+        "emojis": "⚠️🚦👗🧳",
+        "caption": "探頭向外看注意小心",
+        "examples": [
+          {
+            "en": "**Look out** when you're crossing the street.",
+            "zh": "過街時要小心。"
+          },
+          {
+            "en": "She's **looked out** some clothes for her trip.",
+            "zh": "她為自己的旅行挑選了幾件衣服。"
+          }
+        ]
+      },
+      {
+        "phrase": "look over",
+        "pos": "v.",
+        "zh": "檢查",
+        "syn": "examine",
+        "emojis": "🧐📊📋✅",
+        "caption": "從頭到尾看一遍檢查",
+        "examples": [
+          {
+            "en": "They have **looked over** the accounts.",
+            "zh": "他們已經查過帳目。"
+          }
+        ]
+      },
+      {
+        "phrase": "look through",
+        "pos": "v.",
+        "zh": "溫習",
+        "syn": "review",
+        "emojis": "📖👀✏️🎓",
+        "caption": "翻透筆記仔細溫習",
+        "examples": [
+          {
+            "en": "**Look through** your notes before the examination.",
+            "zh": "考試前，把你的筆記溫習一遍。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "look round/around",
+        "zh": "四處遊覽，參觀"
+      },
+      {
+        "en": "pay a visit to",
+        "zh": "去參觀，拜訪"
+      },
+      {
+        "en": "check over",
+        "zh": "檢查"
+      },
+      {
+        "en": "brush up",
+        "zh": "溫習"
+      }
+    ]
+  }
+]

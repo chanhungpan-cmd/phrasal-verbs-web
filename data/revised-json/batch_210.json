@@ -1,0 +1,1024 @@
+[
+  {
+    "num": 210,
+    "word": "push",
+    "ipa": "[puʃ]",
+    "meaning": "v. 離開",
+    "hook": "PUSH(推)＝施力向前推開，從推進工作到推人離開",
+    "cards": [
+      {
+        "phrase": "push up",
+        "pos": "v.",
+        "zh": "上升，提高",
+        "syn": "raise",
+        "emojis": "📈💸⬆️",
+        "caption": "往上推高成本與數字",
+        "examples": [
+          {
+            "en": "Wage increases keep **pushing up** the cost of living.",
+            "zh": "工資的增加使生活費不斷上漲。"
+          }
+        ]
+      },
+      {
+        "phrase": "push ahead/forward/on",
+        "pos": "v.",
+        "zh": "堅決前進，推進",
+        "syn": "advance",
+        "emojis": "🏃💨🎯",
+        "caption": "頂著壓力毅然向前推",
+        "examples": [
+          {
+            "en": "It's getting on for noon; we must **push ahead** to our destination as quickly as possible.",
+            "zh": "快中午了，我們必須儘快到達目的地。【get on for v. (通常用進行時態)接近】"
+          },
+          {
+            "en": "He doesn't like **pushing himself forward** on public occasions.",
+            "zh": "他不喜歡在公開場合拋頭露面。"
+          }
+        ]
+      },
+      {
+        "phrase": "push about/around",
+        "pos": "v.",
+        "zh": "驅使，擺佈",
+        "syn": "bully",
+        "emojis": "👉😣👈",
+        "caption": "被推來推去任人擺佈",
+        "examples": [
+          {
+            "en": "I'm not going to be **pushed about** by anybody.",
+            "zh": "我不準備受任何人的擺佈。"
+          }
+        ]
+      },
+      {
+        "phrase": "push along",
+        "pos": "v.",
+        "zh": "繼續前進；離開",
+        "syn": "move on",
+        "emojis": "🚶➡️💼",
+        "caption": "推動進度繼續往前走",
+        "examples": [
+          {
+            "en": "He **pushed** the work **along**.",
+            "zh": "他繼續進行工作。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "order about",
+        "zh": "v. 驅使，擺佈"
+      },
+      {
+        "en": "at one's service",
+        "zh": "adv. 聽任某人的差遣"
+      },
+      {
+        "en": "mount up",
+        "zh": "v. 上升，增長"
+      },
+      {
+        "en": "win over",
+        "zh": "v. 把～爭取過來，說服"
+      }
+    ]
+  },
+  {
+    "num": 211,
+    "word": "put",
+    "ipa": "[pʊt]",
+    "meaning": "vt. 放，擺，安置",
+    "hook": "PUT(放)＝把人事物擺到某處，延伸為實施或表達",
+    "cards": [
+      {
+        "phrase": "put together",
+        "pos": "v.",
+        "zh": "組裝",
+        "syn": "assemble",
+        "emojis": "🔧🧩⚙️",
+        "caption": "把零件放到一塊組裝",
+        "examples": [
+          {
+            "en": "It's easier to take a machine to pieces than to **put it together** again.",
+            "zh": "拆卸機器比重新安裝要容易。"
+          }
+        ]
+      },
+      {
+        "phrase": "put into practice",
+        "pos": "v.",
+        "zh": "實施",
+        "syn": "implement",
+        "emojis": "📝➡️🏗️",
+        "caption": "把計畫放進實際行動",
+        "examples": [
+          {
+            "en": "We have made our plans, now we must **put them into practice**.",
+            "zh": "我們已經制定計畫，現在該付諸實施了。"
+          }
+        ]
+      },
+      {
+        "phrase": "put on airs",
+        "pos": "v.",
+        "zh": "擺架子",
+        "syn": "act haughty",
+        "emojis": "🎩😤👃",
+        "caption": "把架子擺在臉上裝腔",
+        "examples": [
+          {
+            "en": "I'm tired of those who **put on airs**.",
+            "zh": "我討厭擺架子的人。"
+          }
+        ]
+      },
+      {
+        "phrase": "put in a good word for",
+        "pos": "v.",
+        "zh": "為某人或某事說話",
+        "syn": "recommend",
+        "emojis": "🗣️👍🤝",
+        "caption": "放進好話替人美言",
+        "examples": [
+          {
+            "en": "His uncle **put in a good word for** him and he got the job.",
+            "zh": "他叔叔為他說情，他才得到這份工作。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "put in mind of",
+        "zh": "v. 使～想起，提醒"
+      },
+      {
+        "en": "put to sea",
+        "zh": "v. 啟航，出航"
+      },
+      {
+        "en": "take advantage of",
+        "zh": "v. 利用"
+      },
+      {
+        "en": "make up one's mind",
+        "zh": "v. 決心"
+      }
+    ]
+  },
+  {
+    "num": 212,
+    "word": "put",
+    "ipa": "[pʊt]",
+    "meaning": "vt. 放，擺，安置",
+    "hook": "PUT(放)＝放對位置成妙用，放錯處境就失言或忍受",
+    "cards": [
+      {
+        "phrase": "put up with",
+        "pos": "v.",
+        "zh": "容忍，忍受",
+        "syn": "tolerate",
+        "emojis": "🔊😣🛡️",
+        "caption": "把不悅放在身上硬忍",
+        "examples": [
+          {
+            "en": "I cannot **put up with** all this noise.",
+            "zh": "我無法忍受這些噪音。"
+          }
+        ]
+      },
+      {
+        "phrase": "put ~ to (good) use",
+        "pos": "v.",
+        "zh": "充分利用，使用",
+        "syn": "utilize",
+        "emojis": "💰➡️📈",
+        "caption": "把資源放到刀口善用",
+        "examples": [
+          {
+            "en": "Smart businessmen **put** their money **to use** in the best investment.",
+            "zh": "精明的商人把錢用在最賺錢的投資上。"
+          }
+        ]
+      },
+      {
+        "phrase": "put one's finger on",
+        "pos": "v.",
+        "zh": "找到，指出",
+        "syn": "pinpoint",
+        "emojis": "☝️🔍💡",
+        "caption": "手指點出問題癥結",
+        "examples": [
+          {
+            "en": "The engineers couldn't **put their fingers on** the reason for the rocket's failure to orbit.",
+            "zh": "工程師們查不出火箭沒能進入軌道的原因。"
+          }
+        ]
+      },
+      {
+        "phrase": "put one's foot into it",
+        "pos": "v.",
+        "zh": "說錯話，犯了令人困窘的錯誤",
+        "syn": "blunder",
+        "emojis": "🦶🕳️😳",
+        "caption": "一腳踩坑講錯話窘迫",
+        "examples": [
+          {
+            "en": "You certainly **put your foot into it** when you told the teacher that you hated homework.",
+            "zh": "你對老師說你討厭家庭作業，就是犯了一個愚蠢的錯誤。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "put out of the way",
+        "zh": "v. 讓～不礙事，清除，殺死"
+      },
+      {
+        "en": "put sb. in one's place",
+        "zh": "v. 使(某人)不敢越軌，使(某人)守本分"
+      },
+      {
+        "en": "get rid of",
+        "zh": "v. 清除"
+      },
+      {
+        "en": "run off the rails",
+        "zh": "v. 越軌，出軌"
+      }
+    ]
+  },
+  {
+    "num": 213,
+    "word": "profit",
+    "ipa": "['prafɪt]",
+    "meaning": "n. 利潤，益處  v. 得益(於)，有利(於)",
+    "hook": "PRO(向前)+FIT(做)＝做出成果，賺取利潤得益",
+    "cards": [
+      {
+        "phrase": "at a profit of",
+        "pos": "prep.",
+        "zh": "獲利",
+        "syn": "gaining",
+        "emojis": "🏷️💵📈",
+        "caption": "賣出後穩賺一筆利潤",
+        "examples": [
+          {
+            "en": "They sell it **at a profit of** a thousand dollars.",
+            "zh": "他們賣掉它賺了一千美元。"
+          }
+        ]
+      },
+      {
+        "phrase": "with profit",
+        "pos": "adv.",
+        "zh": "得到利益，在～上獲利",
+        "syn": "beneficially",
+        "emojis": "📖💡✨",
+        "caption": "帶著滿滿收穫與好處",
+        "examples": [
+          {
+            "en": "I have read the book **with profit**.",
+            "zh": "我讀完這本書後感到獲益匪淺。"
+          }
+        ]
+      },
+      {
+        "phrase": "make a profit on",
+        "pos": "v.",
+        "zh": "在～得到利益",
+        "syn": "earn from",
+        "emojis": "🛍️➡️💰",
+        "caption": "靠賣出商品賺取差價",
+        "examples": [
+          {
+            "en": "He **make a profit on** everything he sell.",
+            "zh": "他賣什麼都要賺些錢。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "make one's profit of",
+        "zh": "v. 利用，使對自己有利"
+      },
+      {
+        "en": "to one's profit",
+        "zh": "adv. 有好處"
+      },
+      {
+        "en": "cash in on",
+        "zh": "v. 靠～賺錢；趁機；揩油"
+      },
+      {
+        "en": "profit by/from",
+        "zh": "v. 從～中得到益處(吸取教訓)"
+      }
+    ]
+  },
+  {
+    "num": 214,
+    "word": "pull",
+    "ipa": "[pul]",
+    "meaning": "v. & n. 拉，拖",
+    "hook": "PULL(拉)＝用力牽拉，從拉車超前到拉人振作",
+    "cards": [
+      {
+        "phrase": "pull ahead",
+        "pos": "v.",
+        "zh": "超前",
+        "syn": "overtake",
+        "emojis": "🏎️💨🥇",
+        "caption": "拉開距離一舉超前",
+        "examples": [
+          {
+            "en": "That driver is trying to overtake. Slow down a bit and let him **pull head**.",
+            "zh": "那個司機想超車，開慢一點讓他超過去吧。"
+          }
+        ]
+      },
+      {
+        "phrase": "pull apart",
+        "pos": "v.",
+        "zh": "撕碎；把～批評得一無是處",
+        "syn": "criticize",
+        "emojis": "📄💥🗣️",
+        "caption": "硬生生撕開並猛批",
+        "examples": [
+          {
+            "en": "He **pulled** my argument **apart** and made me feel very stupid.",
+            "zh": "他把我的論點說得一無是處，使我感覺像個笨蛋。"
+          }
+        ]
+      },
+      {
+        "phrase": "pull about/around",
+        "pos": "v.",
+        "zh": "拖來拖去；粗暴對待",
+        "syn": "manhandle",
+        "emojis": "🤕🏥😣",
+        "caption": "被拉扯折騰粗暴對待",
+        "examples": [
+          {
+            "en": "I am very frightened of being **pulled about** in a hospital.",
+            "zh": "我很害怕在醫院的折騰。"
+          }
+        ]
+      },
+      {
+        "phrase": "pull one's socks up",
+        "pos": "v.",
+        "zh": "振作起來，加油；全力以赴",
+        "syn": "try harder",
+        "emojis": "🧦💪🔥",
+        "caption": "拉起襪子振作拚一把",
+        "examples": [
+          {
+            "en": "You really must **pull your socks up** if you want to beat Jack in the competition.",
+            "zh": "如果你想要在比賽中擊敗傑克，那必須真的要加把勁了。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "pull in",
+        "zh": "v. 到達目的地；到站"
+      },
+      {
+        "en": "pull through",
+        "zh": "v. 突破困境"
+      },
+      {
+        "en": "pull over",
+        "zh": "v. 將車輛停在路邊"
+      },
+      {
+        "en": "pull up",
+        "zh": "v. (使車)停下"
+      }
+    ]
+  },
+  {
+    "num": 215,
+    "word": "read",
+    "ipa": "[rid]",
+    "meaning": "v. 讀，閱讀",
+    "hook": "READ(讀)＝眼神掃過文字，看穿表象、鑽研或讀心",
+    "cards": [
+      {
+        "phrase": "read between the lines",
+        "pos": "v.",
+        "zh": "體會字裡行間的意思，體會言外之意。",
+        "syn": "infer",
+        "emojis": "📜🔍💭",
+        "caption": "看穿字縫裡的言外意",
+        "examples": [
+          {
+            "en": "If you **read between the lines**, this letter is really a request for money.",
+            "zh": "如果你細心體會一下，這封信實際上的目的是要錢。"
+          }
+        ]
+      },
+      {
+        "phrase": "read sb.'s mind",
+        "pos": "v.",
+        "zh": "知道某人在想什麼；猜透某人的心思",
+        "syn": "telepathize",
+        "emojis": "🧠👀🔮",
+        "caption": "彷彿讀透對方心裡話",
+        "examples": [
+          {
+            "en": "I have known John for so long that I can **read his mind**.",
+            "zh": "我跟約翰已認識很久了，因此我知道他在想什麼。"
+          }
+        ]
+      },
+      {
+        "phrase": "read into",
+        "pos": "v.",
+        "zh": "隱藏某種意義，曲解",
+        "syn": "overinterpret",
+        "emojis": "💬➡️❓",
+        "caption": "把多餘意思讀進話裡",
+        "examples": [
+          {
+            "en": "Don't **read** things **into** what I say.",
+            "zh": "不要曲解我所講的話。"
+          }
+        ]
+      },
+      {
+        "phrase": "read up",
+        "pos": "v.",
+        "zh": "鑽研；用功",
+        "syn": "study",
+        "emojis": "📚💡✍️",
+        "caption": "埋首大量閱讀來鑽研",
+        "examples": [
+          {
+            "en": "I'm going to **read up** on statistics before the exam.",
+            "zh": "我打算在考試前攻讀統計學。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "read out of",
+        "zh": "v. 宣布除名；自(政黨等)逐出"
+      },
+      {
+        "en": "read over",
+        "zh": "v. 看一遍，瀏覽，宣讀"
+      },
+      {
+        "en": "read through",
+        "zh": "v. 讀一遍，瀏覽"
+      },
+      {
+        "en": "read from cover to cover",
+        "zh": "v. 從頭看(讀)到底，一頁不漏地讀完"
+      }
+    ]
+  },
+  {
+    "num": 216,
+    "word": "rest",
+    "ipa": "[rɛst]",
+    "meaning": "n. 休息，靜止  v. 休息，靜止，依靠，擱在，保持(狀態)，取決於",
+    "hook": "REST(停/靠)＝停下腳步休憩，或把責任心事託付",
+    "cards": [
+      {
+        "phrase": "rest up",
+        "pos": "v.",
+        "zh": "充分休息",
+        "syn": "relax",
+        "emojis": "🛋️😴🔋",
+        "caption": "停下來好好休息充電",
+        "examples": [
+          {
+            "en": "You'd better go home and **rest up** a little.",
+            "zh": "你最好回去休息一會兒。"
+          }
+        ]
+      },
+      {
+        "phrase": "rest with",
+        "pos": "v.",
+        "zh": "取決於～，全憑～",
+        "syn": "depend on",
+        "emojis": "⚖️👉👤",
+        "caption": "決定權就靠在某人身上",
+        "examples": [
+          {
+            "en": "In that case I don't think the responsibility should **rest with** us.",
+            "zh": "在那種情況下，我認為責任不在我們。"
+          }
+        ]
+      },
+      {
+        "phrase": "put at rest",
+        "pos": "v.",
+        "zh": "使安心；使休息",
+        "syn": "reassure",
+        "emojis": "💆🌿😌",
+        "caption": "讓懸著的心靜下來",
+        "examples": [
+          {
+            "en": "Nothing could **put** her mind **at rest**.",
+            "zh": "什麼也不能使她放下心來。"
+          }
+        ]
+      },
+      {
+        "phrase": "come to rest",
+        "pos": "v.",
+        "zh": "靜止",
+        "syn": "stop",
+        "emojis": "⚙️🛑🏖️",
+        "caption": "運轉停止進入靜止狀態",
+        "examples": [
+          {
+            "en": "Machines **come to rest** on holidays.",
+            "zh": "假日裡機器停止運轉。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "at rest",
+        "zh": "adv. 休息；安息"
+      },
+      {
+        "en": "lay to rest",
+        "zh": "v. 埋葬(死者)"
+      },
+      {
+        "en": "lie back",
+        "zh": "v. 休息；向後靠在椅背上"
+      },
+      {
+        "en": "set one's heart at rest",
+        "zh": "v. 安心"
+      }
+    ]
+  },
+  {
+    "num": 217,
+    "word": "roll",
+    "ipa": "[rol]",
+    "meaning": "vt. 輾平，滾動",
+    "hook": "ROLL(滾/捲)＝圓筒滾動延伸為展開、捲起或擊退",
+    "cards": [
+      {
+        "phrase": "roll out",
+        "pos": "v.",
+        "zh": "輾平；滔滔不絕地說出",
+        "syn": "flatten",
+        "emojis": "🥖🥧🗣️",
+        "caption": "把麵團滾平或流暢說出",
+        "examples": [
+          {
+            "en": "She **rolled out** the dough in order to make a few pies.",
+            "zh": "她把麵團壓平做了幾個餡餅。"
+          },
+          {
+            "en": "She **rolled out** these verses emotionally.",
+            "zh": "她充滿感情地朗誦出這些詩句。【verse [vɜs] n. 詩句】"
+          }
+        ]
+      },
+      {
+        "phrase": "roll back",
+        "pos": "v.",
+        "zh": "倒退，擊退",
+        "syn": "repel",
+        "emojis": "🛡️⚔️↩️",
+        "caption": "把敵軍推滾回去擊退",
+        "examples": [
+          {
+            "en": "We were confident that we could **roll back** the enemy forces that barred our way.",
+            "zh": "我們深信能擊退阻擋我們的敵軍。"
+          }
+        ]
+      },
+      {
+        "phrase": "roll up",
+        "pos": "v.",
+        "zh": "包起來；到場，出現；捲起，收起",
+        "syn": "arrive",
+        "emojis": "👕💪🚪",
+        "caption": "捲起袖子或現身到場",
+        "examples": [
+          {
+            "en": "The whole family **rolled up** to their daughter's first appearance on the stage.",
+            "zh": "全家人都到場觀看他們的女兒初次登臺演出。"
+          },
+          {
+            "en": "He **rolled up** his sleeves and set to work at once.",
+            "zh": "他捲起袖子，立即開始工作。【set to work v. 開始行動，著手工作】"
+          }
+        ]
+      },
+      {
+        "phrase": "roll out the red carpet",
+        "pos": "v.",
+        "zh": "隆重歡迎",
+        "syn": "welcome",
+        "emojis": "🟥🤝🎉",
+        "caption": "滾開紅毯隆重歡迎",
+        "examples": [
+          {
+            "en": "They **rolled out the red carpet** for the visiting president and his party.",
+            "zh": "他們隆重歡迎前來訪問的總統一行人。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "fight off",
+        "zh": "v. 擊退"
+      },
+      {
+        "en": "roll by",
+        "zh": "v. (歲月)逝去，駛過"
+      },
+      {
+        "en": "flood in",
+        "zh": "v. 湧入，湧進"
+      },
+      {
+        "en": "wrap up",
+        "zh": "v. 包起來"
+      }
+    ]
+  },
+  {
+    "num": 218,
+    "word": "round",
+    "ipa": "[raund]",
+    "meaning": "n. 圓，圓形物  adj. 圓的，球形的  v. 弄圓，使成圓形，繞行，完成",
+    "hook": "ROUND(圓)＝繞成一圈，可修飾圓滑、聚攏或突襲",
+    "cards": [
+      {
+        "phrase": "round off",
+        "pos": "v.",
+        "zh": "弄圓；以～結束",
+        "syn": "finish",
+        "emojis": "🪵✨🎶",
+        "caption": "把稜角磨圓完美收尾",
+        "examples": [
+          {
+            "en": "**Round off** the corners of the table please.",
+            "zh": "請把桌子的角刨成圓形。"
+          },
+          {
+            "en": "We **rounded off** the party by singing popular songs.",
+            "zh": "我們唱著流行歌曲結束了晚會。"
+          }
+        ]
+      },
+      {
+        "phrase": "round on(upon)",
+        "pos": "v.",
+        "zh": "襲擊(某人)；告密",
+        "syn": "turn on",
+        "emojis": "😠↪️🗣️",
+        "caption": "突然轉身反撲或告密",
+        "examples": [
+          {
+            "en": "He **rounded on** her fiercely.",
+            "zh": "他突然氣勢洶洶地向她撲去。【fiercely [ˋfɪrslɪ] adv. 猛烈地】"
+          },
+          {
+            "en": "He was not so bad as to **round on** his comrades.",
+            "zh": "他不是壞得會出賣自己戰友的那種人。"
+          }
+        ]
+      },
+      {
+        "phrase": "round up",
+        "pos": "v.",
+        "zh": "聚集；抓住(罪犯)",
+        "syn": "gather",
+        "emojis": "🐄🤠🚔",
+        "caption": "圍成一圈趕聚或逮捕",
+        "examples": [
+          {
+            "en": "The farmer **rounded up** the cows for milking.",
+            "zh": "那農夫趕聚乳牛來擠奶。"
+          },
+          {
+            "en": "The police finally **rounded up** the criminal.",
+            "zh": "警察終於抓住了那名罪犯。"
+          }
+        ]
+      },
+      {
+        "phrase": "round out",
+        "pos": "v.",
+        "zh": "胖得圓滾滾的，變得豐滿；完成",
+        "syn": "fill out",
+        "emojis": "🍎✨👌",
+        "caption": "身材線條變得圓潤飽滿",
+        "examples": [
+          {
+            "en": "As she grew older, she **rounded out** in the right place.",
+            "zh": "隨著年齡的增長，她的身材變得豐滿勻稱起來。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "tell on (sb.)",
+        "zh": "v. 告發(某人)"
+      },
+      {
+        "en": "allude to",
+        "zh": "v. 提到，暗指"
+      },
+      {
+        "en": "wind up",
+        "zh": "v. 使結束"
+      },
+      {
+        "en": "catch up with",
+        "zh": "v. 抓住，逮捕"
+      }
+    ]
+  },
+  {
+    "num": 219,
+    "word": "rub",
+    "ipa": "[rʌb]",
+    "meaning": "v. 擦，摩擦",
+    "hook": "RUB(擦)＝表面來回摩擦，可擦掉、按摩或磨合相處",
+    "cards": [
+      {
+        "phrase": "rub out",
+        "pos": "v.",
+        "zh": "擦掉，消失",
+        "syn": "erase",
+        "emojis": "🧽✒️💨",
+        "caption": "用力一擦讓字跡消失",
+        "examples": [
+          {
+            "en": "The ink won't **rub out**.",
+            "zh": "這種墨水擦不掉。"
+          }
+        ]
+      },
+      {
+        "phrase": "rub down",
+        "pos": "v.",
+        "zh": "擦掉，擦乾；按摩；磨光",
+        "syn": "massage",
+        "emojis": "🏃‍♂️💆🪵",
+        "caption": "擦乾汗水、按摩或磨光",
+        "examples": [
+          {
+            "en": "The athletes **rubbed** themselves **down** with coarse towels.",
+            "zh": "運動員們用粗毛巾擦身。"
+          },
+          {
+            "en": "The athletes were **rubbed down** after the training.",
+            "zh": "訓練結束後，運動員們都要按摩一下，以放鬆肌肉。"
+          }
+        ]
+      },
+      {
+        "phrase": "rub shoulders/elbows with",
+        "pos": "v.",
+        "zh": "與人交際",
+        "syn": "mingle",
+        "emojis": "🤝🥂👥",
+        "caption": "並肩擦肘與人打交道",
+        "examples": [
+          {
+            "en": "We don't **rub shoulders with** such arrogant people.",
+            "zh": "我們不和這種狂妄自大的人來往。【arrogant ['ærəgənt] adj. 傲慢的】"
+          }
+        ]
+      },
+      {
+        "phrase": "rub (sb.) the right way",
+        "pos": "v.",
+        "zh": "使高興；撫慰",
+        "syn": "flatter",
+        "emojis": "🐱💕👔",
+        "caption": "順毛輕撫讓人心情大好",
+        "examples": [
+          {
+            "en": "He was promoted again and again because he knew how to **rub** his boss **the right way**.",
+            "zh": "因為他會拍老闆的馬屁，所以一再得到升遷。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "rub along (=rub on; rub through)",
+        "zh": "v. 相處，相安無事"
+      },
+      {
+        "en": "get along with",
+        "zh": "v. 與～相處"
+      },
+      {
+        "en": "mop up",
+        "zh": "v. 擦掉；結束，完成"
+      },
+      {
+        "en": "fawn on/upon",
+        "zh": "v. 奉承，討好"
+      }
+    ]
+  },
+  {
+    "num": 220,
+    "word": "run",
+    "ipa": "[rʌn]",
+    "meaning": "v. 跑，奔，逃跑",
+    "hook": "RUN(跑)＝雙腳疾奔，從巧遇、相撞到脫離掌控狂奔",
+    "cards": [
+      {
+        "phrase": "run across",
+        "pos": "v.",
+        "zh": "偶然發現，偶遇；追求",
+        "syn": "encounter",
+        "emojis": "📰👀✨",
+        "caption": "跑著跑著意外撞見好物",
+        "examples": [
+          {
+            "en": "I **ran across** the article in yesterday's newspaper.",
+            "zh": "我在昨天的報紙上偶然發現了這篇文章。"
+          }
+        ]
+      },
+      {
+        "phrase": "run away with",
+        "pos": "v.",
+        "zh": "使(某人)失去控制；輕易相信，匆匆接受",
+        "syn": "carry away",
+        "emojis": "🐎💨😵",
+        "caption": "情緒脫韁帶著人亂跑",
+        "examples": [
+          {
+            "en": "Don't let your enthusiasm **run away with** you.",
+            "zh": "不要讓你的熱情使你失去了控制。"
+          },
+          {
+            "en": "Don't **run away with** the idea that you needn't work.",
+            "zh": "不要輕易認為你不需要工作。"
+          }
+        ]
+      },
+      {
+        "phrase": "run away/off",
+        "pos": "v.",
+        "zh": "擅自離開，逃跑",
+        "syn": "flee",
+        "emojis": "🏃🚪💨",
+        "caption": "頭也不回拔腿逃離",
+        "examples": [
+          {
+            "en": "She **ran away** and left her family.",
+            "zh": "她離家出走了。"
+          }
+        ]
+      },
+      {
+        "phrase": "run back over",
+        "pos": "v.",
+        "zh": "回顧，重溫",
+        "syn": "review",
+        "emojis": "⏪🧠🎞️",
+        "caption": "思緒倒帶重跑一遍",
+        "examples": [
+          {
+            "en": "I let my thoughts **run back over** my childhood.",
+            "zh": "我在回顧我的童年。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "run against",
+        "zh": "v. 猛撞"
+      },
+      {
+        "en": "run along",
+        "zh": "v. 走開，離開"
+      },
+      {
+        "en": "come across",
+        "zh": "v. 偶遇"
+      },
+      {
+        "en": "fall for",
+        "zh": "v. 輕信，上當；迷戀"
+      }
+    ]
+  },
+  {
+    "num": 221,
+    "word": "run",
+    "ipa": "[rʌn]",
+    "meaning": "v. 跑，奔，逃跑",
+    "hook": "RUN(跑)＝持續奔走不歇，遇事撞入、追捕或參選到底",
+    "cards": [
+      {
+        "phrase": "run into",
+        "pos": "v.",
+        "zh": "偶然碰見；遭遇到，陷入",
+        "syn": "bump into",
+        "emojis": "🚶💥😲",
+        "caption": "轉角一跑撞見熟人麻煩",
+        "examples": [
+          {
+            "en": "I **ran into** him on the street yesterday evening.",
+            "zh": "昨天晚上，我在街上偶然碰見了他。"
+          },
+          {
+            "en": "He has **run into** trouble on his job.",
+            "zh": "他在工作中遇到了困難。"
+          }
+        ]
+      },
+      {
+        "phrase": "run down",
+        "pos": "v.",
+        "zh": "貶低；追捕",
+        "syn": "belittle",
+        "emojis": "🗣️👎🚔",
+        "caption": "把人踩低或一路追捕",
+        "examples": [
+          {
+            "en": "She is jealous of your success, that's why she's always **running** you **down**.",
+            "zh": "她嫉妒你的成功，這就是她總是講你壞話的原因。"
+          },
+          {
+            "en": "The police **ran** the jewel thieves **down** after a long search.",
+            "zh": "警察經過長時間搜查，終於抓獲了盜竊珠寶的小偷。"
+          }
+        ]
+      },
+      {
+        "phrase": "run for",
+        "pos": "v.",
+        "zh": "競選(公職)",
+        "syn": "campaign",
+        "emojis": "🏃🏛️🗳️",
+        "caption": "卯足勁奔向公職競選",
+        "examples": [
+          {
+            "en": "Who will **run for** the President next year?",
+            "zh": "明年誰將競選總統？"
+          }
+        ]
+      },
+      {
+        "phrase": "run on",
+        "pos": "v.",
+        "zh": "繼續",
+        "syn": "continue",
+        "emojis": "⏳🏃🔄",
+        "caption": "時間不停繼續往前跑",
+        "examples": [
+          {
+            "en": "The war could **run on** for another year yet.",
+            "zh": "這場戰爭有可能還要延續一年。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "run in",
+        "zh": "v. 非正式地訪問，順便看望"
+      },
+      {
+        "en": "get into",
+        "zh": "v. 陷入"
+      },
+      {
+        "en": "keep on",
+        "zh": "v. 繼續"
+      },
+      {
+        "en": "use up",
+        "zh": "v. 用完"
+      }
+    ]
+  }
+]

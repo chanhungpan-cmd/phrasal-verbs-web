@@ -1,0 +1,1002 @@
+[
+  {
+    "num": 100,
+    "word": "eat",
+    "ipa": "[it]",
+    "meaning": "v. 吃，腐蝕",
+    "hook": "張口一口口啃食→吃光、消耗，也像蟲蛀般腐蝕或煩擾內心",
+    "cards": [
+      {
+        "phrase": "eat at",
+        "pos": "v.",
+        "zh": "打擾，使煩惱",
+        "syn": "bother",
+        "emojis": "🐛🧠😣",
+        "caption": "像蟲啃咬心頭＝使煩惱",
+        "examples": [
+          {
+            "en": "What **ate at** her was not what you had said but something else.",
+            "zh": "使她煩惱的事不是你所說的，而是其他事情。"
+          }
+        ]
+      },
+      {
+        "phrase": "eat up",
+        "pos": "v.",
+        "zh": "吃光；用完；使苦惱",
+        "syn": "consume",
+        "emojis": "🥗😋🍽️",
+        "caption": "一口氣吃到見底＝吃光用完",
+        "examples": [
+          {
+            "en": "Make sure the children **eat** their vegetables **up**!",
+            "zh": "一定要讓孩子們把蔬菜吃光。"
+          },
+          {
+            "en": "Extravagance **ate up** his inheritance.",
+            "zh": "奢侈的生活耗盡了他繼承的遺產。"
+          }
+        ]
+      },
+      {
+        "phrase": "eat away",
+        "pos": "v.",
+        "zh": "(逐漸)腐蝕，消耗；連續不斷地吃",
+        "syn": "erode",
+        "emojis": "💸📉🫠",
+        "caption": "一點點被啃走＝逐漸腐蝕",
+        "examples": [
+          {
+            "en": "Our money was **eaten away** by inflation.",
+            "zh": "我們的錢都被通貨膨脹吞蝕了。"
+          },
+          {
+            "en": "They have been **eating away** for more than three hours.",
+            "zh": "他們一連吃了三個多小時。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "give sb. a pain",
+        "zh": "使～煩惱，令人討厭"
+      },
+      {
+        "en": "break one's promise",
+        "zh": "食言"
+      },
+      {
+        "en": "use up",
+        "zh": "用完"
+      },
+      {
+        "en": "eat dirt",
+        "zh": "忍氣吞聲，認輸"
+      }
+    ]
+  },
+  {
+    "num": 101,
+    "word": "eat",
+    "ipa": "[it]",
+    "meaning": "v. 吃，腐蝕",
+    "hook": "「吃」延伸場景：在家/外出吃，或把說出口的話吞回(食言)",
+    "cards": [
+      {
+        "phrase": "eat in",
+        "pos": "v.",
+        "zh": "在家吃飯",
+        "syn": "dine in",
+        "emojis": "🏠🍲🥢",
+        "caption": "待在屋內吃飯＝在家吃",
+        "examples": [
+          {
+            "en": "Are we **eating in** tonight?",
+            "zh": "今晚我們在家吃飯嗎？"
+          }
+        ]
+      },
+      {
+        "phrase": "eat one's words",
+        "pos": "v.",
+        "zh": "食言，收回自己說過的話",
+        "syn": "retract",
+        "emojis": "🗣️😋🙊",
+        "caption": "把說過的話吞回＝食言",
+        "examples": [
+          {
+            "en": "Don't boast too much! You will be forced to **eat your words** one day.",
+            "zh": "不要吹牛得太厲害，總有一天，你不得不收回你說過的話。"
+          }
+        ]
+      },
+      {
+        "phrase": "eat out",
+        "pos": "v.",
+        "zh": "在餐館吃飯；使生鏽，使腐爛",
+        "syn": "dine out",
+        "emojis": "🍽️🥂🏪",
+        "caption": "走出家門去吃＝在外用餐",
+        "examples": [
+          {
+            "en": "We need a babysitter tonight, because we are **eating out**.",
+            "zh": "今晚我們需要一名保姆，因為我們要在出去用餐。"
+          },
+          {
+            "en": "Rust has **eaten out** the sword.",
+            "zh": "劍已經生鏽了。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "eat into",
+        "zh": "花費掉；腐蝕"
+      },
+      {
+        "en": "dine out",
+        "zh": "外出吃飯"
+      },
+      {
+        "en": "dine in",
+        "zh": "在家吃飯"
+      },
+      {
+        "en": "eat one's heart out",
+        "zh": "憂傷過度，心如刀割"
+      }
+    ]
+  },
+  {
+    "num": 102,
+    "word": "even",
+    "ipa": "['ivən]",
+    "meaning": "adv. [加強語氣]甚至；即使，恰好，正當  vt. 使平坦，使相等",
+    "hook": "本義「平坦均等」→拉平路面與帳目，引申恰好、甚至",
+    "cards": [
+      {
+        "phrase": "even out",
+        "pos": "v.",
+        "zh": "使(表面等)平坦或光滑；穩定",
+        "syn": "flatten",
+        "emojis": "🛣️🚜📏",
+        "caption": "把高低推平出來＝平坦穩定",
+        "examples": [
+          {
+            "en": "The workers are busy **evening out** the surface of the road.",
+            "zh": "工人們正忙著平整路面。"
+          },
+          {
+            "en": "It is expected that prices will **even out** next year.",
+            "zh": "預料明年的物價會穩定。"
+          }
+        ]
+      },
+      {
+        "phrase": "even up",
+        "pos": "v.",
+        "zh": "平均；使(帳目等)平衡；使～成為平局",
+        "syn": "balance",
+        "emojis": "⚖️💰🤝",
+        "caption": "把差距拉上來齊平＝打平",
+        "examples": [
+          {
+            "en": "To **even** things **up**, you'd better give me more money.",
+            "zh": "為了公平起見，你得多給我一點錢。"
+          },
+          {
+            "en": "The two teams **evened up** their score.",
+            "zh": "這兩隊打成平局。"
+          }
+        ]
+      },
+      {
+        "phrase": "even if/though",
+        "pos": "adv.",
+        "zh": "即使，縱使",
+        "syn": "although",
+        "emojis": "🌧️🚶‍♂️💪",
+        "caption": "就算有阻礙仍持平＝即使",
+        "examples": [
+          {
+            "en": "I won't mind **even if** he doesn't come.",
+            "zh": "即使他不來，我也不介意。"
+          }
+        ]
+      },
+      {
+        "phrase": "even as",
+        "pos": "prep.",
+        "zh": "正如",
+        "syn": "just as",
+        "emojis": "🎯🔮✨",
+        "caption": "和預料完全齊平＝正如",
+        "examples": [
+          {
+            "en": "It happened **even as** he had expected.",
+            "zh": "事情正如他所料的那樣發生了。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "even so",
+        "zh": "雖然如此"
+      },
+      {
+        "en": "even then",
+        "zh": "儘管那樣，即使在那時"
+      },
+      {
+        "en": "even now",
+        "zh": "儘管這樣，正好在現在"
+      },
+      {
+        "en": "level off",
+        "zh": "穩定，達到平衡"
+      }
+    ]
+  },
+  {
+    "num": 103,
+    "word": "face",
+    "ipa": "[fes]",
+    "meaning": "n. 臉，表面；  v. 面對，面臨",
+    "hook": "「臉與表面」→朝向就是面對，只看表面就是面值",
+    "cards": [
+      {
+        "phrase": "face about",
+        "pos": "v.",
+        "zh": "向後轉；改變主意",
+        "syn": "turn around",
+        "emojis": "💂🔄↩️",
+        "caption": "把臉轉向後方＝向後轉",
+        "examples": [
+          {
+            "en": "The troop was ordered to **face about**.",
+            "zh": "軍隊被命令向後轉。"
+          },
+          {
+            "en": "It is no time to **face about** now.",
+            "zh": "現在已不是改變主意的時候。"
+          }
+        ]
+      },
+      {
+        "phrase": "face to face",
+        "pos": "adv.",
+        "zh": "面對面地",
+        "syn": "in person",
+        "emojis": "🧑👀🧑",
+        "caption": "臉對著臉相見＝面對面",
+        "examples": [
+          {
+            "en": "His ambition was to meet his favorite pop star **face to face**.",
+            "zh": "他希望見到自己最喜歡的流行歌星。"
+          }
+        ]
+      },
+      {
+        "phrase": "face up to",
+        "pos": "v.",
+        "zh": "勇敢地面對",
+        "syn": "confront",
+        "emojis": "🧗😤🔥",
+        "caption": "抬起臉迎向前方＝勇敢面對",
+        "examples": [
+          {
+            "en": "They were determined to **face up to** the difficulties.",
+            "zh": "他們決心勇敢面對困難。"
+          }
+        ]
+      },
+      {
+        "phrase": "face value",
+        "pos": "n.",
+        "zh": "面值；表面意思",
+        "syn": "nominal value",
+        "emojis": "💵🏷️🎭",
+        "caption": "臉面上的數值＝表面意思",
+        "examples": [
+          {
+            "en": "Mary took his stories at **face value** and did not know he was joking.",
+            "zh": "瑪麗對他的故事信以為真，卻不知道他是在開玩笑。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "be up against",
+        "zh": "面臨"
+      },
+      {
+        "en": "be confronted with",
+        "zh": "面臨"
+      },
+      {
+        "en": "in the face of",
+        "zh": "面對"
+      },
+      {
+        "en": "put a bold front on",
+        "zh": "勇敢地面對"
+      }
+    ]
+  },
+  {
+    "num": 104,
+    "word": "fade",
+    "ipa": "[fed]",
+    "meaning": "vi. (聲音等)減弱下去，褪色，消失，枯萎，凋謝  vt. 使褪色",
+    "hook": "原指「葉片枯萎褪色」→色彩變淡、聲音漸弱，畫面淡入淡出",
+    "cards": [
+      {
+        "phrase": "fade away",
+        "pos": "v.",
+        "zh": "逐漸凋謝(減弱、褪色、衰老等)",
+        "syn": "vanish",
+        "emojis": "🥀🎨👻",
+        "caption": "色彩隨風遠去＝逐漸凋謝",
+        "examples": [
+          {
+            "en": "The color of the table cloth will **fade away** little by little.",
+            "zh": "這桌布的顏色會一點一點地褪掉。"
+          }
+        ]
+      },
+      {
+        "phrase": "fade in",
+        "pos": "v.",
+        "zh": "(使)淡入，漸顯",
+        "syn": "appear",
+        "emojis": "🎬🌅✨",
+        "caption": "畫面慢慢浮現進來＝淡入",
+        "examples": [
+          {
+            "en": "They will **fade in** to an outdoor scene.",
+            "zh": "他們將漸漸進入一個戶外場景。"
+          }
+        ]
+      },
+      {
+        "phrase": "fade out",
+        "pos": "v.",
+        "zh": "淡出，漸弱",
+        "syn": "dim",
+        "emojis": "💡🌆🌑",
+        "caption": "光影慢慢退出銀幕＝淡出",
+        "examples": [
+          {
+            "en": "The lights in the church began to **fade out**.",
+            "zh": "教堂的燈光開始逐漸消失。"
+          },
+          {
+            "en": "**Fade** the scene **out** and then fade in to the street scene.",
+            "zh": "把這個場面漸漸隱去，然後漸漸顯出街上的場景。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "take off",
+        "zh": "減弱；除去"
+      },
+      {
+        "en": "come into focus",
+        "zh": "(某物逐漸)輪廓明顯，清晰"
+      },
+      {
+        "en": "die away",
+        "zh": "漸弱，消失"
+      },
+      {
+        "en": "clear away",
+        "zh": "清除；消失"
+      }
+    ]
+  },
+  {
+    "num": 105,
+    "word": "fall",
+    "ipa": "[fɔl]",
+    "meaning": "v. 落下，下跌，垮臺",
+    "hook": "重心往下墜落→倒塌瓦解、陷入睡眠、退回依靠，或疼痛消退",
+    "cards": [
+      {
+        "phrase": "fall apart",
+        "pos": "v.",
+        "zh": "崩潰，瓦解，失敗",
+        "syn": "collapse",
+        "emojis": "🧱💥💔",
+        "caption": "散落成一塊塊＝崩潰瓦解",
+        "examples": [
+          {
+            "en": "The world's transport systems would **fall apart** without a supply of electricity.",
+            "zh": "如果不供電，全世界的交通系統都將癱瘓。"
+          }
+        ]
+      },
+      {
+        "phrase": "fall asleep",
+        "pos": "v.",
+        "zh": "入睡",
+        "syn": "doze off",
+        "emojis": "🛏️😪💤",
+        "caption": "眼皮垂落進入夢鄉＝入睡",
+        "examples": [
+          {
+            "en": "With one thing and another, I could hardly **fall asleep**.",
+            "zh": "我思緒紛繁，輾轉不能成眠。"
+          }
+        ]
+      },
+      {
+        "phrase": "fall back on",
+        "pos": "v.",
+        "zh": "求助於，依賴；退守",
+        "syn": "rely on",
+        "emojis": "🛡️🔙🤝",
+        "caption": "退回身後的靠山＝依賴求助",
+        "examples": [
+          {
+            "en": "She is completely homeless; I have my parents to **fall back on** at least.",
+            "zh": "她是真正無家可歸，我至少有父母可以依靠。"
+          }
+        ]
+      },
+      {
+        "phrase": "fall away",
+        "pos": "v.",
+        "zh": "消失",
+        "syn": "subside",
+        "emojis": "💊😣💨",
+        "caption": "像落葉飄散遠去＝消失",
+        "examples": [
+          {
+            "en": "If you take this medicine, all your aches and pains will **fall away**.",
+            "zh": "如果你服用這種藥，你所有的疼痛都將會消失。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "fall across",
+        "zh": "遇到"
+      },
+      {
+        "en": "run into",
+        "zh": "偶遇"
+      },
+      {
+        "en": "go to one's dreams",
+        "zh": "入睡，進入夢鄉"
+      },
+      {
+        "en": "depend on",
+        "zh": "依賴"
+      }
+    ]
+  },
+  {
+    "num": 106,
+    "word": "fall",
+    "ipa": "[fɔl]",
+    "meaning": "v. 落下，下跌，垮臺",
+    "hook": "向下掉落延伸：落後、掉出隊伍、計畫落空泡湯或跌落",
+    "cards": [
+      {
+        "phrase": "fall behind",
+        "pos": "v.",
+        "zh": "落後，遲",
+        "syn": "lag",
+        "emojis": "🏃💨🐢",
+        "caption": "掉到隊伍後頭去＝落後",
+        "examples": [
+          {
+            "en": "Given this pressing situation, we must move forward, or we will **fall behind**.",
+            "zh": "形勢逼人，不進則退。"
+          }
+        ]
+      },
+      {
+        "phrase": "fall out",
+        "pos": "v.",
+        "zh": "離隊；爭吵",
+        "syn": "quarrel",
+        "emojis": "😠🗣️💔",
+        "caption": "散出原本隊列＝離隊或鬧翻",
+        "examples": [
+          {
+            "en": "They often **fall out** over some trifles.",
+            "zh": "他們常常為小事而爭吵。"
+          },
+          {
+            "en": "He was told to **fall out**.",
+            "zh": "他被叫出了隊列。"
+          }
+        ]
+      },
+      {
+        "phrase": "fall through",
+        "pos": "v.",
+        "zh": "失敗，成為泡影",
+        "syn": "fail",
+        "emojis": "🕳️📋💧",
+        "caption": "從網縫直接漏掉＝計畫泡湯",
+        "examples": [
+          {
+            "en": "If the rain does not stop till tomorrow, our plan will **fall through**.",
+            "zh": "如果明天雨還不停的話，我們的計畫就泡湯了。"
+          }
+        ]
+      },
+      {
+        "phrase": "fall down",
+        "pos": "v.",
+        "zh": "跌倒(落)",
+        "syn": "tumble",
+        "emojis": "🪜⚠️🤕",
+        "caption": "踩空往下重摔＝跌倒",
+        "examples": [
+          {
+            "en": "If she does not watch the steps she'll **fall down**.",
+            "zh": "如果她不留意臺階，就會跌倒。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "fall off",
+        "zh": "跌落"
+      },
+      {
+        "en": "hang behind",
+        "zh": "落後"
+      },
+      {
+        "en": "cave in",
+        "zh": "塌陷，放棄"
+      },
+      {
+        "en": "break down",
+        "zh": "毀掉，失敗"
+      }
+    ]
+  },
+  {
+    "num": 107,
+    "word": "far",
+    "ipa": "[far]",
+    "meaning": "adj. & adv. (空間或時間)遙遠的(地)",
+    "hook": "「距離遙遠」→遠遠領先、傳到四處、彼此隔閡或差距懸殊",
+    "cards": [
+      {
+        "phrase": "far and away",
+        "pos": "adv.",
+        "zh": "大大地，無疑地",
+        "syn": "by far",
+        "emojis": "🏆🚀🥇",
+        "caption": "把對手遠遠甩開＝無疑第一",
+        "examples": [
+          {
+            "en": "Tom is **far and away** the best lecturer in our department.",
+            "zh": "湯姆無疑是我們系上最好的老師。"
+          }
+        ]
+      },
+      {
+        "phrase": "far and wide",
+        "pos": "adv.",
+        "zh": "到處，廣泛地",
+        "syn": "everywhere",
+        "emojis": "🌸🌬️🌍",
+        "caption": "飄向又遠又廣處＝四處傳開",
+        "examples": [
+          {
+            "en": "The flowers spread their fragrance **far and wide**.",
+            "zh": "花香四溢。"
+          }
+        ]
+      },
+      {
+        "phrase": "far apart",
+        "pos": "adv.",
+        "zh": "離得很遠，分歧很大",
+        "syn": "distant",
+        "emojis": "🧍🏜️🧍",
+        "caption": "分開隔得老遠＝疏遠分歧",
+        "examples": [
+          {
+            "en": "Since then, we've lived **far apart** and never seen each other again.",
+            "zh": "從那以後，我們相隔甚遠並再也沒有見過面。"
+          },
+          {
+            "en": "I didn't know we were so **far apart**.",
+            "zh": "我不知道我們之間的隔閡有這麼深。"
+          }
+        ]
+      },
+      {
+        "phrase": "far cry",
+        "pos": "n.",
+        "zh": "遠距離，懸殊",
+        "syn": "big difference",
+        "emojis": "🖼️🆚🎨",
+        "caption": "喊一聲傳不到的距離＝懸殊",
+        "examples": [
+          {
+            "en": "It's a beautiful painting, but it's a **far cry** from a great art.",
+            "zh": "這幅畫很漂亮，但還稱不上偉大的藝術品。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "no doubt",
+        "zh": "無疑地"
+      },
+      {
+        "en": "all over",
+        "zh": "到處"
+      },
+      {
+        "en": "at a distance from",
+        "zh": "離得很遠"
+      },
+      {
+        "en": "far off",
+        "zh": "(距離)遙遠"
+      }
+    ]
+  },
+  {
+    "num": 108,
+    "word": "fasten",
+    "ipa": "['fæsn]",
+    "meaning": "v. 使固定，集中於，強加於",
+    "hook": "fast(牢)+en→繫牢打結、往下固定，或把注意力扣上",
+    "cards": [
+      {
+        "phrase": "fasten off",
+        "pos": "v.",
+        "zh": "打個結，繫牢",
+        "syn": "tie off",
+        "emojis": "🪡🧵🪢",
+        "caption": "縫到盡頭打結收尾＝繫牢",
+        "examples": [
+          {
+            "en": "When you sew up to this end, **fasten off** the thread.",
+            "zh": "縫到這一頭的時候，把線打個結繫牢。"
+          }
+        ]
+      },
+      {
+        "phrase": "fasten down",
+        "pos": "v.",
+        "zh": "把～固定；確定",
+        "syn": "pin down",
+        "emojis": "📦🔩🚚",
+        "caption": "向下鎖緊不晃動＝固定確定",
+        "examples": [
+          {
+            "en": "**Fasten** the load **down** to keep it from shifting from high speed.",
+            "zh": "把車上東西固定好，以免車速快時挪動。"
+          },
+          {
+            "en": "They are trying to **fasten down** the meaning of the new term.",
+            "zh": "他們正試圖確定這一新術語的意義。"
+          }
+        ]
+      },
+      {
+        "phrase": "fasten on",
+        "pos": "v.",
+        "zh": "把～強加於；集中於；堅持",
+        "syn": "fix on",
+        "emojis": "👉🎯😤",
+        "caption": "死死扣在目標上＝強加或專注",
+        "examples": [
+          {
+            "en": "They're trying to **fasten** the blame **on** others.",
+            "zh": "他們想嫁禍於人。"
+          },
+          {
+            "en": "**Fasten on** what the teacher is saying.",
+            "zh": "注意老師所講的。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "fix on",
+        "zh": "確定"
+      },
+      {
+        "en": "fix the blame on (sb.)",
+        "zh": "歸罪於～"
+      },
+      {
+        "en": "focus on",
+        "zh": "集中於"
+      },
+      {
+        "en": "adhere to",
+        "zh": "堅持"
+      }
+    ]
+  },
+  {
+    "num": 109,
+    "word": "feed",
+    "ipa": "[fid]",
+    "meaning": "v. 餵養，靠～為生",
+    "hook": "以「餵養供給」為核心→回餵訊息成反饋，或餵到滿溢變厭倦",
+    "cards": [
+      {
+        "phrase": "feed back",
+        "pos": "v.",
+        "zh": "反饋，回饋，反應",
+        "syn": "report back",
+        "emojis": "📊🔄💬",
+        "caption": "把消息回傳回去＝反饋",
+        "examples": [
+          {
+            "en": "The salesmen **feed back** the information to the firm about the sales.",
+            "zh": "推銷員們將銷售情況反應給公司。"
+          }
+        ]
+      },
+      {
+        "phrase": "feed up",
+        "pos": "v.",
+        "zh": "供給～營養，養胖；(～with)厭倦",
+        "syn": "fatten / bore",
+        "emojis": "🍲💪😒",
+        "caption": "餵飽養胖，餵到滿＝厭倦",
+        "examples": [
+          {
+            "en": "You are very weak after your illness, so we'll have to **feed** you **up**.",
+            "zh": "病後你很虛弱，我們得把你養胖起來。"
+          },
+          {
+            "en": "I am **fed up** with all this argument.",
+            "zh": "我受夠了這種爭論。"
+          }
+        ]
+      },
+      {
+        "phrase": "feed off",
+        "pos": "v.",
+        "zh": "依靠～提供的東西維持(生活)",
+        "syn": "live off",
+        "emojis": "🐪🔋🌵",
+        "caption": "從儲備吸取養分＝依賴維生",
+        "examples": [
+          {
+            "en": "When fresh food and water are not available, the camel can **feed off** its hump.",
+            "zh": "在缺乏新鮮食物和水時，駱駝能以自己的駝峰為營養來源。"
+          }
+        ]
+      },
+      {
+        "phrase": "feed on",
+        "pos": "v.",
+        "zh": "以～為食",
+        "syn": "live on",
+        "emojis": "🦇🦟🍽️",
+        "caption": "靠特定食物進食＝以～為食",
+        "examples": [
+          {
+            "en": "Bats fly at night and **feed on** insects.",
+            "zh": "蝙蝠在夜間飛行，以昆蟲為食。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "make a living",
+        "zh": "謀生"
+      },
+      {
+        "en": "live by",
+        "zh": "以～維生"
+      },
+      {
+        "en": "scrape along",
+        "zh": "勉強糊口"
+      },
+      {
+        "en": "be tired of",
+        "zh": "厭倦"
+      }
+    ]
+  },
+  {
+    "num": 110,
+    "word": "feel",
+    "ipa": "[fil]",
+    "meaning": "v. 觸摸，試探，感覺",
+    "hook": "從「用手摸索」到「用心感受」→找物、探口風、同情或勝任",
+    "cards": [
+      {
+        "phrase": "feel up to",
+        "pos": "v.",
+        "zh": "感到有力氣去做；感到能勝任",
+        "syn": "be capable of",
+        "emojis": "🔋💪✅",
+        "caption": "體力夠得上任務＝能勝任",
+        "examples": [
+          {
+            "en": "If you **feel up to** it, we could walk into town after lunch.",
+            "zh": "你要是走得動，咱們午飯後可以走著進城。"
+          },
+          {
+            "en": "He **doesn't feel up to** the task.",
+            "zh": "他覺得擔當不了這項任務。"
+          }
+        ]
+      },
+      {
+        "phrase": "feel for",
+        "pos": "v.",
+        "zh": "摸索，同情",
+        "syn": "grope for / pity",
+        "emojis": "🤲👓🥺",
+        "caption": "伸手摸尋，也為人感傷＝同情",
+        "examples": [
+          {
+            "en": "Blinded by the soap, he had to **feel for** his glasses.",
+            "zh": "他被肥皂弄得睜不開眼，只好用手摸索著找眼鏡。"
+          },
+          {
+            "en": "I **feel for** him in his sorrow.",
+            "zh": "我很同情他的悲傷。"
+          }
+        ]
+      },
+      {
+        "phrase": "feel out",
+        "pos": "v.",
+        "zh": "試探出",
+        "syn": "sound out",
+        "emojis": "🕵️💬🔍",
+        "caption": "伸手輕探對方底細＝試探出",
+        "examples": [
+          {
+            "en": "He was trying to **feel** us **out**.",
+            "zh": "他想要探我們的底。"
+          }
+        ]
+      },
+      {
+        "phrase": "feel with",
+        "pos": "v.",
+        "zh": "與～有同感；同情",
+        "syn": "sympathize with",
+        "emojis": "🎻❤️🤝",
+        "caption": "心情與對方同頻＝有同感",
+        "examples": [
+          {
+            "en": "To be a good composer, one must **feel with** the people and create the music they need.",
+            "zh": "要成為一名優秀的作曲家，就必須和大眾有共同的感情，創造他們需要的音樂。"
+          },
+          {
+            "en": "I **feel with** you deeply.",
+            "zh": "我對你深表同情。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "feel about",
+        "zh": "摸索"
+      },
+      {
+        "en": "grope for",
+        "zh": "摸索"
+      },
+      {
+        "en": "spy out",
+        "zh": "偵察出"
+      },
+      {
+        "en": "be competent for",
+        "zh": "勝任"
+      }
+    ]
+  },
+  {
+    "num": 111,
+    "word": "fight",
+    "ipa": "[faɪt]",
+    "meaning": "v. 打仗",
+    "hook": "握拳相搏→對抗外敵、壓制情緒、擊退對手或打到底分勝負",
+    "cards": [
+      {
+        "phrase": "fight against",
+        "pos": "v.",
+        "zh": "對抗",
+        "syn": "oppose",
+        "emojis": "⚔️🛡️🏴",
+        "caption": "正面迎戰敵對一方＝對抗",
+        "examples": [
+          {
+            "en": "The two countries were leagued together to **fight against** another country.",
+            "zh": "這兩個國家結成同盟國來對付另一個國家。"
+          }
+        ]
+      },
+      {
+        "phrase": "fight it out",
+        "pos": "v.",
+        "zh": "一決雌雄，徹底解決",
+        "syn": "settle by fighting",
+        "emojis": "🥊🔥🏁",
+        "caption": "打到出結果才罷休＝一決雌雄",
+        "examples": [
+          {
+            "en": "He set his teeth and prepared to **fight it out**.",
+            "zh": "他咬緊牙關準備決一死戰。"
+          }
+        ]
+      },
+      {
+        "phrase": "fight down",
+        "pos": "v.",
+        "zh": "努力抑制，克服",
+        "syn": "suppress",
+        "emojis": "😰🥊😌",
+        "caption": "把焦躁打壓下去＝努力抑制",
+        "examples": [
+          {
+            "en": "He tried to **fight down** his anxiety.",
+            "zh": "他努力克制他的焦慮。"
+          }
+        ]
+      },
+      {
+        "phrase": "fight off",
+        "pos": "v.",
+        "zh": "擊退，克服",
+        "syn": "repel",
+        "emojis": "🛡️💥🏃",
+        "caption": "把進犯者打跑＝擊退克服",
+        "examples": [
+          {
+            "en": "They were determined to be united as one and **fight off** the invaders.",
+            "zh": "他們決心團結一致，打敗侵略者。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "fight hand to hand",
+        "zh": "交手戰，肉搏"
+      },
+      {
+        "en": "hold back",
+        "zh": "克制"
+      },
+      {
+        "en": "do or die",
+        "zh": "決一死戰，盡力而為"
+      },
+      {
+        "en": "beat back",
+        "zh": "擊退"
+      }
+    ]
+  }
+]

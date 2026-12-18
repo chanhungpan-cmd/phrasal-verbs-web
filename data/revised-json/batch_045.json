@@ -1,0 +1,1024 @@
+[
+  {
+    "num": 45,
+    "word": "beat",
+    "ipa": "[bit]",
+    "meaning": "n. 敲打，拍子，巡邏區域  v. 打，打敗",
+    "hook": "反覆重擊(beat)→擊退壓制、規律敲打成節拍",
+    "cards": [
+      {
+        "phrase": "beat back",
+        "pos": "v.",
+        "zh": "擊退；逼退",
+        "syn": "repel",
+        "emojis": "🛡️⚔️🔙",
+        "caption": "舉盾猛擊逼退敵軍",
+        "examples": [
+          {
+            "en": "They **beat back** the enemy.",
+            "zh": "他們擊退了敵人。"
+          }
+        ]
+      },
+      {
+        "phrase": "beat (sth.) into (sb.)",
+        "pos": "v.",
+        "zh": "反覆對（對人）講（某事）",
+        "syn": "drill into",
+        "emojis": "🗣️🔨🧠",
+        "caption": "把道理敲進腦袋裡",
+        "examples": [
+          {
+            "en": "I'll **beat** some sense **into** him.",
+            "zh": "我要教他懂點道理。"
+          }
+        ]
+      },
+      {
+        "phrase": "beat down",
+        "pos": "v.",
+        "zh": "（太陽等）照射；擊敗；殺價，討價還價",
+        "syn": "crush / haggle",
+        "emojis": "☀️💥📉",
+        "caption": "烈日猛曬或把價壓低",
+        "examples": [
+          {
+            "en": "The sun **beat down** on his neck and shoulders.",
+            "zh": "陽光照在他的脖子和肩膀上。"
+          },
+          {
+            "en": "Can we **beat down** the price?",
+            "zh": "我們能把價格壓下來嗎？"
+          }
+        ]
+      },
+      {
+        "phrase": "beat somebody black and blue",
+        "pos": "v.",
+        "zh": "把(人)打得遍體鱗傷",
+        "syn": "bruise badly",
+        "emojis": "👊💢🟣",
+        "caption": "打到身上青一塊紫一塊",
+        "examples": [
+          {
+            "en": "She **beat** the poor boy **black and blue**.",
+            "zh": "她把那個可憐的男孩打得遍體鱗傷。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "beat down to bedrock",
+        "zh": "追根究底"
+      },
+      {
+        "en": "beat off",
+        "zh": "打退"
+      },
+      {
+        "en": "beat about the bush",
+        "zh": "拐彎抹角，旁敲側擊"
+      },
+      {
+        "en": "on the beat",
+        "zh": "合拍子"
+      }
+    ]
+  },
+  {
+    "num": 46,
+    "word": "bit",
+    "ipa": "[bɪt]",
+    "meaning": "n. 小塊，少量，片刻。",
+    "hook": "咬(bite)下一小口＝bit→一點點、一小塊、片刻",
+    "cards": [
+      {
+        "phrase": "a bit",
+        "pos": "adv.",
+        "zh": "一點兒",
+        "syn": "slightly",
+        "emojis": "🤏📏✨",
+        "caption": "只差那麼一點點距離",
+        "examples": [
+          {
+            "en": "Move up **a bit**.",
+            "zh": "稍微向上挪一下。"
+          },
+          {
+            "en": "The dress is **a bit** big for me.",
+            "zh": "這件衣服對我而言，有點大。"
+          }
+        ]
+      },
+      {
+        "phrase": "a bit of",
+        "pos": "adj.",
+        "zh": "一點兒，有幾分",
+        "syn": "some",
+        "emojis": "🧀🔪🤏",
+        "caption": "切下一小塊來嚐嚐",
+        "examples": [
+          {
+            "en": "He knows **a bit of** Spanish.",
+            "zh": "他懂一點西班牙語。"
+          },
+          {
+            "en": "It's **a bit of** a gamble.",
+            "zh": "這有一點兒冒險。"
+          }
+        ]
+      },
+      {
+        "phrase": "quite a bit (of)",
+        "pos": "adv.",
+        "zh": "相當(多)",
+        "syn": "a lot",
+        "emojis": "⏳📚📈",
+        "caption": "累積起來相當可觀",
+        "examples": [
+          {
+            "en": "The plane is rocking **quite a bit**.",
+            "zh": "飛機搖晃得很厲害。"
+          },
+          {
+            "en": "It takes **quite a bit of** time to get from London to Glasgow.",
+            "zh": "從倫敦到格拉斯哥要花很多時間。"
+          }
+        ]
+      },
+      {
+        "phrase": "bit by bit",
+        "pos": "adv.",
+        "zh": "漸漸，一點一點地",
+        "syn": "gradually",
+        "emojis": "🪨🔨🗿",
+        "caption": "一點一滴慢慢雕出成品",
+        "examples": [
+          {
+            "en": "The opposition team gained ground **bit by bit**.",
+            "zh": "對方球隊漸漸地占了上風。【gain ground v. 進展，發展】"
+          },
+          {
+            "en": "The artist cut away the marble **bit by bit**.",
+            "zh": "藝術家一點一點地雕刻大理石。【cut away v. 切掉，砍掉】"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "a little",
+        "zh": "少量，少許"
+      },
+      {
+        "en": "a little of",
+        "zh": "少許，一點"
+      },
+      {
+        "en": "little by little",
+        "zh": "漸漸"
+      },
+      {
+        "en": "quite a little",
+        "zh": "許多，豐富"
+      }
+    ]
+  },
+  {
+    "num": 47,
+    "word": "blind",
+    "ipa": "[blaɪnd]",
+    "meaning": "adj. 瞎的，盲目的",
+    "hook": "眼前拉上遮光簾(blind)→看不見、盲目不察",
+    "cards": [
+      {
+        "phrase": "blind spot",
+        "pos": "n.",
+        "zh": "盲點，(自己)注意不到的弱點",
+        "syn": "weak spot",
+        "emojis": "🚗🪞⚠️",
+        "caption": "後照鏡看不到的死角",
+        "examples": [
+          {
+            "en": "I have a **blind spot** where modern art is concerned.",
+            "zh": "我對於現代藝術一竅不通。"
+          }
+        ]
+      },
+      {
+        "phrase": "blind alley",
+        "pos": "n.",
+        "zh": "死胡同；(事物的)困境；沒有前途的職業等",
+        "syn": "dead end",
+        "emojis": "🚶‍♂️🧱🚫",
+        "caption": "走進前方封死的窄巷",
+        "examples": [
+          {
+            "en": "His present job seemed to be a **blind alley**.",
+            "zh": "他現在的職業看來沒什麼前途。"
+          }
+        ]
+      },
+      {
+        "phrase": "go blind",
+        "pos": "v.",
+        "zh": "失明",
+        "syn": "lose sight",
+        "emojis": "👁️🌑🦯",
+        "caption": "雙眼漸暗失去視力",
+        "examples": [
+          {
+            "en": "An eye for an eye, and we all **go blind**.",
+            "zh": "以牙還牙，兩敗俱傷。"
+          }
+        ]
+      },
+      {
+        "phrase": "turn a blind eye to",
+        "pos": "v.",
+        "zh": "睜一隻眼閉一隻眼；視而不見",
+        "syn": "ignore",
+        "emojis": "👀🙈💼",
+        "caption": "故意閉眼裝作沒看見",
+        "examples": [
+          {
+            "en": "Don't **turn a blind eye to** matters that concern the people's welfare.",
+            "zh": "不要對人民的利益漠然置之。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "go it blind",
+        "zh": "盲目行事；蠻幹"
+      },
+      {
+        "en": "blind drunk",
+        "zh": "喝得爛醉的"
+      },
+      {
+        "en": "be blind to",
+        "zh": "看不見～，對～視若無睹，不能察覺"
+      },
+      {
+        "en": "be as blind as a bat",
+        "zh": "雙目失明，一點也看不見"
+      }
+    ]
+  },
+  {
+    "num": 48,
+    "word": "block",
+    "ipa": "[blak]",
+    "meaning": "n. 木塊  vt. 妨礙",
+    "hook": "大木塊(block)擋在路中間→阻擋、封閉、心理障礙",
+    "cards": [
+      {
+        "phrase": "block sth. off",
+        "pos": "v.",
+        "zh": "擋住；封閉",
+        "syn": "seal off",
+        "emojis": "🚧🚓🛑",
+        "caption": "拉起封鎖線把路擋住",
+        "examples": [
+          {
+            "en": "All the roads out of the town had been **blocked off** by the police.",
+            "zh": "鎮外所有的道路都已被警察封閉。"
+          }
+        ]
+      },
+      {
+        "phrase": "stumbling block",
+        "pos": "n.",
+        "zh": "障礙物，絆腳石",
+        "syn": "obstacle",
+        "emojis": "🚶‍♂️🪨💥",
+        "caption": "路上絆倒人的大石頭",
+        "examples": [
+          {
+            "en": "The chief **stumbling block** to his promotion is his lack of qualifications.",
+            "zh": "資格不符是他晉升的主要障礙。"
+          }
+        ]
+      },
+      {
+        "phrase": "mental block",
+        "pos": "n.",
+        "zh": "【心理】心理障礙；茫然失措",
+        "syn": "mind blank",
+        "emojis": "🧠🧱😵",
+        "caption": "腦袋卡關一片空白",
+        "examples": [
+          {
+            "en": "He has a **mental block** about maths.",
+            "zh": "他一遇到數學就不知所措。"
+          }
+        ]
+      },
+      {
+        "phrase": "a chip off the old block",
+        "pos": "n.",
+        "zh": "相貌(脾氣)和父母一樣的孩子(多指男孩)",
+        "syn": "look-alike",
+        "emojis": "🪵🪓👶",
+        "caption": "跟老爸同個模子刻出",
+        "examples": [
+          {
+            "en": "He is **a chip off the old block**.",
+            "zh": "他是一個酷似父母的孩子。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "block sth. out",
+        "zh": "把～阻止在外"
+      },
+      {
+        "en": "block sth. in",
+        "zh": "把～堵在裡面"
+      },
+      {
+        "en": "block sth. up",
+        "zh": "阻塞"
+      },
+      {
+        "en": "cut blocks with a razor",
+        "zh": "剃刀砍木，用非所當"
+      }
+    ]
+  },
+  {
+    "num": 49,
+    "word": "blood",
+    "ipa": "[blʌd]",
+    "meaning": "n. 血",
+    "hook": "熱血沸騰(blood)vs血液結冰→情緒激動或冷酷",
+    "cards": [
+      {
+        "phrase": "make one's blood run cold",
+        "pos": "v.",
+        "zh": "使某人心驚膽寒",
+        "syn": "terrify",
+        "emojis": "👻🩸🥶",
+        "caption": "嚇到全身血液都結冰",
+        "examples": [
+          {
+            "en": "Reading about the murders **made my blood run cold**.",
+            "zh": "閱讀那些兇手的故事令我毛骨悚然。"
+          }
+        ]
+      },
+      {
+        "phrase": "make one's blood boil",
+        "pos": "v.",
+        "zh": "使某人勃然大怒",
+        "syn": "enrage",
+        "emojis": "🤬🩸🔥",
+        "caption": "氣得熱血滾燙快沸騰",
+        "examples": [
+          {
+            "en": "His constant insults **make my blood boil**.",
+            "zh": "他持續的辱罵使我勃然大怒。"
+          }
+        ]
+      },
+      {
+        "phrase": "in cold blood",
+        "pos": "adv.",
+        "zh": "殘忍地，無情地",
+        "syn": "ruthlessly",
+        "emojis": "🧊🔪😶",
+        "caption": "面無表情冷酷下手",
+        "examples": [
+          {
+            "en": "The little girl was shot **in cold blood**.",
+            "zh": "這名小女孩被殘酷地槍殺了。"
+          }
+        ]
+      },
+      {
+        "phrase": "new blood",
+        "pos": "n.",
+        "zh": "新血；(公司或團體中)新加入的人",
+        "syn": "fresh talent",
+        "emojis": "🏢🧑‍💼✨",
+        "caption": "注入新人帶來新活力",
+        "examples": [
+          {
+            "en": "This company needs an infusion of **new blood**.",
+            "zh": "這家公司需要注入新血（需要新雇員給公司活力）。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "in hot blood",
+        "zh": "激動地，憤怒地"
+      },
+      {
+        "en": "blood for blood",
+        "zh": "血債血還"
+      },
+      {
+        "en": "one's own flesh and blood",
+        "zh": "親骨肉"
+      },
+      {
+        "en": "burst a blood vessel",
+        "zh": "【口】大動肝火，非常激動"
+      }
+    ]
+  },
+  {
+    "num": 50,
+    "word": "blow",
+    "ipa": "[blo]",
+    "meaning": "n. 毆打，突然的打擊。  v. 風吹，吹氣於，叫，喘氣。燒斷(保險絲)；吹",
+    "hook": "強風一吹(blow)→吹熄、爆裂膨脹、情緒如火山爆發",
+    "cards": [
+      {
+        "phrase": "blow out",
+        "pos": "v.",
+        "zh": "吹熄；爆破(尤指輪胎)；燒斷(保險絲等)；飽脹",
+        "syn": "extinguish",
+        "emojis": "🌬️🕯️💨",
+        "caption": "一口氣把燭火吹熄",
+        "examples": [
+          {
+            "en": "The candle was **blown out** by the wind.",
+            "zh": "蠟燭被風吹熄了。"
+          },
+          {
+            "en": "The heat **blew out** the tire.",
+            "zh": "高溫使輪胎爆裂了。"
+          }
+        ]
+      },
+      {
+        "phrase": "blow up",
+        "pos": "v.",
+        "zh": "(使)爆炸，爆發；使膨脹，打氣；大發雷霆",
+        "syn": "explode",
+        "emojis": "💣💥🌋",
+        "caption": "瞬間爆炸或怒火爆發",
+        "examples": [
+          {
+            "en": "A terrorist **blew up** the bus.",
+            "zh": "一名恐怖分子炸毀了這輛公車。"
+          },
+          {
+            "en": "Mother will **blow up** when she finds me playing computer game.",
+            "zh": "當媽媽發現我玩電腦遊戲，就會大發雷霆。"
+          }
+        ]
+      },
+      {
+        "phrase": "blow a fuse",
+        "pos": "v.",
+        "zh": "發狂；大怒",
+        "syn": "lose temper",
+        "emojis": "⚡🔌🤯",
+        "caption": "保險絲燒斷當場暴走",
+        "examples": [
+          {
+            "en": "He **blew a fuse** when he saw what they had done.",
+            "zh": "當他看到了他們的所作所為，他報怒了。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "die away",
+        "zh": "漸漸消失；昏厥"
+      },
+      {
+        "en": "fly into a rage",
+        "zh": "大發雷霆"
+      },
+      {
+        "en": "beside oneself with ~",
+        "zh": "～得發狂，～得要命"
+      },
+      {
+        "en": "walk away with sth.",
+        "zh": "順手拿走某物，輕而易舉地獲得"
+      }
+    ]
+  },
+  {
+    "num": 51,
+    "word": "bird",
+    "ipa": "[bɜd]",
+    "meaning": "n. 鳥",
+    "hook": "鳥兒(bird)飛高看全局→傳話小鳥、稀世珍禽、雙贏",
+    "cards": [
+      {
+        "phrase": "kill two birds with one stone",
+        "pos": "v.",
+        "zh": "一石二鳥，一舉兩得，一箭雙鵰",
+        "syn": "double win",
+        "emojis": "🪨🐦🐦",
+        "caption": "一顆石頭同時中兩鳥",
+        "examples": [
+          {
+            "en": "So that you can **kill two birds with one stone**.",
+            "zh": "這樣你可以一舉兩得。"
+          }
+        ]
+      },
+      {
+        "phrase": "a little bird",
+        "pos": "n.",
+        "zh": "【口】消息靈通人士",
+        "syn": "informant",
+        "emojis": "🐦💬👂",
+        "caption": "小鳥飛來悄悄透漏消息",
+        "examples": [
+          {
+            "en": "**A little bird** told me.",
+            "zh": "有人告訴我了。"
+          }
+        ]
+      },
+      {
+        "phrase": "a rare bird",
+        "pos": "n.",
+        "zh": "不常見到的人(事物)",
+        "syn": "rarity",
+        "emojis": "🦚✨💎",
+        "caption": "難得一見的稀世珍禽",
+        "examples": [
+          {
+            "en": "The woman's beauty made her **a rare bird** indeed.",
+            "zh": "美貌確實使她成了一個絕世佳人。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "bird of one's own hatching",
+        "zh": "自釀之禍，自作之孽"
+      },
+      {
+        "en": "the birds and the bees",
+        "zh": "(可向兒童說明的)關於兩性關係的基本常識"
+      },
+      {
+        "en": "Old birds are not to be caught with chaff.",
+        "zh": "【諺】秕糠捉不到老鳥(老練的人不易上當)。"
+      },
+      {
+        "en": "Each bird loves to hear himself sing.",
+        "zh": "【諺】鳥兒愛聽自己的鳴聲(每個人都欣賞自己的話；文章是自己的好)。"
+      }
+    ]
+  },
+  {
+    "num": 52,
+    "word": "bone",
+    "ipa": "[bon]",
+    "meaning": "n. 骨",
+    "hook": "骨頭(bone)藏在最深處→天性難移、瘦到見骨、核心",
+    "cards": [
+      {
+        "phrase": "bred in the bone",
+        "pos": "adj.",
+        "zh": "與生俱來的，根深蒂固的",
+        "syn": "deep-rooted",
+        "emojis": "🧬🦴🔒",
+        "caption": "深植骨髓裡的本性",
+        "examples": [
+          {
+            "en": "What is **bred in the bone** will never come out of the fresh.",
+            "zh": "江山易改，本性難移。"
+          }
+        ]
+      },
+      {
+        "phrase": "all skin and bone",
+        "pos": "n.",
+        "zh": "皮包骨，非常瘦",
+        "syn": "emaciated",
+        "emojis": "🦴🤒🪶",
+        "caption": "瘦得只剩皮包骨頭",
+        "examples": [
+          {
+            "en": "He was **all skin and bone** after his illness.",
+            "zh": "他病後瘦成皮包骨。"
+          }
+        ]
+      },
+      {
+        "phrase": "the bare bones",
+        "pos": "n.",
+        "zh": "(某事物)最重要的部分",
+        "syn": "essentials",
+        "emojis": "🦴📝🎯",
+        "caption": "剔除枝葉剩核心骨架",
+        "examples": [
+          {
+            "en": "Such are **the bare bones** of the plot.",
+            "zh": "這些就是大概的情節。"
+          }
+        ]
+      },
+      {
+        "phrase": "as dry as a bone",
+        "pos": "adj.",
+        "zh": "乾透了的",
+        "syn": "bone-dry",
+        "emojis": "☀️🦴🏜️",
+        "caption": "乾到像枯骨一滴水無",
+        "examples": [
+          {
+            "en": "The straws are **as dry as a bone**.",
+            "zh": "這些稻草完全乾透了。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "feel in sb.'s bones (that)",
+        "zh": "確信，深信"
+      },
+      {
+        "en": "have a bone in the throat",
+        "zh": "難於啟齒；語言障礙，無能"
+      },
+      {
+        "en": "no bones broken",
+        "zh": "沒什麼關係"
+      },
+      {
+        "en": "be in one's bones",
+        "zh": "從內心裡感到，確信"
+      }
+    ]
+  },
+  {
+    "num": 53,
+    "word": "break",
+    "ipa": "[brek]",
+    "meaning": "n. 休息，暫停，破裂  v. 打破，折斷",
+    "hook": "用力折斷(break)→壞掉破除、逃脫擺脫、工作暫停",
+    "cards": [
+      {
+        "phrase": "break a lance with",
+        "pos": "v.",
+        "zh": "與～爭論；和～比武",
+        "syn": "argue with",
+        "emojis": "🐎🛡️⚔️",
+        "caption": "舉槍衝鋒一較高下",
+        "examples": [
+          {
+            "en": "I like to **break a lance with** you, old as I am.",
+            "zh": "儘管我有了年紀，仍喜歡跟你爭論一番呢。"
+          }
+        ]
+      },
+      {
+        "phrase": "break down",
+        "pos": "v.",
+        "zh": "變成無效；失去控制；毀壞",
+        "syn": "malfunction",
+        "emojis": "💻⚡💥",
+        "caption": "機器徹底故障停擺",
+        "examples": [
+          {
+            "en": "The virus caused the computer to **break down**.",
+            "zh": "病毒使得電腦故障了。"
+          },
+          {
+            "en": "Increasing effort must be made to **break down** the old ideas.",
+            "zh": "必須努力破除舊觀念。"
+          }
+        ]
+      },
+      {
+        "phrase": "break away from",
+        "pos": "v.",
+        "zh": "逃走；脫離，背離；戒除",
+        "syn": "escape from",
+        "emojis": "⛓️💥🏃",
+        "caption": "掙斷鎖鏈全力逃脫",
+        "examples": [
+          {
+            "en": "I luckily managed **break away from** my awful marriage.",
+            "zh": "我幸運地從可怕的婚姻中逃脫。"
+          },
+          {
+            "en": "Can you **break away from** old habits?",
+            "zh": "你能戒掉舊習慣嗎？"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "get a break",
+        "zh": "走運"
+      },
+      {
+        "en": "break into",
+        "zh": "強行進入；打斷，中止"
+      },
+      {
+        "en": "give sb. a break",
+        "zh": "給某人一個(改正錯誤的)機會；原諒某人的過失"
+      },
+      {
+        "en": "make a (clean) break with",
+        "zh": "與～絕交"
+      }
+    ]
+  },
+  {
+    "num": 54,
+    "word": "break",
+    "ipa": "[brek]",
+    "meaning": "n. 休息，暫停，破裂  v. 打破，折斷",
+    "hook": "突破界線(break)→打斷插嘴、分手拆散、突然爆發",
+    "cards": [
+      {
+        "phrase": "break in on/upon",
+        "pos": "v.",
+        "zh": "打斷，中止",
+        "syn": "interrupt",
+        "emojis": "🚪🗣️✋",
+        "caption": "突然闖入打斷談話",
+        "examples": [
+          {
+            "en": "I'm terribly sorry to **break in on** you like this.",
+            "zh": "這樣打擾你們我真過意不去。"
+          }
+        ]
+      },
+      {
+        "phrase": "break up",
+        "pos": "v.",
+        "zh": "停止；分開，斷絕關係",
+        "syn": "split up",
+        "emojis": "💔🚗🚦",
+        "caption": "情侶分手或車陣散開",
+        "examples": [
+          {
+            "en": "It can **break up** a bad traffic snarl.",
+            "zh": "它可以結束嚴重的交通混亂局面。【snarl [snarl] n. 混亂】"
+          },
+          {
+            "en": "Their love **broke up**.",
+            "zh": "他們分手了。"
+          }
+        ]
+      },
+      {
+        "phrase": "break out",
+        "pos": "v.",
+        "zh": "爆發；出現；逃脫",
+        "syn": "erupt",
+        "emojis": "🌋🚨🏃",
+        "caption": "衝突爆發或越獄逃出",
+        "examples": [
+          {
+            "en": "Armed conflict may **break out** at any moment.",
+            "zh": "武裝衝突有一觸即發之勢。"
+          },
+          {
+            "en": "A prisoner **broke out** of jail.",
+            "zh": "有名囚犯越獄逃跑了。"
+          }
+        ]
+      },
+      {
+        "phrase": "without a break",
+        "pos": "adv.",
+        "zh": "不間斷地，連續地",
+        "syn": "nonstop",
+        "emojis": "⚙️🔄⏳",
+        "caption": "馬不停蹄持續運轉",
+        "examples": [
+          {
+            "en": "You can't go on working **without a break**.",
+            "zh": "你不能不直工作而不休息。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "flare up",
+        "zh": "爆發；勃然大怒"
+      },
+      {
+        "en": "fall apart",
+        "zh": "破裂；失敗，斷絕關係"
+      },
+      {
+        "en": "get off sb.'s back",
+        "zh": "不要打擾某人"
+      },
+      {
+        "en": "day in and day out",
+        "zh": "日復一日，不停地"
+      }
+    ]
+  },
+  {
+    "num": 55,
+    "word": "bring",
+    "ipa": "[brɪŋ]",
+    "meaning": "vt. 拿來，帶來，引起，提起(訴訟)",
+    "hook": "帶來(bring)萬物→撫養帶大、引出出版、賺進或引發",
+    "cards": [
+      {
+        "phrase": "bring up",
+        "pos": "v.",
+        "zh": "提出；撫養",
+        "syn": "raise",
+        "emojis": "👶🍲🎓",
+        "caption": "把孩子拉拔帶大或提問",
+        "examples": [
+          {
+            "en": "Do you want to **bring up** anything further?",
+            "zh": "你還有什麼問題要提嗎？"
+          },
+          {
+            "en": "I was **brought up** always to respect my elders.",
+            "zh": "我從小就被教導要尊敬長輩。"
+          }
+        ]
+      },
+      {
+        "phrase": "bring out",
+        "pos": "v.",
+        "zh": "引出；出版",
+        "syn": "publish",
+        "emojis": "📖✨🖨️",
+        "caption": "印出新書推向市面",
+        "examples": [
+          {
+            "en": "In general, difficulties can **bring out** a person's best qualities.",
+            "zh": "一般而言，困難可以使人表現出最好的特質。"
+          },
+          {
+            "en": "The publishers are going to **bring out** a new edition of that book.",
+            "zh": "出版商打算出版那本書的新版本。"
+          }
+        ]
+      },
+      {
+        "phrase": "bring in",
+        "pos": "v.",
+        "zh": "把～扯進來；賺到",
+        "syn": "earn",
+        "emojis": "🧲💰📥",
+        "caption": "把錢財或外物拉進來",
+        "examples": [
+          {
+            "en": "You'd better not **bring in** things that are irrelevant.",
+            "zh": "你最好別把不相干的事情扯進來。"
+          },
+          {
+            "en": "When they get old enough to work they will **bring in** money.",
+            "zh": "等到他們長大能工作時，就能賺到錢。"
+          }
+        ]
+      },
+      {
+        "phrase": "bring about",
+        "pos": "v.",
+        "zh": "引起；發生，實現",
+        "syn": "cause",
+        "emojis": "🧪⚡🌈",
+        "caption": "促成變化真正實現",
+        "examples": [
+          {
+            "en": "Microorganisms are the agents that **bring about** the chemical change.",
+            "zh": "微生物是引起此化學變化的原因。"
+          },
+          {
+            "en": "This cannot be **brought about** without your help.",
+            "zh": "沒有你的幫助，這是實現不了的。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "bring through",
+        "zh": "救活"
+      },
+      {
+        "en": "bring together",
+        "zh": "使會面(尤指男女之間)"
+      },
+      {
+        "en": "bring back",
+        "zh": "歸還"
+      },
+      {
+        "en": "bring around/round",
+        "zh": "使復甦；說服"
+      }
+    ]
+  },
+  {
+    "num": 56,
+    "word": "burn",
+    "ipa": "[bə:n]",
+    "meaning": "v. 燒，燒焦，點(燈)，使感覺燒熱。  n. 燒傷，灼傷。",
+    "hook": "火舌燃燒(burn)→燒光毀滅、燃盡精力、怒火中燒",
+    "cards": [
+      {
+        "phrase": "burn down",
+        "pos": "v.",
+        "zh": "燒光；焚毀",
+        "syn": "destroy by fire",
+        "emojis": "🏠🔥💨",
+        "caption": "整座小屋燒成灰燼",
+        "examples": [
+          {
+            "en": "I do not think you ought to **burn down** that shed.",
+            "zh": "我想你不該燒毀那個小屋。"
+          }
+        ]
+      },
+      {
+        "phrase": "burn out",
+        "pos": "v.",
+        "zh": "失效；燒光，損壞；耗盡精力",
+        "syn": "exhaust",
+        "emojis": "🚀⛽🪫",
+        "caption": "燃料耗盡或過勞垮掉",
+        "examples": [
+          {
+            "en": "The rocket will **burn out** of fuel in three days.",
+            "zh": "火箭將在三天內將燃料燒完。"
+          },
+          {
+            "en": "At this rate you'll **burn out** before you're 40.",
+            "zh": "以這樣的速度下去，不到四十歲你就會垮的。"
+          }
+        ]
+      },
+      {
+        "phrase": "burn up the road",
+        "pos": "v.",
+        "zh": "開快車",
+        "syn": "speed",
+        "emojis": "🏎️🔥🛣️",
+        "caption": "油門踩到底輪胎冒煙",
+        "examples": [
+          {
+            "en": "Those who **burn up the road** often cause accidents.",
+            "zh": "那些開快車的人常常會出車禍。"
+          }
+        ]
+      },
+      {
+        "phrase": "burn up",
+        "pos": "v.",
+        "zh": "燒光，激怒",
+        "syn": "incinerate / anger",
+        "emojis": "🗑️🔥😡",
+        "caption": "一把火燒光或怒火燃燒",
+        "examples": [
+          {
+            "en": "**Burn up** all the garden rubbish.",
+            "zh": "把花園裡的垃圾都燒掉。"
+          },
+          {
+            "en": "The way she talks **burnt** me **up**.",
+            "zh": "她說話的方式激怒了我。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "burn oneself out",
+        "zh": "精疲力竭"
+      },
+      {
+        "en": "burn one's bridges (boats)",
+        "zh": "破釜沉舟，背水一戰"
+      },
+      {
+        "en": "burn the candle at both ends",
+        "zh": "操勞過度；徒耗體力"
+      },
+      {
+        "en": "burn the midnight oil",
+        "zh": "焚膏繼晷，開夜車"
+      }
+    ]
+  }
+]

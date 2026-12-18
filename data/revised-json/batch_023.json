@@ -1,0 +1,992 @@
+[
+  {
+    "num": 23,
+    "word": "allow",
+    "ipa": "[əˈlaʊ]",
+    "meaning": "vt. 允許；承認",
+    "hook": "ad(向)+laud(讚)＝讚許放行→允許、體諒、承認",
+    "cards": [
+      {
+        "phrase": "allow for",
+        "pos": "v.",
+        "zh": "慮及；體諒",
+        "syn": "consider",
+        "emojis": "🧮📦🛡️",
+        "caption": "預留破損空間＝考慮體諒",
+        "examples": [
+          {
+            "en": "In calculating profit, retailers must **allow for** breakage and spoilage.",
+            "zh": "計算利潤時，零售商們必須考慮到破碎和損壞情況。"
+          },
+          {
+            "en": "In judging the quality of his work, we must **allow for** his young age.",
+            "zh": "在評定他的工作品質時，我們必須考慮到他還年輕。"
+          }
+        ]
+      },
+      {
+        "phrase": "allow of",
+        "pos": "v.",
+        "zh": "容許",
+        "syn": "permit",
+        "emojis": "📋🔓💡",
+        "caption": "事實打開空間＝容許解釋",
+        "examples": [
+          {
+            "en": "The facts **allow of** only one explanation.",
+            "zh": "這些事實只能有一種解釋。"
+          },
+          {
+            "en": "These facts **allow of** many possible interpretations.",
+            "zh": "這些事實有多種可能的解釋。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "permit of",
+        "zh": "【常用於否定句】容許"
+      },
+      {
+        "en": "admit of",
+        "zh": "容許"
+      },
+      {
+        "en": "make allowance for",
+        "zh": "體諒；為～留餘地；顧慮到"
+      },
+      {
+        "en": "in consideration/view of",
+        "zh": "考慮到；由於"
+      }
+    ]
+  },
+  {
+    "num": 24,
+    "word": "alone",
+    "ipa": "[əˈlon]",
+    "meaning": "adj. & adv. 獨自的(地)",
+    "hook": "all(全)+one(一)＝唯獨一→獨自、隨它去、更別說",
+    "cards": [
+      {
+        "phrase": "all alone",
+        "pos": "adv.",
+        "zh": "獨自一人，孑然一身",
+        "syn": "solitary",
+        "emojis": "🧍🏠🌙",
+        "caption": "整棟屋子只剩一人＝獨居",
+        "examples": [
+          {
+            "en": "I live **all alone** but I never feel lonely.",
+            "zh": "我雖孑然一身，但從不感到孤寂。"
+          }
+        ]
+      },
+      {
+        "phrase": "go it alone",
+        "pos": "v.",
+        "zh": "獨自做",
+        "syn": "solo",
+        "emojis": "🚶‍♂️🏔️💪",
+        "caption": "沒人幫忙就自己走＝單幹",
+        "examples": [
+          {
+            "en": "If no one can help me, I'll **go it alone**.",
+            "zh": "如果沒人幫我，我就自己做。"
+          }
+        ]
+      },
+      {
+        "phrase": "let alone",
+        "pos": "conj.",
+        "zh": "更不用說，至於",
+        "syn": "not to mention",
+        "emojis": "🍚🚫🎢",
+        "caption": "飯都吃不起更別提玩樂",
+        "examples": [
+          {
+            "en": "He hasn't enough money for food, **let alone** amusements.",
+            "zh": "他連吃飯的錢都不夠，就更不用說花在娛樂的錢了。"
+          }
+        ]
+      },
+      {
+        "phrase": "leave well alone",
+        "pos": "v.",
+        "zh": "見好就收，不要畫蛇添足",
+        "syn": "let sleeping dogs lie",
+        "emojis": "👌🛑🐍",
+        "caption": "已經很好別再多畫蛇足",
+        "examples": [
+          {
+            "en": "Any changes would be very difficult to make so it's better to **leave well alone**.",
+            "zh": "做任何改變都很困難，還是見好就收吧！"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "not to mention",
+        "zh": "不必提及，更不用說"
+      },
+      {
+        "en": "gild the lily",
+        "zh": "畫蛇添足"
+      },
+      {
+        "en": "stand alone in",
+        "zh": "在～方面獨一無二"
+      },
+      {
+        "en": "leave/let sth./sb. alone",
+        "zh": "隨它去；不干涉(打擾)"
+      }
+    ]
+  },
+  {
+    "num": 25,
+    "word": "along",
+    "ipa": "[əˈlɔŋ]",
+    "meaning": "adv. 往前，向前  prep. 順著，沿著",
+    "hook": "a(向)+long(長線)＝沿線前行→順著、一直、相處",
+    "cards": [
+      {
+        "phrase": "along with",
+        "pos": "prep.",
+        "zh": "同～一起，隨著",
+        "syn": "together with",
+        "emojis": "👫🚶‍♂️📈",
+        "caption": "並肩沿著同條路＝隨著一起",
+        "examples": [
+          {
+            "en": "She came **along with** us.",
+            "zh": "她是和我們一起來的。"
+          },
+          {
+            "en": "**Along with** the increase of tax rates came an increase in benefits.",
+            "zh": "隨著稅率的提高，福利也在增加。"
+          }
+        ]
+      },
+      {
+        "phrase": "all along",
+        "pos": "adv.",
+        "zh": "自始自終，一直",
+        "syn": "all the time",
+        "emojis": "🏁➡️🍱",
+        "caption": "沿整條時間線都在＝一直",
+        "examples": [
+          {
+            "en": "I have my meals in the cafeteria **all along**.",
+            "zh": "我一直都在自助餐廳吃飯。"
+          }
+        ]
+      },
+      {
+        "phrase": "be along",
+        "pos": "v.",
+        "zh": "來到",
+        "syn": "arrive",
+        "emojis": "🚶‍♂️⏳🏠",
+        "caption": "沿路走過來馬上就到＝來到",
+        "examples": [
+          {
+            "en": "He will **be along** soon.",
+            "zh": "他一會兒就來。"
+          }
+        ]
+      },
+      {
+        "phrase": "get along (with)",
+        "pos": "v.",
+        "zh": "相處融洽；生活",
+        "syn": "coexist",
+        "emojis": "🤝😊💼",
+        "caption": "順著步調走下去＝相處過活",
+        "examples": [
+          {
+            "en": "He is the last person that I'll **get along** with.",
+            "zh": "他是我最不願與之相處的人。"
+          },
+          {
+            "en": "She managed to **get along** on her small salary.",
+            "zh": "她設法以微薄的薪水過活。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "right along",
+        "zh": "繼續地"
+      },
+      {
+        "en": "from beginning to end",
+        "zh": "自始至終"
+      },
+      {
+        "en": "all the while",
+        "zh": "一直"
+      },
+      {
+        "en": "on end",
+        "zh": "連續地"
+      }
+    ]
+  },
+  {
+    "num": 26,
+    "word": "amount",
+    "ipa": "[əˈmaʊnt]",
+    "meaning": "vi. (to) 總計，等於",
+    "hook": "a(向)+mount(山)＝堆高成山→總計、等於、數量",
+    "cards": [
+      {
+        "phrase": "amount to",
+        "pos": "v.",
+        "zh": "達，等於，相當於",
+        "syn": "equal",
+        "emojis": "🏃‍♂️💨⚖️",
+        "caption": "逃跑舉動堆起來＝等於認罪",
+        "examples": [
+          {
+            "en": "His flight **amounts to** a confession of guilt.",
+            "zh": "他逃跑了相當於自認有罪。【confession [kənˈfɛʃən] n. 供認，承認】"
+          }
+        ]
+      },
+      {
+        "phrase": "any amount of",
+        "pos": "adj.",
+        "zh": "任何數量的",
+        "syn": "unlimited",
+        "emojis": "⛰️♾️🤝",
+        "caption": "多少座山都肯扛＝任何數量",
+        "examples": [
+          {
+            "en": "He will take on **any amount of** trouble to help you.",
+            "zh": "為了你，他付出再多，也在所不辭。"
+          }
+        ]
+      },
+      {
+        "phrase": "amount to little",
+        "pos": "v.",
+        "zh": "沒有什麼價值(重要)",
+        "syn": "be trivial",
+        "emojis": "💬📉🪶",
+        "caption": "堆起來卻輕如羽毛＝沒價值",
+        "examples": [
+          {
+            "en": "His suggestions **amounted to little**.",
+            "zh": "他的建議沒有什麼價值。"
+          }
+        ]
+      },
+      {
+        "phrase": "no amount of",
+        "pos": "prep.",
+        "zh": "怎麼(再多)也～不",
+        "syn": "no matter how much",
+        "emojis": "🧽🧼❌",
+        "caption": "再怎麼刷洗都沒用＝再多也不",
+        "examples": [
+          {
+            "en": "**No amount of** scrubbing helped.",
+            "zh": "無論怎麼刷，都洗不掉。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "a great deal of",
+        "zh": "許多"
+      },
+      {
+        "en": "an amount of",
+        "zh": "許多"
+      },
+      {
+        "en": "not worth a hoot",
+        "zh": "毫無價值"
+      },
+      {
+        "en": "be of little amount",
+        "zh": "不重要的，無價值的"
+      }
+    ]
+  },
+  {
+    "num": 27,
+    "word": "answer",
+    "ipa": "[ˈænsɚ]",
+    "meaning": "v. & n. 回答",
+    "hook": "and(回)+swer(誓)＝回誓應答→回答、頂嘴、負責",
+    "cards": [
+      {
+        "phrase": "know all the answers",
+        "pos": "v.",
+        "zh": "無所不知",
+        "syn": "be a know-it-all",
+        "emojis": "🧠📚😎",
+        "caption": "什麼答案都背下來＝萬事通",
+        "examples": [
+          {
+            "en": "John seems to **know all the answers**, but I don't think he is as clever as he appears at first.",
+            "zh": "約翰似乎是個萬事通，不過我認為他沒有先前看來那樣地聰明。"
+          }
+        ]
+      },
+      {
+        "phrase": "in answer to",
+        "pos": "prep.",
+        "zh": "回答、回應",
+        "syn": "in response to",
+        "emojis": "💬📝➡️",
+        "caption": "寫文章作為答覆＝回應",
+        "examples": [
+          {
+            "en": "She wrote an article **in answer to** his criticism.",
+            "zh": "她寫文章答覆他的批評意見。"
+          }
+        ]
+      },
+      {
+        "phrase": "answer back",
+        "pos": "v.",
+        "zh": "頂嘴",
+        "syn": "talk back",
+        "emojis": "😠🗣️↩️",
+        "caption": "被罵立刻回嗆回去＝頂嘴",
+        "examples": [
+          {
+            "en": "When they scolded him, he would **answer back**.",
+            "zh": "他們斥責他時，他會頂嘴。"
+          }
+        ]
+      },
+      {
+        "phrase": "answer for",
+        "pos": "v.",
+        "zh": "對～負責；擔保",
+        "syn": "vouch for",
+        "emojis": "🙋‍♂️🛡️✅",
+        "caption": "站出來替人應答＝負責擔保",
+        "examples": [
+          {
+            "en": "I cannot **answer for** the conduct of others.",
+            "zh": "我無法對其他人的行為負責。"
+          },
+          {
+            "en": "I will **answer for** it that he will accomplish the task.",
+            "zh": "我保證他能完成這個任務。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "answer a call of nature",
+        "zh": "【口】【婉】上洗手間"
+      },
+      {
+        "en": "reply to",
+        "zh": "回答"
+      },
+      {
+        "en": "talk back",
+        "zh": "頂嘴，反駁"
+      },
+      {
+        "en": "swear for",
+        "zh": "保證，擔保"
+      }
+    ]
+  },
+  {
+    "num": 28,
+    "word": "anything",
+    "ipa": "[ˈɛnɪθɪŋ]",
+    "meaning": "pron. 任何事",
+    "hook": "any(任一)+thing(事)＝連點滴都算→絕不、無關",
+    "cards": [
+      {
+        "phrase": "not come to anything",
+        "pos": "adv.",
+        "zh": "徹底失敗，毫無成效",
+        "syn": "fail completely",
+        "emojis": "📋🔥💨",
+        "caption": "計畫走到終點卻空無一物",
+        "examples": [
+          {
+            "en": "His plan did **not come to anything**.",
+            "zh": "他的計畫徹底失敗了。"
+          }
+        ]
+      },
+      {
+        "phrase": "anything like",
+        "pos": "n.",
+        "zh": "像～那樣的東西，多少有點像",
+        "syn": "similar to",
+        "emojis": "👔🔍❓",
+        "caption": "拿來比對是否有一點相像",
+        "examples": [
+          {
+            "en": "He isn't **anything like** my first boss.",
+            "zh": "他一點也不像我第一個老闆。"
+          },
+          {
+            "en": "I hope I never go through **anything like** this again.",
+            "zh": "但願我再也別遇到這類事。【go through v. 經歷，經受】"
+          }
+        ]
+      },
+      {
+        "phrase": "anything but",
+        "pos": "adv.",
+        "zh": "絕不，根本不",
+        "syn": "definitely not",
+        "emojis": "🔄🚫🤥",
+        "caption": "除了這個以外什麼都行＝絕不",
+        "examples": [
+          {
+            "en": "That's **anything but** true.",
+            "zh": "那絕不是真的。"
+          }
+        ]
+      },
+      {
+        "phrase": "not have anything to do with",
+        "pos": "prep.",
+        "zh": "與～無關",
+        "syn": "be unrelated to",
+        "emojis": "🎄🙅‍♂️⛪",
+        "caption": "兩件事毫無瓜葛＝與之無關",
+        "examples": [
+          {
+            "en": "You'd better **not have anything to do with** it at all.",
+            "zh": "你最好別插手。"
+          },
+          {
+            "en": "But many of the festivities of Christmas do **not have anything to do with** religion.",
+            "zh": "但是，有很多耶誕節的慶祝活動和宗教並無關聯。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "at no time",
+        "zh": "絕不"
+      },
+      {
+        "en": "by no means",
+        "zh": "絕不"
+      },
+      {
+        "en": "in no case",
+        "zh": "絕不"
+      },
+      {
+        "en": "on no account",
+        "zh": "絕不"
+      }
+    ]
+  },
+  {
+    "num": 29,
+    "word": "apart",
+    "ipa": "[əˈpart]",
+    "meaning": "adv. & adj. 分開地/的",
+    "hook": "a(旁)+part(分)＝放一旁→分開、留出、分辨、拆解",
+    "cards": [
+      {
+        "phrase": "put/set apart (for)",
+        "pos": "v.",
+        "zh": "留出；撥出",
+        "syn": "set aside",
+        "emojis": "💰☔🐷",
+        "caption": "把錢分開存起來備用＝留出",
+        "examples": [
+          {
+            "en": "He has a little money to **put apart for** a rainy day.",
+            "zh": "他存了一點錢，以備不時之需。【for a rainy day以防不時之需】"
+          },
+          {
+            "en": "One day of the week should be **set apart for** relaxation.",
+            "zh": "每週應撥出一天的時間休閒。"
+          }
+        ]
+      },
+      {
+        "phrase": "apart from",
+        "pos": "prep.",
+        "zh": "除～之外",
+        "syn": "besides",
+        "emojis": "💸⏳🚧",
+        "caption": "把這項先放一邊＝除此之外",
+        "examples": [
+          {
+            "en": "**Apart from** the cost, it will take a lot of time.",
+            "zh": "除了費錢以外，還要花很多時間。"
+          }
+        ]
+      },
+      {
+        "phrase": "tell apart",
+        "pos": "v.",
+        "zh": "分辨",
+        "syn": "distinguish",
+        "emojis": "👯‍♂️🔍⚖️",
+        "caption": "把雙胞胎區分開來＝分辨",
+        "examples": [
+          {
+            "en": "To confound two things means not being able to **tell** them **apart**.",
+            "zh": "混淆兩件事物的意思是說沒能把它們區分開來。"
+          }
+        ]
+      },
+      {
+        "phrase": "take apart",
+        "pos": "v.",
+        "zh": "拆開；剖析",
+        "syn": "dismantle",
+        "emojis": "✉️✂️🔬",
+        "caption": "將整體逐片拆解＝拆開剖析",
+        "examples": [
+          {
+            "en": "How dare you **take apart** my letter?",
+            "zh": "你怎麼敢拆開我的信？"
+          },
+          {
+            "en": "They will **take** the problem **apart** and analyze it.",
+            "zh": "他們將深入剖析這個問題。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "with the exception of",
+        "zh": "除～以外"
+      },
+      {
+        "en": "tell from",
+        "zh": "分辨"
+      },
+      {
+        "en": "break down",
+        "zh": "分解，分析"
+      },
+      {
+        "en": "set/put aside",
+        "zh": "留出，撥出"
+      }
+    ]
+  },
+  {
+    "num": 30,
+    "word": "apple",
+    "ipa": "[ˈæpl]",
+    "meaning": "n. 蘋果",
+    "hook": "古義泛指「圓果」→ 像蘋果的瞳孔、喉結與神話金蘋果",
+    "cards": [
+      {
+        "phrase": "apple of discord",
+        "pos": "n.",
+        "zh": "不和的原因，禍根(據希臘神話，三女神因爭金蘋果而導致特洛伊戰爭)",
+        "syn": "bone of contention",
+        "emojis": "🍏⚔️🔥",
+        "caption": "搶金蘋果引發戰爭＝禍根",
+        "examples": [
+          {
+            "en": "Profit is generally the **apple of discord** among nations.",
+            "zh": "利益通常是國與國間爭吵的根源。"
+          }
+        ]
+      },
+      {
+        "phrase": "apple of one's eye",
+        "pos": "n.",
+        "zh": "瞳孔；極珍愛的人(物)，掌上明珠",
+        "syn": "cherished person",
+        "emojis": "👁️👧💖",
+        "caption": "瞳孔般珍視的女兒＝掌上明珠",
+        "examples": [
+          {
+            "en": "The little girl is the **apple of her father's eye**.",
+            "zh": "這名小女孩是她父親的掌上明珠。"
+          }
+        ]
+      },
+      {
+        "phrase": "apple of Sodom",
+        "pos": "n.",
+        "zh": "傳說外表甚美，摘下即變為煙與灰的果實(引申為「金玉其外，敗絮其中」)【Sodom [ˈsɑdəm] n. 所多瑪，罪惡之地】",
+        "syn": "empty show",
+        "emojis": "🍎✨💨",
+        "caption": "美果一摘變灰煙＝金玉其外",
+        "examples": [
+          {
+            "en": "The thing I bought yesterday was found to be an **apple of Sodom**.",
+            "zh": "我昨天買的那樣東西外表好看，而實際上用處不大。"
+          }
+        ]
+      },
+      {
+        "phrase": "Adam's apple",
+        "pos": "n.",
+        "zh": "喉結",
+        "syn": "",
+        "emojis": "🍎🗣️🦴",
+        "caption": "亞當吞蘋果卡喉＝喉結",
+        "examples": [
+          {
+            "en": "His **Adam's apple** bobbed in his throat.",
+            "zh": "他的喉結在喉嚨處上下動著。【bob [bɔb] v. 上下或來回的動】"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "golden apple",
+        "zh": "(導致希臘三女神爭奪的)金蘋果"
+      },
+      {
+        "en": "black sheep",
+        "zh": "害群之馬；敗家子"
+      },
+      {
+        "en": "have all one's goods in the window",
+        "zh": "膚淺，華而不實，徒有虛名"
+      }
+    ]
+  },
+  {
+    "num": 31,
+    "word": "arm",
+    "ipa": "[arm]",
+    "meaning": "n. 臂",
+    "hook": "古根ar(連接)＝連身與手之臂→量距離、親密挽手與施壓",
+    "cards": [
+      {
+        "phrase": "at arm's length",
+        "pos": "adv.",
+        "zh": "一臂之距，引申為和某人保持一定距離",
+        "syn": "at a distance",
+        "emojis": "🧍✋📏",
+        "caption": "伸直手臂擋開＝保持距離",
+        "examples": [
+          {
+            "en": "I keep him **at arm's length**.",
+            "zh": "我和他保持一定的距離。"
+          }
+        ]
+      },
+      {
+        "phrase": "arm in arm",
+        "pos": "adv.",
+        "zh": "臂挽臂",
+        "syn": "linked together",
+        "emojis": "👫💞🚶",
+        "caption": "兩人手臂勾在一起＝挽臂",
+        "examples": [
+          {
+            "en": "The couple strolled **arm in arm**.",
+            "zh": "那對夫妻挽臂漫步。"
+          }
+        ]
+      },
+      {
+        "phrase": "chance one's arm",
+        "pos": "v.",
+        "zh": "【口】冒險(尤指為某人前所未有之經驗)",
+        "syn": "take a risk",
+        "emojis": "💪🎲❓",
+        "caption": "拿手臂當賭注一搏＝冒險",
+        "examples": [
+          {
+            "en": "Would they **chance their arm**?",
+            "zh": "他們會冒險嗎？"
+          }
+        ]
+      },
+      {
+        "phrase": "twist sb.'s arms",
+        "pos": "v.",
+        "zh": "(強迫)某人做某事",
+        "syn": "coerce",
+        "emojis": "💪🔄😣",
+        "caption": "反扭對方手臂逼從＝強迫",
+        "examples": [
+          {
+            "en": "I had to **twist my little son's arm** to make him finish his homework.",
+            "zh": "我只好強迫我的小兒子完成他的家庭作業。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "hand in hand",
+        "zh": "手拉手，聯合"
+      },
+      {
+        "en": "take a risk",
+        "zh": "冒險"
+      },
+      {
+        "en": "by/with a strong arm",
+        "zh": "用強制[高壓]手段"
+      }
+    ]
+  },
+  {
+    "num": 32,
+    "word": "arm",
+    "ipa": "[arm]",
+    "meaning": "n. 臂",
+    "hook": "伸臂歡迎、抱臂旁觀、斷臂破財、手臂武裝到牙齒",
+    "cards": [
+      {
+        "phrase": "armed to the teeth",
+        "pos": "v.",
+        "zh": "全副武裝",
+        "syn": "heavily armed",
+        "emojis": "🪖🔫😁",
+        "caption": "武器塞到牙齒邊＝全副武裝",
+        "examples": [
+          {
+            "en": "They are **armed to the teeth**.",
+            "zh": "他們全副武裝。"
+          }
+        ]
+      },
+      {
+        "phrase": "with open arms",
+        "pos": "adv.",
+        "zh": "熱烈地(歡迎某人)",
+        "syn": "warmly",
+        "emojis": "🤗🎉🚪",
+        "caption": "張開雙臂迎接＝熱烈歡迎",
+        "examples": [
+          {
+            "en": "He welcomed us **with open arms**.",
+            "zh": "他熱情地歡迎我們。"
+          }
+        ]
+      },
+      {
+        "phrase": "cost an arm and a leg",
+        "pos": "v.",
+        "zh": "【口】花費(某人)許多錢；破財",
+        "syn": "cost a fortune",
+        "emojis": "🏠💸🦵",
+        "caption": "貴到像要賠上手腳＝破財",
+        "examples": [
+          {
+            "en": "The house **cost** me **an arm and a leg**.",
+            "zh": "這套房子花了我很多錢。"
+          }
+        ]
+      },
+      {
+        "phrase": "look on with folded arms",
+        "pos": "v.",
+        "zh": "袖手旁觀",
+        "syn": "stand by idly",
+        "emojis": "👀🙅‍♂️😶",
+        "caption": "雙臂交叉站著看＝袖手旁觀",
+        "examples": [
+          {
+            "en": "In that case we will not **look on with folded arms**.",
+            "zh": "在這種情況下，我們不會袖手旁觀。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "a shot in the arm",
+        "zh": "令人振奮的事物"
+      },
+      {
+        "en": "right arm",
+        "zh": "得力助手"
+      },
+      {
+        "en": "show one's teeth",
+        "zh": "張牙露齒，發怒"
+      },
+      {
+        "en": "grit one's teeth",
+        "zh": "咬緊牙關，下定決心"
+      }
+    ]
+  },
+  {
+    "num": 33,
+    "word": "as",
+    "ipa": "[æz]",
+    "meaning": "conj. 與～一樣",
+    "hook": "源自al-so(全相同)→長度、時間或標準一致→只要、也",
+    "cards": [
+      {
+        "phrase": "as long as",
+        "pos": "conj.",
+        "zh": "只要",
+        "syn": "provided that",
+        "emojis": "📏⏳✅",
+        "caption": "跟這條線一樣長都行＝只要",
+        "examples": [
+          {
+            "en": "We will work with might and main **as long as** we live.",
+            "zh": "我們只要活著就會拼命工作。【with might and main adv. 盡全力】"
+          }
+        ]
+      },
+      {
+        "phrase": "as of",
+        "pos": "prep.",
+        "zh": "從～時起",
+        "syn": "starting from",
+        "emojis": "📅📍➡️",
+        "caption": "從這天起生效＝自～時起",
+        "examples": [
+          {
+            "en": "We shall have a new address **as of** 12 May.",
+            "zh": "我們將從5月12日起使用新地址。"
+          }
+        ]
+      },
+      {
+        "phrase": "as soon as",
+        "pos": "conj.",
+        "zh": "一～就",
+        "syn": "immediately when",
+        "emojis": "🛬⚡📞",
+        "caption": "剛一抵達立刻接上＝一～就",
+        "examples": [
+          {
+            "en": "**As soon as** I arrive, I will call you.",
+            "zh": "我一到就打電話給你。"
+          }
+        ]
+      },
+      {
+        "phrase": "as well",
+        "pos": "adv.",
+        "zh": "也",
+        "syn": "too",
+        "emojis": "🧭➕🤸",
+        "caption": "有原則同樣有彈性＝也",
+        "examples": [
+          {
+            "en": "We should stick to the principles and be flexible **as well**.",
+            "zh": "我們應有原則，也要注重彈性。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "as soon as possible",
+        "zh": "儘快地"
+      },
+      {
+        "en": "as a rule",
+        "zh": "通常"
+      },
+      {
+        "en": "not only ~ but also ~",
+        "zh": "不但～而且，既～又"
+      },
+      {
+        "en": "no sooner than",
+        "zh": "一～就"
+      }
+    ]
+  },
+  {
+    "num": 34,
+    "word": "as",
+    "ipa": "[æz]",
+    "meaning": "conj. 與～一樣",
+    "hook": "as(如同)＝照平常一樣(照常)、同樣好(不妨)、既～又",
+    "cards": [
+      {
+        "phrase": "as usual",
+        "pos": "adv.",
+        "zh": "照常",
+        "syn": "normally",
+        "emojis": "⏰💼🔄",
+        "caption": "和平常完全一樣＝照常",
+        "examples": [
+          {
+            "en": "Despite the threat of war, people went about their work **as usual**.",
+            "zh": "儘管面對戰爭的威脅，人們仍然照常工作。【go about v. 著手做，從事】"
+          }
+        ]
+      },
+      {
+        "phrase": "may as well",
+        "pos": "adv.",
+        "zh": "還是～好了；不妨",
+        "syn": "might as well",
+        "emojis": "🤷‍♂️🛏️😴",
+        "caption": "沒事做不如去睡＝不妨還是",
+        "examples": [
+          {
+            "en": "There is nothing to do, so I **may as well** go to bed.",
+            "zh": "沒什麼事可做，我還是上床睡覺好了。"
+          },
+          {
+            "en": "I **may as well** tell you that you're altogether mistaken.",
+            "zh": "我不妨告訴你，你完全誤解了。"
+          }
+        ]
+      },
+      {
+        "phrase": "as well as",
+        "pos": "conj.",
+        "zh": "既～又、和～都",
+        "syn": "in addition to",
+        "emojis": "😭🤝😄",
+        "caption": "苦樂同樣一起分擔＝既～又",
+        "examples": [
+          {
+            "en": "Let's share in our troubles **as well as** our joys.",
+            "zh": "讓我們同甘共苦吧。【share in v. 分享，分擔】"
+          },
+          {
+            "en": "The editors **as well as** the proofreaders are working overtime.",
+            "zh": "編輯和校對者都在加班。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "as a matter of fact",
+        "zh": "事實上"
+      },
+      {
+        "en": "as a rule",
+        "zh": "通常"
+      },
+      {
+        "en": "as a result (of)",
+        "zh": "(作為)結果"
+      },
+      {
+        "en": "as a whole",
+        "zh": "總體上，總而言之"
+      }
+    ]
+  }
+]

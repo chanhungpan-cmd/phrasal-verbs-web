@@ -1,0 +1,268 @@
+[
+  {
+    "num": 265,
+    "word": "write",
+    "ipa": "[raɪt]",
+    "meaning": "vi. 寫，寫信，寫作",
+    "hook": "刻畫成文：out寫盡、up捧上天、down踩下去",
+    "cards": [
+      {
+        "phrase": "write out",
+        "pos": "v.",
+        "zh": "全部寫出",
+        "syn": "spell out",
+        "emojis": "📝➡️📄✅",
+        "caption": "從頭到尾完整寫出來",
+        "examples": [
+          {
+            "en": "The teacher asked her to **write** the whole thing **out**.",
+            "zh": "老師讓她把事情的始末都寫出來。"
+          }
+        ]
+      },
+      {
+        "phrase": "write oneself out",
+        "pos": "v.",
+        "zh": "竭盡才智無法再寫，江郎才盡",
+        "syn": "burn out",
+        "emojis": "✍️🧠🪫😵",
+        "caption": "靈感寫到乾涸見底",
+        "examples": [
+          {
+            "en": "He has **written himself out**.",
+            "zh": "他已經竭盡才智，寫不出東西來了。"
+          }
+        ]
+      },
+      {
+        "phrase": "write down",
+        "pos": "v.",
+        "zh": "寫文章貶低或詆毀",
+        "syn": "belittle",
+        "emojis": "✍️📰⬇️👎",
+        "caption": "動筆把對方往下寫低",
+        "examples": [
+          {
+            "en": "They tried in vain to **write down** the movement.",
+            "zh": "他們試圖寫文章詆毀這個運動，可是枉費心機。【in vain adv. 徒然】"
+          }
+        ]
+      },
+      {
+        "phrase": "write up",
+        "pos": "v.",
+        "zh": "寫文章讚揚",
+        "syn": "praise",
+        "emojis": "✍️📰⬆️👏",
+        "caption": "動筆寫文大肆捧上天",
+        "examples": [
+          {
+            "en": "The critics **wrote up** the acting of the players.",
+            "zh": "評論家們寫文章讚揚了演員們的演技。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "write off",
+        "zh": "v. 一口氣寫成，寫信寄出"
+      },
+      {
+        "en": "write for",
+        "zh": "v. 撰(投)稿，為(生活)寫文章"
+      },
+      {
+        "en": "play down",
+        "zh": "v. 貶低"
+      },
+      {
+        "en": "play up",
+        "zh": "v. 宣傳，誇大"
+      }
+    ]
+  },
+  {
+    "num": 266,
+    "word": "zeal",
+    "ipa": "[zil]",
+    "meaning": "n. 熱心，熱情，熱誠",
+    "hook": "字源為沸騰之熱→內心燃燒的熱忱與衝勁",
+    "cards": [
+      {
+        "phrase": "zeal for",
+        "pos": "n.",
+        "zh": "熱心",
+        "syn": "passion for",
+        "emojis": "🔥❤️💼✨",
+        "caption": "對目標燃起滿滿熱情",
+        "examples": [
+          {
+            "en": "His boss highly appreciates his **zeal for** his work.",
+            "zh": "他的上司十分欣賞他對工作的熱情。"
+          }
+        ]
+      },
+      {
+        "phrase": "missionary zeal",
+        "pos": "n.",
+        "zh": "極度的熱忱(傳教士般的熱情)",
+        "syn": "fervor",
+        "emojis": "⛪🔥💪✨",
+        "caption": "如傳教士般全心奉獻",
+        "examples": [
+          {
+            "en": "He approached the job with **missionary zeal**.",
+            "zh": "他帶著傳教士般的熱誠投入工作。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "cold shoulder",
+        "zh": "n. 冷淡，輕視"
+      },
+      {
+        "en": "in a fever",
+        "zh": "adv. 狂熱地，忘我地"
+      },
+      {
+        "en": "cold fish",
+        "zh": "n. 態度冷淡的人"
+      },
+      {
+        "en": "be dying to do",
+        "zh": "v. 渴望"
+      }
+    ]
+  },
+  {
+    "num": 267,
+    "word": "zero",
+    "ipa": "[ˈzɪəro]",
+    "meaning": "n. 零",
+    "hook": "歸零的起點：倒數歸零出發、準星歸零對準、容忍歸零嚴懲",
+    "cards": [
+      {
+        "phrase": "zero hour",
+        "pos": "n.",
+        "zh": "零時，發動進攻的時刻，關鍵時刻",
+        "syn": "crucial moment",
+        "emojis": "⏰0️⃣⚡🚀",
+        "caption": "倒數歸零立刻行動！",
+        "examples": [
+          {
+            "en": "The **zero hour** is fixed for midnight.",
+            "zh": "行動開始時刻定於午夜十二時。"
+          },
+          {
+            "en": "It's almost **zero hour** for the graduation party.",
+            "zh": "畢業舞會開始的時刻差不多到了。"
+          }
+        ]
+      },
+      {
+        "phrase": "zero in on",
+        "pos": "v.",
+        "zh": "(使)瞄準～，(使)對準～；對～集中火力(注意力)",
+        "syn": "focus on",
+        "emojis": "🎯🔍⚡👀",
+        "caption": "準星調零精準鎖定目標",
+        "examples": [
+          {
+            "en": "The senate **zero in on** the Latin-American problem.",
+            "zh": "參議院集中注意拉丁美洲問題。【senate [ˈsɛnɪt] n. 參議院，上院】"
+          }
+        ]
+      },
+      {
+        "phrase": "zero tolerance",
+        "pos": "n.",
+        "zh": "嚴懲不貸",
+        "syn": "no leniency",
+        "emojis": "🚫0️⃣⚖️🔨",
+        "caption": "容忍度為零絕不寬貸",
+        "examples": [
+          {
+            "en": "The school has a **zero tolerance** policy in cases of vandalism.",
+            "zh": "學校對破壞公物有非常嚴格的懲罰。【vandalism [ˈvændəlɪzm] n. 故意破壞藝術的行為】"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "a change of tide",
+        "zh": "n. 關鍵時候，危急存亡之秋"
+      },
+      {
+        "en": "aim at",
+        "zh": "v. 瞄準，針對"
+      },
+      {
+        "en": "focus on",
+        "zh": "v. 集中"
+      },
+      {
+        "en": "throw the book at",
+        "zh": "v. 嚴懲，重罰"
+      }
+    ]
+  },
+  {
+    "num": 268,
+    "word": "zip",
+    "ipa": "[zɪp]",
+    "meaning": "v. 拉開或拉上(拉鍊)",
+    "hook": "拉鍊咻一聲拉緊：把嘴拉上封口、把檔案拉緊壓縮",
+    "cards": [
+      {
+        "phrase": "zip your lips",
+        "pos": "v.",
+        "zh": "【美俚】閉嘴",
+        "syn": "shut up",
+        "emojis": "🤐🔒🗣️❌",
+        "caption": "像拉鍊般把嘴拉上！",
+        "examples": [
+          {
+            "en": "**Zip your lips**, slap your butts to the seat and listen hard!",
+            "zh": "閉上你們的嘴，把你們的臭屁股放到凳子上，給我好好地聽著！"
+          }
+        ]
+      },
+      {
+        "phrase": "zip file",
+        "pos": "n.",
+        "zh": "壓縮文件[計]",
+        "syn": "compressed file",
+        "emojis": "🗜️📁📦💾",
+        "caption": "把大檔案壓縮打包變小",
+        "examples": [
+          {
+            "en": "**zip file** is a computer file that has been compressed so that it uses up less space.",
+            "zh": "壓縮檔是一種電腦文件，它被壓縮過，因此占的空間更小。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "zip up",
+        "zh": "v. 拉上拉鍊"
+      },
+      {
+        "en": "shut up",
+        "zh": "v. 閉嘴"
+      },
+      {
+        "en": "talk one's head off",
+        "zh": "v. 講話講個不停"
+      },
+      {
+        "en": "bite one's lip/tongue",
+        "zh": "v. 保持沉默"
+      }
+    ]
+  }
+]

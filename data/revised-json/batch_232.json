@@ -1,0 +1,1008 @@
+[
+  {
+    "num": 232,
+    "word": "sit",
+    "ipa": "[sɪt]",
+    "meaning": "v. （使）就座，（使）坐",
+    "hook": "臀部落地停留不動 → 延伸就座、靜坐、等待與閒坐",
+    "cards": [
+      {
+        "phrase": "sit down",
+        "pos": "v.",
+        "zh": "坐下",
+        "syn": "take a seat",
+        "emojis": "🪑⬇️😌",
+        "caption": "坐到椅子上好好休息",
+        "examples": [
+          {
+            "en": "Please **sit down** and have a rest.",
+            "zh": "請坐下休息。"
+          }
+        ]
+      },
+      {
+        "phrase": "sit up",
+        "pos": "v.",
+        "zh": "坐起來",
+        "syn": "rise up",
+        "emojis": "🛏️😮⬆️",
+        "caption": "聽到聲音立刻坐起身",
+        "examples": [
+          {
+            "en": "Joe **sat up** when he heard the knock on his bedroom door.",
+            "zh": "喬聽到有人敲寢室的門，就坐起身來。"
+          }
+        ]
+      },
+      {
+        "phrase": "sit tight",
+        "pos": "v.",
+        "zh": "坐著不動",
+        "syn": "stay put",
+        "emojis": "🪑🔒🤫",
+        "caption": "緊緊坐著不動等消息",
+        "examples": [
+          {
+            "en": "Mother told her child to **sit tight** until she comes back.",
+            "zh": "母親告訴孩子坐著不要動，等她回來。"
+          }
+        ]
+      },
+      {
+        "phrase": "sit about / around",
+        "pos": "v.",
+        "zh": "懶洋洋地閒坐，無所事事",
+        "syn": "loaf",
+        "emojis": "🛋️🥱📱",
+        "caption": "整天癱坐沙發無所事事",
+        "examples": [
+          {
+            "en": "She **sat around** all day and watched me clean the house.",
+            "zh": "她整天閒坐著看我打掃房子。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "sit out",
+        "zh": "坐冷板凳，不參加（跳舞）"
+      },
+      {
+        "en": "sit in",
+        "zh": "坐某處示威"
+      },
+      {
+        "en": "take one's seat",
+        "zh": "就座"
+      },
+      {
+        "en": "have ants in one's pants",
+        "zh": "【口】坐立不安"
+      }
+    ]
+  },
+  {
+    "num": 233,
+    "word": "slip",
+    "ipa": "[slɪp]",
+    "meaning": "v. 滑動，滑倒，失足",
+    "hook": "腳底一滑失去平衡 → 滑落、滑進與說溜嘴的失誤",
+    "cards": [
+      {
+        "phrase": "slip of the lip/tongue",
+        "pos": "n.",
+        "zh": "失言，口誤",
+        "syn": "blunder",
+        "emojis": "🗣️💨🙊",
+        "caption": "話語滑出嘴邊說漏嘴",
+        "examples": [
+          {
+            "en": "No one would have known our plans if Kate hadn't made a **slip of the tongue**.",
+            "zh": "如果不是凱特失言，沒人會知道我們的計畫的。"
+          }
+        ]
+      },
+      {
+        "phrase": "slip down",
+        "pos": "v.",
+        "zh": "失足",
+        "syn": "fall",
+        "emojis": "🍌👟💥",
+        "caption": "踩到香蕉皮滑倒摔跤",
+        "examples": [
+          {
+            "en": "I had the bad luck to **slip down** because of my stepping on the banana skin.",
+            "zh": "我真倒楣，踩在香蕉皮上滑倒了。"
+          }
+        ]
+      },
+      {
+        "phrase": "slip into",
+        "pos": "v.",
+        "zh": "滑進",
+        "syn": "slide into",
+        "emojis": "🚗🌧️🚧",
+        "caption": "雨天打滑衝進柵欄裡",
+        "examples": [
+          {
+            "en": "The car turned on the wet road and **slipped into** the fence.",
+            "zh": "汽車在潮濕的路面轉彎，結果滑進了柵欄裡。"
+          }
+        ]
+      },
+      {
+        "phrase": "slip off",
+        "pos": "v.",
+        "zh": "不慎滑落",
+        "syn": "slide off",
+        "emojis": "🛏️🧣⬇️",
+        "caption": "毯子從床邊不慎滑落",
+        "examples": [
+          {
+            "en": "The blanket **slipped off** the bed.",
+            "zh": "毯子從床上滑落下來。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "skim over",
+        "zh": "掠過，滑過"
+      },
+      {
+        "en": "blot one's copybook",
+        "zh": "失足"
+      },
+      {
+        "en": "put one's foot in it",
+        "zh": "失言"
+      },
+      {
+        "en": "false step",
+        "zh": "失足，摔倒"
+      }
+    ]
+  },
+  {
+    "num": 234,
+    "word": "speak",
+    "ipa": "[spik]",
+    "meaning": "v. 說話，談話，說明事實，表示意見",
+    "hook": "開口發聲傳達想法 → 談及某事、大聲說或直言想法",
+    "cards": [
+      {
+        "phrase": "speak about",
+        "pos": "v.",
+        "zh": "談及，談論",
+        "syn": "talk about",
+        "emojis": "🗣️💬📖",
+        "caption": "開口談論那段往事",
+        "examples": [
+          {
+            "en": "We won't **speak about** the unfortunate period in your family history.",
+            "zh": "我們不會談及你家族的那段不幸歷史。"
+          }
+        ]
+      },
+      {
+        "phrase": "speak of",
+        "pos": "v.",
+        "zh": "談到；說明，表示，表達",
+        "syn": "mention",
+        "emojis": "📚🗣️🎁",
+        "caption": "書中提到也展現心意",
+        "examples": [
+          {
+            "en": "The book **speaks of** the writer's childhood.",
+            "zh": "這本書談到了作家的童年。"
+          },
+          {
+            "en": "This gift of money **speaks of** your generosity.",
+            "zh": "這筆捐贈表示了你的慷慨。"
+          }
+        ]
+      },
+      {
+        "phrase": "speak up/out",
+        "pos": "v.",
+        "zh": "大聲而清楚地說；大膽發表意見",
+        "syn": "voice",
+        "emojis": "😳📢🗣️",
+        "caption": "鼓起勇氣大聲說出來",
+        "examples": [
+          {
+            "en": "The teacher told the shy boy to **speak up**.",
+            "zh": "老師叫那個靦腆的男孩講得大聲點。"
+          },
+          {
+            "en": "Ed **spoke up** against letting girls join the club.",
+            "zh": "艾德大聲反對讓女孩參加俱樂部。"
+          }
+        ]
+      },
+      {
+        "phrase": "speak one's mind",
+        "pos": "v.",
+        "zh": "暢所欲言",
+        "syn": "say one's say",
+        "emojis": "🧠💭🗣️",
+        "caption": "把心裡想法暢快說出",
+        "examples": [
+          {
+            "en": "When we asked the students what they thought of the new plan, they **spoke their minds** freely.",
+            "zh": "當我們徵求學生們對新計畫的意見時，他們都暢所欲言。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "speak to",
+        "zh": "對～說"
+      },
+      {
+        "en": "talk about",
+        "zh": "談論，討論"
+      },
+      {
+        "en": "air one's opinion",
+        "zh": "公開發表意見"
+      },
+      {
+        "en": "refer to",
+        "zh": "提到，談到"
+      }
+    ]
+  },
+  {
+    "num": 235,
+    "word": "stand",
+    "ipa": "[stænd]",
+    "meaning": "v. 站，立，維持不變，經受",
+    "hook": "雙腳站穩腳步不退讓 → 起立、護衛、忍受與堅持立場",
+    "cards": [
+      {
+        "phrase": "stand up for",
+        "pos": "v.",
+        "zh": "支持，擁護",
+        "syn": "support",
+        "emojis": "🧍🛡️✊",
+        "caption": "挺身而出守護真理",
+        "examples": [
+          {
+            "en": "We must **stand up for** truth and correct mistakes.",
+            "zh": "我們必須支持真理，修正錯誤。"
+          }
+        ]
+      },
+      {
+        "phrase": "stand up",
+        "pos": "v.",
+        "zh": "起立；立起",
+        "syn": "rise",
+        "emojis": "⚖️🧍⬆️",
+        "caption": "法官進場眾人起立",
+        "examples": [
+          {
+            "en": "**Stand up** when the judge enters the court.",
+            "zh": "法官到庭時要起立致意。"
+          },
+          {
+            "en": "He **stood the statue up** in a corner.",
+            "zh": "他把雕像立在角落。"
+          }
+        ]
+      },
+      {
+        "phrase": "stand for",
+        "pos": "v.",
+        "zh": "容忍",
+        "syn": "tolerate",
+        "emojis": "😤🧍💢",
+        "caption": "站著硬生生忍受辱罵",
+        "examples": [
+          {
+            "en": "She **stands for** a lot of abuse from those children.",
+            "zh": "她忍受了那些孩子的諸多辱罵。"
+          }
+        ]
+      },
+      {
+        "phrase": "stand one's ground",
+        "pos": "v.",
+        "zh": "堅持自己的觀點",
+        "syn": "hold firm",
+        "emojis": "🧍⛰️✋",
+        "caption": "踩穩腳步堅持己見",
+        "examples": [
+          {
+            "en": "John's friends said he was mistaken, but he **stood his ground**.",
+            "zh": "約翰的朋友說他錯了，但他仍堅持自己的觀點。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "stand aside",
+        "zh": "站到一邊，站開"
+      },
+      {
+        "en": "go through",
+        "zh": "經受，經歷"
+      },
+      {
+        "en": "persist in",
+        "zh": "堅持"
+      },
+      {
+        "en": "put up with",
+        "zh": "忍受，容忍"
+      }
+    ]
+  },
+  {
+    "num": 236,
+    "word": "start",
+    "ipa": "[start]",
+    "meaning": "v. 出發，起程，開始，嚇一跳",
+    "hook": "突然啟動邁出第一步 → 出發啟程、開端與受驚跳起",
+    "cards": [
+      {
+        "phrase": "start off/out",
+        "pos": "v.",
+        "zh": "離開，出發",
+        "syn": "set off",
+        "emojis": "🎒🌅🚶",
+        "caption": "清晨整裝出發遠行",
+        "examples": [
+          {
+            "en": "We **started off**/out at 8 a.m. and arrived at 7 p.m.",
+            "zh": "我們早上8點出發，下午7點到。"
+          }
+        ]
+      },
+      {
+        "phrase": "start up",
+        "pos": "v.",
+        "zh": "驚跳起來",
+        "syn": "jump up",
+        "emojis": "🪑⚡😲",
+        "caption": "嚇一跳從椅子彈起來",
+        "examples": [
+          {
+            "en": "He **started up** from his seat.",
+            "zh": "他一驚，從椅子上跳起身來。"
+          }
+        ]
+      },
+      {
+        "phrase": "start back",
+        "pos": "v.",
+        "zh": "開始返回",
+        "syn": "head back",
+        "emojis": "🏠🔄🚶",
+        "caption": "動身踏上返家歸途",
+        "examples": [
+          {
+            "en": "What time do we have to **start back**?",
+            "zh": "我們必須什麼時候回去？"
+          }
+        ]
+      },
+      {
+        "phrase": "start with",
+        "pos": "v.",
+        "zh": "以～為開端",
+        "syn": "begin with",
+        "emojis": "🎧🗣️1️⃣",
+        "caption": "學英文從聽說開始",
+        "examples": [
+          {
+            "en": "For learning English, we usually **start with** listening and speaking.",
+            "zh": "學習英語我們往往從聽說開始。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "get going",
+        "zh": "出發"
+      },
+      {
+        "en": "depart from",
+        "zh": "離開，從～出發"
+      },
+      {
+        "en": "take aback",
+        "zh": "使吃驚；使嚇呆"
+      },
+      {
+        "en": "get the ball rolling",
+        "zh": "開始"
+      }
+    ]
+  },
+  {
+    "num": 237,
+    "word": "stay",
+    "ipa": "[ste]",
+    "meaning": "v. 在，暫住，居留",
+    "hook": "停留在原地不離開 → 留在家中、熬夜不睡與固定不動",
+    "cards": [
+      {
+        "phrase": "stay in",
+        "pos": "v.",
+        "zh": "留在家中",
+        "syn": "remain home",
+        "emojis": "🏠☎️⏳",
+        "caption": "待在家裡靜靜等電話",
+        "examples": [
+          {
+            "en": "I'll **stay in** to wait for his call.",
+            "zh": "我將留在家中等他的電話。"
+          }
+        ]
+      },
+      {
+        "phrase": "stay up",
+        "pos": "v.",
+        "zh": "熬夜",
+        "syn": "sit up late",
+        "emojis": "🌙☕📝",
+        "caption": "深夜不睡趕工寫論文",
+        "examples": [
+          {
+            "en": "I am going to **stay up** late to finish my paper.",
+            "zh": "為了完成論文我打算熬夜不睡。"
+          }
+        ]
+      },
+      {
+        "phrase": "stay put",
+        "pos": "v.",
+        "zh": "【美】安裝牢固，留在原位不動",
+        "syn": "remain fixed",
+        "emojis": "🔧🚪🔒",
+        "caption": "修好固定後穩穩不動",
+        "examples": [
+          {
+            "en": "There, I've fixed the handle, and it should **stay put** now.",
+            "zh": "現在我已經把把手固定好了，它不會再掉下來了。"
+          }
+        ]
+      },
+      {
+        "phrase": "stay behind",
+        "pos": "v.",
+        "zh": "留下來不走",
+        "syn": "remain",
+        "emojis": "🏫🧑‍🎓❓",
+        "caption": "下課後留下來問問題",
+        "examples": [
+          {
+            "en": "Several students **stayed behind** after the lecture to ask questions.",
+            "zh": "有幾個學生課後留下來問問題。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "stay with",
+        "zh": "與～住在一起"
+      },
+      {
+        "en": "rest on",
+        "zh": "停留在"
+      },
+      {
+        "en": "shack up in",
+        "zh": "暫住，逗留"
+      },
+      {
+        "en": "stay on",
+        "zh": "繼續留下去"
+      }
+    ]
+  },
+  {
+    "num": 238,
+    "word": "steal",
+    "ipa": "[stil]",
+    "meaning": "v. 偷，偷偷做",
+    "hook": "躡手躡腳悄悄潛行 → 偷偷潛入、溜走或笑容悄悄浮現",
+    "cards": [
+      {
+        "phrase": "steal into",
+        "pos": "v.",
+        "zh": "偷偷進入",
+        "syn": "sneak into",
+        "emojis": "🥷🌙🏠",
+        "caption": "小偷躡手躡腳潛入屋",
+        "examples": [
+          {
+            "en": "The thief stealthily **stole into** the house.",
+            "zh": "小偷悄悄地潛入房子。"
+          }
+        ]
+      },
+      {
+        "phrase": "steal up on",
+        "pos": "v.",
+        "zh": "悄悄地走近",
+        "syn": "sneak up on",
+        "emojis": "🤫👣😱",
+        "caption": "悄悄逼近嚇對方一跳",
+        "examples": [
+          {
+            "en": "Her friend **stole up on** her and made her jump.",
+            "zh": "她的朋友悄悄走近她，使她跳了起來。"
+          }
+        ]
+      },
+      {
+        "phrase": "steal off",
+        "pos": "v.",
+        "zh": "偷偷走開",
+        "syn": "slip away",
+        "emojis": "👀❌🚶",
+        "caption": "趁人不注意悄悄溜走",
+        "examples": [
+          {
+            "en": "Jim **stole off** without anyone seeing him.",
+            "zh": "吉姆偷偷地走開了，誰也沒看見。"
+          }
+        ]
+      },
+      {
+        "phrase": "steal over",
+        "pos": "v.",
+        "zh": "悄悄地呈現",
+        "syn": "creep over",
+        "emojis": "😐✨😊",
+        "caption": "臉上悄悄浮現出微笑",
+        "examples": [
+          {
+            "en": "A smile **stole over** his face.",
+            "zh": "他臉上隱隱現出笑容。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "make away with",
+        "zh": "偷走"
+      },
+      {
+        "en": "steal away",
+        "zh": "偷偷溜走"
+      },
+      {
+        "en": "beat the gun",
+        "zh": "【俚】(賽跑時)未聽發令槍就起跑，搶跑"
+      },
+      {
+        "en": "take on",
+        "zh": "呈現～面貌"
+      }
+    ]
+  },
+  {
+    "num": 239,
+    "word": "step",
+    "ipa": "[stɛp]",
+    "meaning": "v. 走，移步",
+    "hook": "抬腳邁出一步移動 → 走進拜訪、讓開、下車與快步走",
+    "cards": [
+      {
+        "phrase": "step in",
+        "pos": "v.",
+        "zh": "走進；順道拜訪",
+        "syn": "drop in",
+        "emojis": "🚪👣👋",
+        "caption": "邁步走進順道拜訪",
+        "examples": [
+          {
+            "en": "Would you mind **stepping in** for a moment?",
+            "zh": "進來一下子好嗎？"
+          }
+        ]
+      },
+      {
+        "phrase": "step aside",
+        "pos": "v.",
+        "zh": "讓到一邊；避開",
+        "syn": "stand aside",
+        "emojis": "🧍➡️🛣️",
+        "caption": "往旁跨一步讓出空位",
+        "examples": [
+          {
+            "en": "**Step aside** and make room for us.",
+            "zh": "靠邊，給我們騰個地方。"
+          }
+        ]
+      },
+      {
+        "phrase": "step down",
+        "pos": "v.",
+        "zh": "走下來",
+        "syn": "get off",
+        "emojis": "🚆🪜🚶",
+        "caption": "列車靠站走下台階",
+        "examples": [
+          {
+            "en": "As soon as the train stopped, the conductor **stepped down** to help the passengers off.",
+            "zh": "火車一停，列車長就下火車幫助乘客下車。"
+          }
+        ]
+      },
+      {
+        "phrase": "step out",
+        "pos": "v.",
+        "zh": "走出去；快走",
+        "syn": "go out",
+        "emojis": "🌆🏃💨",
+        "caption": "邁出大門或加快腳步",
+        "examples": [
+          {
+            "en": "I'm just going to **step out** for a minute.",
+            "zh": "我正要出去一會兒。"
+          },
+          {
+            "en": "As it was getting dark we **stepped out** so as to reach the village.",
+            "zh": "天快黑了，我們快點走，好趕到村裡。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "get out",
+        "zh": "出去"
+      },
+      {
+        "en": "stand aside",
+        "zh": "站到一邊，不與人為伍"
+      },
+      {
+        "en": "walk into",
+        "zh": "走進"
+      },
+      {
+        "en": "sail in",
+        "zh": "優雅地走進；入港，進港"
+      }
+    ]
+  },
+  {
+    "num": 240,
+    "word": "stick",
+    "ipa": "[stɪk]",
+    "meaning": "v. 黏住；刺，戳",
+    "hook": "像木棒般牢牢黏住或刺出 → 堅持不放、伸出與猶豫卡住",
+    "cards": [
+      {
+        "phrase": "stick out",
+        "pos": "v.",
+        "zh": "伸出",
+        "syn": "protrude",
+        "emojis": "😜👅➡️",
+        "caption": "調皮把舌頭往外伸出",
+        "examples": [
+          {
+            "en": "Don't **stick your tongue out** at me.",
+            "zh": "不要對我伸舌頭。"
+          }
+        ]
+      },
+      {
+        "phrase": "stick to",
+        "pos": "v.",
+        "zh": "堅持",
+        "syn": "adhere to",
+        "emojis": "🧲💡✊",
+        "caption": "緊緊黏住決定不改變",
+        "examples": [
+          {
+            "en": "I shall **stick to** my decision.",
+            "zh": "我將堅持我的決定。"
+          }
+        ]
+      },
+      {
+        "phrase": "stick at",
+        "pos": "v.",
+        "zh": "猶豫",
+        "syn": "hesitate",
+        "emojis": "🤔🛑🔍",
+        "caption": "卡在小事上猶豫不決",
+        "examples": [
+          {
+            "en": "Don't **stick at** trifles.",
+            "zh": "不要為小事猶豫不決。"
+          }
+        ]
+      },
+      {
+        "phrase": "stick up",
+        "pos": "v.",
+        "zh": "突出，豎起，使～舉起",
+        "syn": "raise",
+        "emojis": "🙋‍♂️✋⬆️",
+        "caption": "知道答案高高舉起手",
+        "examples": [
+          {
+            "en": "**Stick up** your hand if you know the answer.",
+            "zh": "知道答案請舉手。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "stand out",
+        "zh": "突出；堅持"
+      },
+      {
+        "en": "prick up",
+        "zh": "豎起"
+      },
+      {
+        "en": "adhere to",
+        "zh": "堅持"
+      },
+      {
+        "en": "hold out",
+        "zh": "伸出；堅持"
+      }
+    ]
+  },
+  {
+    "num": 241,
+    "word": "stop",
+    "ipa": "[stap]",
+    "meaning": "v. 停止，被塞住",
+    "hook": "中途停下腳步或堵住缺口 → 順道拜訪、阻止與封堵",
+    "cards": [
+      {
+        "phrase": "stop by",
+        "pos": "v.",
+        "zh": "順道拜訪",
+        "syn": "drop by",
+        "emojis": "🚗🏠👋",
+        "caption": "回家途中順便停下看看",
+        "examples": [
+          {
+            "en": "I'll **stop by** on my way home.",
+            "zh": "我會在回家的路上順便進去看看。"
+          }
+        ]
+      },
+      {
+        "phrase": "stop from",
+        "pos": "v.",
+        "zh": "使～停止；阻止",
+        "syn": "prevent",
+        "emojis": "🧒🔥✋",
+        "caption": "及時伸手阻止危險發生",
+        "examples": [
+          {
+            "en": "How do you **stop children from** playing with matches?",
+            "zh": "你是如何阻止小孩玩火柴的？"
+          },
+          {
+            "en": "Be careful to **stop the instrument from** falling down.",
+            "zh": "要注意防止儀器掉下來。"
+          }
+        ]
+      },
+      {
+        "phrase": "stop up",
+        "pos": "v.",
+        "zh": "封住；堵住",
+        "syn": "plug up",
+        "emojis": "🍂🕳️🚫",
+        "caption": "落葉堵住水溝流不出去",
+        "examples": [
+          {
+            "en": "She **stopped up** her ears to keep the noise out.",
+            "zh": "她堵住耳朵隔絕噪音。"
+          },
+          {
+            "en": "The gutter was **stopped up** with fallen leaves and the rainwater could not flow away.",
+            "zh": "水溝被落葉塞住了，雨水流不出去。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "drop in",
+        "zh": "順便拜訪"
+      },
+      {
+        "en": "plug up",
+        "zh": "堵住，阻塞"
+      },
+      {
+        "en": "hold back",
+        "zh": "阻止"
+      },
+      {
+        "en": "block off",
+        "zh": "阻斷，堵塞"
+      }
+    ]
+  },
+  {
+    "num": 242,
+    "word": "strike",
+    "ipa": "[straɪk]",
+    "meaning": "v. 打，罷工，攻擊，刪掉或取消",
+    "hook": "用力揮擊或劃下一筆 → 攻擊擊倒、罷工抗議與刪除",
+    "cards": [
+      {
+        "phrase": "strike at",
+        "pos": "v.",
+        "zh": "進攻，攻擊",
+        "syn": "attack",
+        "emojis": "📰⚔️📋",
+        "caption": "報紙火力全開猛烈抨擊",
+        "examples": [
+          {
+            "en": "Many newspapers **struck at** his latest plan.",
+            "zh": "許多報紙都攻擊他的最新計畫。"
+          }
+        ]
+      },
+      {
+        "phrase": "on strike",
+        "pos": "v.",
+        "zh": "罷工",
+        "syn": "walk out",
+        "emojis": "🪧✊🏭",
+        "caption": "員工停工走上街抗議",
+        "examples": [
+          {
+            "en": "Most of the employees were **on strike**.",
+            "zh": "大部分的雇員在罷工。"
+          }
+        ]
+      },
+      {
+        "phrase": "strike down",
+        "pos": "v.",
+        "zh": "擊倒",
+        "syn": "knock down",
+        "emojis": "🥊💥😵",
+        "caption": "一記重拳直接擊倒對手",
+        "examples": [
+          {
+            "en": "With one blow he **struck down** his opponent.",
+            "zh": "他一拳就把對手擊倒。"
+          }
+        ]
+      },
+      {
+        "phrase": "strike out/off",
+        "pos": "v.",
+        "zh": "刪去",
+        "syn": "cross out",
+        "emojis": "✍️❌📄",
+        "caption": "拿筆劃線刪掉那一段",
+        "examples": [
+          {
+            "en": "You had better **strike out** the fourth paragraph.",
+            "zh": "你最好刪去第四段。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "strike out",
+        "zh": "用力打"
+      },
+      {
+        "en": "walk out",
+        "zh": "罷工"
+      },
+      {
+        "en": "knock down",
+        "zh": "擊倒，擊落"
+      },
+      {
+        "en": "cross out",
+        "zh": "刪去，劃掉"
+      }
+    ]
+  },
+  {
+    "num": 243,
+    "word": "swear",
+    "ipa": "[swɛr]",
+    "meaning": "v. 詛咒，宣誓，發誓",
+    "hook": "對天開口發聲表態 → 莊重宣誓就職與氣憤咒罵",
+    "cards": [
+      {
+        "phrase": "swear to",
+        "pos": "v.",
+        "zh": "斷言，發誓肯定",
+        "syn": "vouch for",
+        "emojis": "🔐🤔🤞",
+        "caption": "記憶模糊不敢發誓保證",
+        "examples": [
+          {
+            "en": "I was sure I locked the door when I left the room, but I can't really **swear to** it.",
+            "zh": "我很確定我離開房間時有鎖門，但我不能把話說死。"
+          }
+        ]
+      },
+      {
+        "phrase": "swear at",
+        "pos": "v.",
+        "zh": "咒罵",
+        "syn": "curse at",
+        "emojis": "🤬🗣️💢",
+        "caption": "對著別人破口大罵",
+        "examples": [
+          {
+            "en": "He resented being **sworn at**.",
+            "zh": "他憎恨別人罵他。"
+          }
+        ]
+      },
+      {
+        "phrase": "swear in",
+        "pos": "v.",
+        "zh": "宣誓就職",
+        "syn": "inaugurate",
+        "emojis": "🏛️✋📖",
+        "caption": "按著誓詞宣誓正式就職",
+        "examples": [
+          {
+            "en": "The new president was **sworn in** last week.",
+            "zh": "新總統上星期宣誓就職。"
+          }
+        ]
+      },
+      {
+        "phrase": "enough to make a saint swear",
+        "pos": "adj.",
+        "zh": "聖人也會忍無可忍的；任何有涵養的人都要發脾氣的",
+        "syn": "infuriating",
+        "emojis": "🚆⏳😤",
+        "caption": "火車誤點連聖人都發火",
+        "examples": [
+          {
+            "en": "These regular delays on the trains are **enough to make a saint swear**.",
+            "zh": "火車老是誤點，任何有涵養的人都要發脾氣！"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "abstain from",
+        "zh": "戒掉，放棄"
+      },
+      {
+        "en": "beyond endurance",
+        "zh": "忍無可忍"
+      },
+      {
+        "en": "take an oath",
+        "zh": "立誓，宣誓"
+      },
+      {
+        "en": "take up an appointment",
+        "zh": "就職"
+      }
+    ]
+  }
+]

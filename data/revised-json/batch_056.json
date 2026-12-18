@@ -1,0 +1,962 @@
+[
+  {
+    "num": 56,
+    "word": "burn",
+    "ipa": "[bə:n]",
+    "meaning": "v. 燒，燒焦，點(燈)，使感覺燒熱。  n. 燒傷，灼傷。",
+    "hook": "火苗燃燒：往下燒毀、往外耗盡、往上燒出怒火與飆速",
+    "cards": [
+      {
+        "phrase": "burn down",
+        "pos": "v.",
+        "zh": "燒光；焚毀",
+        "syn": "raze",
+        "emojis": "🔥🏚️⬇️",
+        "caption": "大火把屋子燒到垮下來",
+        "examples": [
+          {
+            "en": "I do not think you ought to **burn down** that shed.",
+            "zh": "我想你不該燒毀那個小屋。"
+          }
+        ]
+      },
+      {
+        "phrase": "burn out",
+        "pos": "v.",
+        "zh": "失效；燒光，損壞；耗盡精力",
+        "syn": "exhaust",
+        "emojis": "🕯️🔥🪫",
+        "caption": "燃料燒光、人也跟著累垮",
+        "examples": [
+          {
+            "en": "The rocket will **burn out** of fuel in three days.",
+            "zh": "火箭將在三天內將燃料燒完。"
+          },
+          {
+            "en": "At this rate you'll **burn out** before you're 40.",
+            "zh": "以這樣的速度下去，不到四十歲你就會垮的。"
+          }
+        ]
+      },
+      {
+        "phrase": "burn up the road",
+        "pos": "v.",
+        "zh": "開快車",
+        "syn": "speed",
+        "emojis": "🏎️💨🔥",
+        "caption": "車速快到像要把柏油路燒起來",
+        "examples": [
+          {
+            "en": "Those who **burn up the road** often cause accidents.",
+            "zh": "那些開快車的人常常會出車禍。"
+          }
+        ]
+      },
+      {
+        "phrase": "burn up",
+        "pos": "v.",
+        "zh": "燒光，激怒",
+        "syn": "incinerate; anger",
+        "emojis": "🗑️🔥😡",
+        "caption": "把垃圾燒光，也把脾氣點燃",
+        "examples": [
+          {
+            "en": "**Burn up** all the garden rubbish.",
+            "zh": "把花園裡的垃圾都燒掉。"
+          },
+          {
+            "en": "The way she talks **burnt** me **up**.",
+            "zh": "她說話的方式激怒了我。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "burn oneself out",
+        "zh": "v. 精疲力竭"
+      },
+      {
+        "en": "burn one's bridges (boats)",
+        "zh": "v. 破釜沈舟，背水一戰"
+      },
+      {
+        "en": "burn the candle at both ends",
+        "zh": "v. 操勞過度；徒耗體力"
+      },
+      {
+        "en": "burn the midnight oil",
+        "zh": "v. 焚膏繼晷，開夜車"
+      }
+    ]
+  },
+  {
+    "num": 57,
+    "word": "call",
+    "ipa": "[kɔl]",
+    "meaning": "v. 呼叫，打電話",
+    "hook": "大聲呼叫📣：向前要求、向下訓斥、回頭應答或收回",
+    "cards": [
+      {
+        "phrase": "call for",
+        "pos": "v.",
+        "zh": "要求，請求；需要",
+        "syn": "demand; require",
+        "emojis": "📣🙋‍♂️📋",
+        "caption": "大聲呼喊，向人請求或需要",
+        "examples": [
+          {
+            "en": "The governor concluded not to **call for** aid from other countries.",
+            "zh": "執政者決定不向其他國家求援。"
+          },
+          {
+            "en": "Success **calls for** much hard work.",
+            "zh": "成功需要付出非常大的努力。"
+          }
+        ]
+      },
+      {
+        "phrase": "call down",
+        "pos": "v.",
+        "zh": "指責",
+        "syn": "scold",
+        "emojis": "👩‍🏫👇😠",
+        "caption": "把人叫下來當面嚴厲指責",
+        "examples": [
+          {
+            "en": "The teacher **called** Tom **down** for being late again.",
+            "zh": "老師訓斥湯姆又來遲了。"
+          }
+        ]
+      },
+      {
+        "phrase": "call back",
+        "pos": "v.",
+        "zh": "回電話；收回",
+        "syn": "return a call; retract",
+        "emojis": "📞↩️🗣️",
+        "caption": "把電話打回去，或把話收回",
+        "examples": [
+          {
+            "en": "Can you **call back** tomorrow?",
+            "zh": "你明天能回個電話嗎？"
+          },
+          {
+            "en": "I don't think he will **call back** on his promise.",
+            "zh": "我認為他不會收回他的諾言。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "accuse of",
+        "zh": "v. 指責"
+      },
+      {
+        "en": "call upon",
+        "zh": "v. 要求"
+      },
+      {
+        "en": "call to mind",
+        "zh": "v. 想起"
+      },
+      {
+        "en": "ring up",
+        "zh": "v. 打電話給～"
+      }
+    ]
+  },
+  {
+    "num": 58,
+    "word": "call",
+    "ipa": "[kɔl]",
+    "meaning": "v. 呼叫，打電話",
+    "hook": "呼叫延伸：順道上門、召集上線、登門拜訪、提出質疑",
+    "cards": [
+      {
+        "phrase": "call by",
+        "pos": "v.",
+        "zh": "【口】順道拜訪",
+        "syn": "drop by",
+        "emojis": "🚶‍♂️🏪👋",
+        "caption": "路過門口順便打招呼逛逛",
+        "examples": [
+          {
+            "en": "I'll **call by** at the shops on the way home.",
+            "zh": "在回家的路上我要逛一下商店。"
+          }
+        ]
+      },
+      {
+        "phrase": "call up",
+        "pos": "v.",
+        "zh": "徵召入伍；使憶起；打電話給～",
+        "syn": "summon; recall; phone",
+        "emojis": "🪖📞💭",
+        "caption": "徵召士兵、打電話、喚起回憶",
+        "examples": [
+          {
+            "en": "The army decided to **call up** the reserves.",
+            "zh": "軍方決定徵召預備兵入伍。"
+          },
+          {
+            "en": "This picture **called up** memories of my childhood.",
+            "zh": "這張照片使我想起我的童年。"
+          }
+        ]
+      },
+      {
+        "phrase": "call in question",
+        "pos": "v.",
+        "zh": "懷疑",
+        "syn": "doubt; challenge",
+        "emojis": "🗣️❓🤨",
+        "caption": "把事情叫出來放到疑問裡",
+        "examples": [
+          {
+            "en": "I **call in question** the accuracy of these figures.",
+            "zh": "我懷疑這些數字的準確性。"
+          }
+        ]
+      },
+      {
+        "phrase": "call on",
+        "pos": "v.",
+        "zh": "訪問；號召；要求",
+        "syn": "visit; appeal to",
+        "emojis": "🚪🤝📢",
+        "caption": "上門拜訪，也號召眾人響應",
+        "examples": [
+          {
+            "en": "If I can be of service, do not hesitate to **call on** me.",
+            "zh": "有用得著我的地方，儘管來找我。"
+          },
+          {
+            "en": "The government **call on** the people to close ranks against the enemy.",
+            "zh": "政府號召人民聯合起來反對敵人。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "be doubtful about/of",
+        "zh": "v. 對～懷疑，不確定的"
+      },
+      {
+        "en": "ring up",
+        "zh": "v. 打電話"
+      },
+      {
+        "en": "stop by",
+        "zh": "v. 順便訪問"
+      },
+      {
+        "en": "look up",
+        "zh": "v. 訪問或拜訪某人"
+      }
+    ]
+  },
+  {
+    "num": 59,
+    "word": "care",
+    "ipa": "[kɛr]",
+    "meaning": "n. 注意，照料  vi. 關心，照顧，喜愛",
+    "hook": "心上掛念：因喜愛而照料、因在乎而留心、因承擔而守護",
+    "cards": [
+      {
+        "phrase": "care for",
+        "pos": "v.",
+        "zh": "喜歡；看護，照顧",
+        "syn": "like; look after",
+        "emojis": "❤️👶🩺",
+        "caption": "因為喜歡而細心看護照顧",
+        "examples": [
+          {
+            "en": "He doesn't **care for** fish.",
+            "zh": "他不喜歡吃魚。"
+          },
+          {
+            "en": "It seemed to be her mission to **care for** her brother's children.",
+            "zh": "照顧她兄弟的孩子似乎成了她的使命。"
+          }
+        ]
+      },
+      {
+        "phrase": "care about",
+        "pos": "v.",
+        "zh": "對～感興趣；在意",
+        "syn": "be concerned about",
+        "emojis": "💭👀💬",
+        "caption": "繞著某事打轉，代表非常在意",
+        "examples": [
+          {
+            "en": "I don't **care about** your opinion.",
+            "zh": "我對你的觀點不感興趣。"
+          },
+          {
+            "en": "I **care** nothing **about** the matter.",
+            "zh": "我對這事毫不介意。"
+          }
+        ]
+      },
+      {
+        "phrase": "take care of",
+        "pos": "v.",
+        "zh": "保管；照顧",
+        "syn": "look after",
+        "emojis": "🤲🛡️😊",
+        "caption": "親手接過來妥善保管與照顧",
+        "examples": [
+          {
+            "en": "They will be delighted to **take care of** him.",
+            "zh": "他們會很樂意照顧他的。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "be fond of",
+        "zh": "v. 喜歡"
+      },
+      {
+        "en": "look after",
+        "zh": "v. 照顧"
+      },
+      {
+        "en": "be keen on",
+        "zh": "v. 喜歡，熱中於"
+      },
+      {
+        "en": "be interested in",
+        "zh": "v. 對～感興趣"
+      }
+    ]
+  },
+  {
+    "num": 60,
+    "word": "carry",
+    "ipa": "[ˈkærɪ]",
+    "meaning": "vt. 攜帶，運送  vi. 能達到",
+    "hook": "CAR(車)＝載運移動：帶走神魂、取回原處、運出執行",
+    "cards": [
+      {
+        "phrase": "carry away",
+        "pos": "v.",
+        "zh": "帶走；使入迷，使心蕩神馳",
+        "syn": "sweep away; captivate",
+        "emojis": "🌊🪵😍",
+        "caption": "像大水沖走泥土，人也被迷走",
+        "examples": [
+          {
+            "en": "Water can **carry away** the soil only if it is flowing fast.",
+            "zh": "水只有在流得很快的時候才能帶走泥土。"
+          },
+          {
+            "en": "The match is so wonderful that he is totally **carried away**.",
+            "zh": "比賽十分精彩，令他興奮不已。"
+          }
+        ]
+      },
+      {
+        "phrase": "carry back",
+        "pos": "v.",
+        "zh": "取回",
+        "syn": "bring back",
+        "emojis": "📚🚶‍♂️🔙",
+        "caption": "把拿出去的東西再搬回來",
+        "examples": [
+          {
+            "en": "Please **carry** the books **back**.",
+            "zh": "請把書拿回來。"
+          }
+        ]
+      },
+      {
+        "phrase": "carry out",
+        "pos": "v.",
+        "zh": "執行",
+        "syn": "execute; implement",
+        "emojis": "📝➡️✅",
+        "caption": "把計畫從紙上搬出來徹底執行",
+        "examples": [
+          {
+            "en": "He hasn't enough funds to **carry out** his project.",
+            "zh": "他沒有足夠的資金來執行他的計畫。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "take away",
+        "zh": "v. 帶走，拿走"
+      },
+      {
+        "en": "go on",
+        "zh": "v. 繼續"
+      },
+      {
+        "en": "follow out",
+        "zh": "v. 貫徹執行；完成"
+      },
+      {
+        "en": "hold on",
+        "zh": "v. 繼續，堅持"
+      }
+    ]
+  },
+  {
+    "num": 61,
+    "word": "carry",
+    "ipa": "[ˈkærɪ]",
+    "meaning": "vt. 攜帶，運送  vi. 能達到",
+    "hook": "扛著走到底：抱走獎盃叫完成、背在身上叫繼續、貫穿叫達成",
+    "cards": [
+      {
+        "phrase": "carry off",
+        "pos": "v.",
+        "zh": "完成；贏得(獎品、榮譽等)",
+        "syn": "accomplish; win",
+        "emojis": "🏆💪😎",
+        "caption": "把艱難任務扛走，順利抱回大獎",
+        "examples": [
+          {
+            "en": "This work is very difficult to **carry off**.",
+            "zh": "此項工作很難完成。"
+          },
+          {
+            "en": "I am wondering if he will **carry off** the prize.",
+            "zh": "我懷疑他是否真能得獎。"
+          }
+        ]
+      },
+      {
+        "phrase": "carry on",
+        "pos": "v.",
+        "zh": "經營；繼續",
+        "syn": "continue; conduct",
+        "emojis": "🚂💨🔄",
+        "caption": "把擔子留在肩上，持續做下去",
+        "examples": [
+          {
+            "en": "We must try to **carry on** our work in spite of difficulties.",
+            "zh": "不管有多困難，我們都必須把工作繼續下去。"
+          },
+          {
+            "en": "The two cities have been **carrying on** trade for years.",
+            "zh": "這兩個城市已有多年的貿易往來。"
+          }
+        ]
+      },
+      {
+        "phrase": "carry through",
+        "pos": "v.",
+        "zh": "完成",
+        "syn": "complete",
+        "emojis": "🚧🏃‍♂️🏁",
+        "caption": "扛著重擔穿過難關直到終點",
+        "examples": [
+          {
+            "en": "We determine to **carry through** all our plans.",
+            "zh": "我們決心完成所有的計畫。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "keep on",
+        "zh": "v. 繼續"
+      },
+      {
+        "en": "hold on",
+        "zh": "v. 持續、停住"
+      },
+      {
+        "en": "go through",
+        "zh": "v. 完成"
+      },
+      {
+        "en": "put through",
+        "zh": "v. 完成，達成"
+      }
+    ]
+  },
+  {
+    "num": 62,
+    "word": "case",
+    "ipa": "[kes]",
+    "meaning": "n. 事情，情形，場合",
+    "hook": "CAS(落下)＝各種狀況：任何都算、一概絕不、萬一發生",
+    "cards": [
+      {
+        "phrase": "in any case",
+        "pos": "prep.",
+        "zh": "不論如何",
+        "syn": "anyhow; anyway",
+        "emojis": "🎲⏰🏃‍♂️",
+        "caption": "不管哪種情況，結果都一樣",
+        "examples": [
+          {
+            "en": "**In any case** you must arrive here on time.",
+            "zh": "無論如何，你必須按時到達那裡。"
+          }
+        ]
+      },
+      {
+        "phrase": "in this/that case",
+        "pos": "prep.",
+        "zh": "既如果這/那樣，在這/那種情況下",
+        "syn": "if so",
+        "emojis": "👉📋🔄",
+        "caption": "既然落在這情況，就照這樣辦",
+        "examples": [
+          {
+            "en": "**In this case**, let's start earlier.",
+            "zh": "如果這樣，我們就早點開始。"
+          }
+        ]
+      },
+      {
+        "phrase": "in no case",
+        "pos": "adv.",
+        "zh": "絕不",
+        "syn": "by no means",
+        "emojis": "🚫📦🙅‍♂️",
+        "caption": "沒有任何情況成立＝絕對不行",
+        "examples": [
+          {
+            "en": "**In no case** have I noticed that phenomenon.",
+            "zh": "我根本沒有注意到那現象。"
+          }
+        ]
+      },
+      {
+        "phrase": "in case (of)",
+        "pos": "prep.",
+        "zh": "以防；倘若，萬一",
+        "syn": "lest; in the event of",
+        "emojis": "🛡️🥛⚡",
+        "caption": "把事情裝進盒子備用：以防萬一",
+        "examples": [
+          {
+            "en": "Please keep an eye on the stove **in case** the milk boils.",
+            "zh": "請照看著爐上的牛奶，別燒開了。"
+          },
+          {
+            "en": "We have an auxiliary generator **in case of** power cuts.",
+            "zh": "我們備有一台萬斷電時可使用的發電機。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "no matter (how, what)",
+        "zh": "conj. 無論(如何，何事)"
+      },
+      {
+        "en": "in spite of",
+        "zh": "prep. 不管；不顧"
+      },
+      {
+        "en": "in no way",
+        "zh": "adv. 絕不"
+      },
+      {
+        "en": "at any rate",
+        "zh": "adv. 無論如何"
+      }
+    ]
+  },
+  {
+    "num": 63,
+    "word": "catch",
+    "ipa": "[kætʃ]",
+    "meaning": "v. 趕上，抓住",
+    "hook": "伸手抓住✋：抓目光、抓稻草、抓瞥見一眼、追趕上去",
+    "cards": [
+      {
+        "phrase": "catch one's eye",
+        "pos": "v.",
+        "zh": "引起某人的注意",
+        "syn": "attract attention",
+        "emojis": "👗✨👀",
+        "caption": "美物一把抓住你的視線不放",
+        "examples": [
+          {
+            "en": "She bought a new dress which have **caught her eye** in the shop.",
+            "zh": "她在那家商店買了一件吸引她的衣服。"
+          }
+        ]
+      },
+      {
+        "phrase": "catch at",
+        "pos": "v.",
+        "zh": "急切地握住",
+        "syn": "grasp eagerly",
+        "emojis": "🌊🌾✊",
+        "caption": "溺水時對準救命稻草急抓過去",
+        "examples": [
+          {
+            "en": "A drown man will **catch at** even a straw.",
+            "zh": "溺水的人連一根稻草也會牢牢抓住。"
+          }
+        ]
+      },
+      {
+        "phrase": "catch a glimpse of",
+        "pos": "v.",
+        "zh": "匆匆一瞥",
+        "syn": "glance briefly at",
+        "emojis": "🐼📸👀",
+        "caption": "用眼睛快速抓拍到一閃的畫面",
+        "examples": [
+          {
+            "en": "Millions of people came to the zoo just to **catch a glimpse of** the panda.",
+            "zh": "數百萬人來到動物園為的就是看熊貓一眼。"
+          }
+        ]
+      },
+      {
+        "phrase": "catch up with",
+        "pos": "v.",
+        "zh": "追趕上",
+        "syn": "overtake",
+        "emojis": "🏃‍♂️💨🎯",
+        "caption": "一路追上來，和領先者齊頭",
+        "examples": [
+          {
+            "en": "He is working hard so as to **catch up with** the class.",
+            "zh": "他努力用功，以便趕上班上的同學。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "glance at",
+        "zh": "v. 快速地看一眼"
+      },
+      {
+        "en": "pay attention to",
+        "zh": "v. 注意"
+      },
+      {
+        "en": "have a look at",
+        "zh": "v. 看一看"
+      },
+      {
+        "en": "come up with",
+        "zh": "v. 趕上，提出"
+      }
+    ]
+  },
+  {
+    "num": 64,
+    "word": "chance",
+    "ipa": "[tʃæns]",
+    "meaning": "n. 機會，可能性，運氣",
+    "hook": "像骰子落下🎲：萬一碰巧、意外發生、機會渺茫或聽天由命",
+    "cards": [
+      {
+        "phrase": "by any chance",
+        "pos": "adv.",
+        "zh": "萬一",
+        "syn": "possibly",
+        "emojis": "📞🍀❓",
+        "caption": "萬一有任何一絲機會碰上",
+        "examples": [
+          {
+            "en": "If **by any chance** somebody calls me, ask him to leave a message.",
+            "zh": "萬一有人來電找我，請他留話。"
+          }
+        ]
+      },
+      {
+        "phrase": "by chance",
+        "pos": "adv.",
+        "zh": "偶然地，意外地",
+        "syn": "accidentally",
+        "emojis": "🎲✨🚑",
+        "caption": "靠機緣巧合意外撞見的奇蹟",
+        "examples": [
+          {
+            "en": "She tried to commit suicide, but we saved her life **by chance**.",
+            "zh": "她試圖自殺，但我們意外地救了她。"
+          }
+        ]
+      },
+      {
+        "phrase": "fat chance",
+        "pos": "n.",
+        "zh": "機會渺茫",
+        "syn": "no chance",
+        "emojis": "🎟️🙄💨",
+        "caption": "反諷說機會很胖，其實微乎其微",
+        "examples": [
+          {
+            "en": "It's a **fat chance** to get a ticket for the concert.",
+            "zh": "得到音樂會的票的機會渺茫。"
+          }
+        ]
+      },
+      {
+        "phrase": "leave to chance",
+        "pos": "v.",
+        "zh": "聽天由命",
+        "syn": "trust to luck",
+        "emojis": "🤷‍♂️🎲🙏",
+        "caption": "撒手不管，全交給運氣決定",
+        "examples": [
+          {
+            "en": "We mustn't **leave** it **to chance**.",
+            "zh": "我們不能聽天由命。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "take one's chance(s)",
+        "zh": "v. 碰運氣"
+      },
+      {
+        "en": "the main chance",
+        "zh": "n. 賺錢的機會"
+      },
+      {
+        "en": "by accident",
+        "zh": "adv. 偶然地"
+      },
+      {
+        "en": "trust to luck",
+        "zh": "v. 聽天由命"
+      }
+    ]
+  },
+  {
+    "num": 65,
+    "word": "change",
+    "ipa": "[tʃendʒ]",
+    "meaning": "vt. 改變，變革",
+    "hook": "核心是「交換變動」🔄：朝好的方向轉變、撥動排檔切換",
+    "cards": [
+      {
+        "phrase": "change for the better",
+        "pos": "v.",
+        "zh": "變好，好轉",
+        "syn": "improve",
+        "emojis": "📉➡️📈",
+        "caption": "朝著更好的方向出現轉機",
+        "examples": [
+          {
+            "en": "This new job should be a **change for the better**.",
+            "zh": "新工作應該是個好的轉機。"
+          }
+        ]
+      },
+      {
+        "phrase": "change gear(s)",
+        "pos": "v.",
+        "zh": "換檔",
+        "syn": "shift gears",
+        "emojis": "🚗⚙️🕹️",
+        "caption": "推動排檔桿切換齒輪速度",
+        "examples": [
+          {
+            "en": "Move this lever to **change gear**.",
+            "zh": "換檔時要移動這根控制桿。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "change for the worse",
+        "zh": "v. 變壞"
+      },
+      {
+        "en": "in turn",
+        "zh": "adv. 輪流，依次"
+      },
+      {
+        "en": "take turns",
+        "zh": "v. 輪流"
+      },
+      {
+        "en": "for a change",
+        "zh": "adv. 換換花樣(口味)"
+      }
+    ]
+  },
+  {
+    "num": 66,
+    "word": "change",
+    "ipa": "[tʃendʒ]",
+    "meaning": "vt. 改變，變革",
+    "hook": "交換移動：易主換手、換座位、輪班交替、甚至改變心意",
+    "cards": [
+      {
+        "phrase": "change hands",
+        "pos": "v.",
+        "zh": "轉手，易主",
+        "syn": "switch owners",
+        "emojis": "🏠🔑🤝",
+        "caption": "鑰匙從這雙手交到另一雙手",
+        "examples": [
+          {
+            "en": "The house has **changed hands** again.",
+            "zh": "這幢房子又換了主人。"
+          }
+        ]
+      },
+      {
+        "phrase": "change over",
+        "pos": "v.",
+        "zh": "改變成，換位置",
+        "syn": "switch over",
+        "emojis": "🪑🔄🏫",
+        "caption": "從原本的位子跨過去對調位置",
+        "examples": [
+          {
+            "en": "Children in the class **change over** once a week.",
+            "zh": "班上的孩子們每週變換一次座位。"
+          }
+        ]
+      },
+      {
+        "phrase": "change off",
+        "pos": "v.",
+        "zh": "輪流，交替",
+        "syn": "take turns",
+        "emojis": "🔔👷‍♂️🔄",
+        "caption": "一個人退下來，換另一個人接班",
+        "examples": [
+          {
+            "en": "It is time for the ringers to **change off**.",
+            "zh": "是敲鐘人換班的時候了。"
+          }
+        ]
+      },
+      {
+        "phrase": "change one's mind",
+        "pos": "v.",
+        "zh": "改變主意",
+        "syn": "reconsider",
+        "emojis": "🧠🔄💭",
+        "caption": "把腦海裡原本的想法整個調換",
+        "examples": [
+          {
+            "en": "I hope you wouldn't **change your mind** so often.",
+            "zh": "我希望你不要總是反覆無常。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "whip hand",
+        "zh": "n. 執鞭之手，支配地位"
+      },
+      {
+        "en": "show one's hand",
+        "zh": "v. 攤牌；顯示想法"
+      },
+      {
+        "en": "near at hand",
+        "zh": "adv. 近在咫尺"
+      }
+    ]
+  },
+  {
+    "num": 67,
+    "word": "charge",
+    "ipa": "[tʃardʒ]",
+    "meaning": "n. 主管，掌管  v. 控訴",
+    "hook": "CHAR(裝載馬車)🐎：把重擔或罪名裝上身＝負責與控告",
+    "cards": [
+      {
+        "phrase": "charge with",
+        "pos": "v.",
+        "zh": "控告；委以責任",
+        "syn": "accuse of; entrust with",
+        "emojis": "⚖️👮‍♂️📋",
+        "caption": "把罪名或責任硬生生裝到人身上",
+        "examples": [
+          {
+            "en": "At the police station he is formally **charged with** murder.",
+            "zh": "在警察局他被正式指控犯有謀殺罪。"
+          },
+          {
+            "en": "The nurse was **charged with** the care of the children.",
+            "zh": "孩子們被託付給保姆照顧。"
+          }
+        ]
+      },
+      {
+        "phrase": "in charge of",
+        "pos": "prep.",
+        "zh": "負責",
+        "syn": "responsible for",
+        "emojis": "👔📊✅",
+        "caption": "處於掌管的位置，扛起責任",
+        "examples": [
+          {
+            "en": "He is the manager **in charge of** sales.",
+            "zh": "他是負責銷售的經理。"
+          }
+        ]
+      },
+      {
+        "phrase": "on the charge of",
+        "pos": "prep.",
+        "zh": "因涉嫌～罪",
+        "syn": "accused of",
+        "emojis": "🚨🔗⚖️",
+        "caption": "背負著涉嫌犯罪的指控被帶走",
+        "examples": [
+          {
+            "en": "He was arrested **on the charge of** robbery.",
+            "zh": "他因涉嫌搶劫而被捕。"
+          }
+        ]
+      },
+      {
+        "phrase": "take charge of",
+        "pos": "v.",
+        "zh": "負起責任",
+        "syn": "take control of",
+        "emojis": "🤝💼💪",
+        "caption": "主動接手擔子，扛下管理責任",
+        "examples": [
+          {
+            "en": "He will **take charge of** the job for me during my absence.",
+            "zh": "我不在時工作將由他負責。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "charge off",
+        "zh": "v. 歸因於"
+      },
+      {
+        "en": "answer for",
+        "zh": "v. 對～負責(後果)"
+      },
+      {
+        "en": "be responsible for",
+        "zh": "v. 負責"
+      },
+      {
+        "en": "accuse of",
+        "zh": "v. 控告"
+      }
+    ]
+  }
+]

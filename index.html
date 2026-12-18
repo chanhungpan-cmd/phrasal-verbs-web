@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PhraseMap — Visual A–Z Phrasal Words Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,600;0,700;1,600&family=Noto+Sans+TC:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-icon">🐙</span>
+        <div>
+          <div class="brand-title">PhraseMap</div>
+          <div class="brand-sub">1,010 Standalone Phrasal Verb Visual Cards</div>
+        </div>
+      </div>
+
+      <nav class="mode-tabs" role="tablist">
+        <button class="mode-tab active" data-mode="gallery" role="tab">🗺️ Mind-Map Gallery</button>
+        <button class="mode-tab" data-mode="study" role="tab">🃏 Study Deck</button>
+        <button class="mode-tab" data-mode="sprint" role="tab">⚡ Daily 10 Sprint</button>
+      </nav>
+
+      <div class="progress-pill">
+        <span class="progress-dot"></span>
+        <span id="masteredCount">0</span> / <span id="totalCount">1010</span> Mastered
+      </div>
+    </div>
+  </header>
+
+  <section class="hero" id="heroSection">
+    <img src="images/hero-phrases.png" alt="PhraseMap Octopus Scholar" class="hero-bg" />
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div class="hero-badge">1,010 Standalone Phrasal Verbs · Individual Visual Scenes · Bilingual Examples</div>
+      <h1>Master Phrasal Verbs<br />with <em>Standalone Visuals</em></h1>
+      <p class="hero-desc">
+        Study all <strong>1,010 individual phrasal verb cards</strong>—each with its own dedicated scene and prompt. Search by phrasal verb, headword, or meaning, star tricky phrases, or run a <strong>Daily 10-Card Sprint</strong>!
+      </p>
+      <div class="hero-actions">
+        <button class="btn btn-primary" id="heroStudyBtn">🃏 Open Study Deck</button>
+        <button class="btn btn-secondary" id="heroSprintBtn">⚡ Start Daily 10 Sprint</button>
+        <a href="preview-revised.html" class="btn btn-secondary" style="text-decoration:none;">✨ Before &amp; After Preview</a>
+      </div>
+    </div>
+  </section>
+
+  <main class="container">
+    <!-- MODE 1: GALLERY -->
+    <section id="view-gallery" class="view active">
+      <div class="controls-bar">
+        <div class="search-box">
+          <span class="search-icon">🔍</span>
+          <input type="text" id="searchInput" placeholder="Search phrasal verb, headword, definition, #, or personal notes..." />
+        </div>
+
+        <div class="range-pills" id="rangePills">
+          <button class="cat-pill active" data-range="all">All (1010)</button>
+          <button class="cat-pill" data-range="1-200">1–200</button>
+          <button class="cat-pill" data-range="201-400">201–400</button>
+          <button class="cat-pill" data-range="401-600">401–600</button>
+          <button class="cat-pill" data-range="601-800">601–800</button>
+          <button class="cat-pill" data-range="801-1010">801–1010</button>
+        </div>
+
+        <button class="btn-chip" id="onlyRevisedBtn" data-active="false">🎨 Revised Only</button>
+        <button class="btn-chip" id="toggleOriginalsBtn" data-active="false">👁️ Show Originals</button>
+        <button class="btn-chip" id="onlyStarredBtn" data-active="false">★ Starred</button>
+        <button class="btn-chip" id="onlyUnmasteredBtn" data-active="false">Hide Mastered</button>
+      </div>
+
+      <div class="results-meta" id="resultsMeta">Showing 1010 phrasal verbs</div>
+      <div class="slides-grid" id="slidesGrid"></div>
+      <div class="load-more-wrap">
+        <button class="btn btn-outline hidden" id="loadMoreBtn">Load More Mind-Maps</button>
+      </div>
+    </section>
+
+    <!-- MODE 2: STUDY DECK -->
+    <section id="view-study" class="view">
+      <div class="studio-header">
+        <div>
+          <h2>🃏 Visual Mind-Map Study Deck</h2>
+          <p class="muted">Use <kbd>←</kbd> / <kbd>→</kbd> to browse, <kbd>M</kbd> to mark mastered, <kbd>S</kbd> to star for review.</p>
+        </div>
+        <div class="studio-controls">
+          <button class="btn-chip" id="studyUnmasteredBtn" data-active="false">Unmastered Only</button>
+          <button class="btn-chip" id="studyShuffleBtn">🔀 Shuffle</button>
+        </div>
+      </div>
+
+      <div class="study-card-wrap">
+        <div class="study-meta-bar">
+          <span id="studyCounter" class="study-counter">Card 1 / 1010</span>
+          <div style="display:flex;gap:0.5rem;flex-wrap:wrap;">
+            <button class="btn-chip" id="studyToggleOrigBtn">📄 Original Slide</button>
+            <button class="btn-chip" id="studyStarBtn">☆ Star</button>
+            <button class="btn btn-success" id="studyMasterBtn">✓ Mark Mastered</button>
+          </div>
+        </div>
+        <div class="study-img-frame">
+          <img id="studyImg" src="" alt="Phrasal Word Mind-Map" />
+        </div>
+        <div id="studyCaption" class="flashcard-caption hidden"></div>
+        <div class="study-note-row">
+          <input type="text" id="studyNoteInput" placeholder="📝 Add a quick keyword or memory note for this slide..." />
+        </div>
+      </div>
+
+      <div class="study-nav">
+        <button class="btn btn-outline" id="studyPrevBtn">← Previous</button>
+        <button class="btn btn-primary" id="studyNextBtn">Next Card →</button>
+      </div>
+    </section>
+
+    <!-- MODE 3: DAILY 10 SPRINT -->
+    <section id="view-sprint" class="view">
+      <div class="studio-header">
+        <div>
+          <h2>⚡ Daily 10-Card Memory Sprint</h2>
+          <p class="muted">Review 10 unmastered mind-maps in a focused session. Rate each one as "Got It!" or "Review Again".</p>
+        </div>
+        <button class="btn btn-primary" id="newSprintBtn">🔄 New 10-Card Sprint</button>
+      </div>
+      <div class="sprint-progress-bar"><div class="sprint-progress-fill" id="sprintFill"></div></div>
+      <div id="sprintStage"></div>
+    </section>
+  </main>
+
+  <!-- Zoomable Lightbox Modal -->
+  <div class="modal-backdrop hidden" id="slideModal" role="dialog" aria-modal="true">
+    <div class="modal-dialog">
+      <button class="modal-close" id="modalCloseBtn" aria-label="Close">✕</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <p>PhraseMap · 1,010 Standalone Phrasal Verb Visual Cards · Progress, stars &amp; notes saved locally in your browser</p>
+  </footer>
+
+  <script src="data/slides-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

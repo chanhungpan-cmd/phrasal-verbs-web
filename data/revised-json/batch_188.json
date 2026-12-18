@@ -1,0 +1,1042 @@
+[
+  {
+    "num": 188,
+    "word": "nothing",
+    "ipa": "[ˈnʌθɪŋ]",
+    "meaning": "pron. 沒有什麼，沒有東西",
+    "hook": "no(沒有)+thing(東西)=空無→徒勞/只有/落空",
+    "cards": [
+      {
+        "phrase": "for nothing",
+        "pos": "adv.",
+        "zh": "白費，徒然",
+        "syn": "in vain",
+        "emojis": "🏃💨🚫",
+        "caption": "忙了一場換來零＝白費",
+        "examples": [
+          {
+            "en": "I went through it all **for nothing**?",
+            "zh": "我熬受這一切都是白費功夫？【go through v. 經歷，經受】"
+          }
+        ]
+      },
+      {
+        "phrase": "to say nothing of",
+        "pos": "adv.",
+        "zh": "更不用說",
+        "syn": "let alone",
+        "emojis": "🤐➕🏔️",
+        "caption": "大的都難更不用提小的",
+        "examples": [
+          {
+            "en": "Even grown-ups can't lift it, **to say nothing of** children.",
+            "zh": "成人尚且舉不起來，何況小孩。"
+          }
+        ]
+      },
+      {
+        "phrase": "nothing but",
+        "pos": "adv.",
+        "zh": "只有",
+        "syn": "only",
+        "emojis": "🚫🍎✅",
+        "caption": "其他全沒有唯獨這一個",
+        "examples": [
+          {
+            "en": "His speech was **nothing but** milk and water.",
+            "zh": "他的講話平淡無奇毫無意義。【milk and water n. 淡而無味的東西，淡而無味的談話】"
+          },
+          {
+            "en": "Charles eats **nothing but** fruit.",
+            "zh": "查爾斯除了水果什麼也不吃。"
+          }
+        ]
+      },
+      {
+        "phrase": "come to nothing",
+        "pos": "v.",
+        "zh": "無結果，落空，失敗",
+        "syn": "fail",
+        "emojis": "📝🔥💨",
+        "caption": "計畫走到終點變零＝落空",
+        "examples": [
+          {
+            "en": "All her plans have **come to nothing**.",
+            "zh": "她所有的計畫都落空了。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "nothing less than",
+        "zh": "和～一樣，完全是，簡直是，正是"
+      },
+      {
+        "en": "in vain",
+        "zh": "徒勞地，無效地"
+      },
+      {
+        "en": "let alone",
+        "zh": "更不用說"
+      },
+      {
+        "en": "no more than",
+        "zh": "只有"
+      }
+    ]
+  },
+  {
+    "num": 189,
+    "word": "open",
+    "ipa": "[ˈopən]",
+    "meaning": "v. 打開，開放",
+    "hook": "open=推開障礙讓光進來→開眼界/給機會/敞開心",
+    "cards": [
+      {
+        "phrase": "open sb.'s eyes",
+        "pos": "v.",
+        "zh": "使某人明白",
+        "syn": "enlighten",
+        "emojis": "👀💡😲",
+        "caption": "撐開雙眼看清真相＝明白",
+        "examples": [
+          {
+            "en": "That incident **opened my eyes** to the true character of the man.",
+            "zh": "那次事件使我認清了這個人的真正品格。"
+          }
+        ]
+      },
+      {
+        "phrase": "open the door",
+        "pos": "v.",
+        "zh": "提供機會",
+        "syn": "enable",
+        "emojis": "🚪🔑✨",
+        "caption": "推開大門迎來新機會",
+        "examples": [
+          {
+            "en": "This agreement **opens the door** to advances in every field.",
+            "zh": "這個協定為各方面的發展創造了機會。"
+          }
+        ]
+      },
+      {
+        "phrase": "be open to",
+        "pos": "v.",
+        "zh": "易接受～的",
+        "syn": "susceptible to",
+        "emojis": "🔓😈⚠️",
+        "caption": "心門敞開容易受誘惑",
+        "examples": [
+          {
+            "en": "He **is open to** temptation.",
+            "zh": "他容易受誘惑。"
+          }
+        ]
+      },
+      {
+        "phrase": "open up",
+        "pos": "v.",
+        "zh": "打開，解開；開火，發動攻擊",
+        "syn": "unlock",
+        "emojis": "🚗🔓💥",
+        "caption": "徹底掀開或猛烈開火",
+        "examples": [
+          {
+            "en": "**Open up** the boot of the car, and let me look inside.",
+            "zh": "打開汽車的行李箱，讓我看看。"
+          },
+          {
+            "en": "We held our ears as the machine guns **opened up**.",
+            "zh": "機槍開火時我們摀住了耳朵。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "open a business",
+        "zh": "開張"
+      },
+      {
+        "en": "be liable to",
+        "zh": "易受，易於～的"
+      },
+      {
+        "en": "clear up",
+        "zh": "使明白"
+      },
+      {
+        "en": "open fire",
+        "zh": "開火"
+      }
+    ]
+  },
+  {
+    "num": 190,
+    "word": "open",
+    "ipa": "[ˈopən]",
+    "meaning": "v. 打開，開放",
+    "hook": "open=往外敞開→開門營業/河道展開/敞開心暢談",
+    "cards": [
+      {
+        "phrase": "open its doors",
+        "pos": "v.",
+        "zh": "開放；開張",
+        "syn": "launch",
+        "emojis": "🏬🚪🎉",
+        "caption": "大門敞開歡迎大家光臨",
+        "examples": [
+          {
+            "en": "The art exhibition has **opened its doors** to both professional and amateur artists.",
+            "zh": "藝術展覽會開放給專業的和業餘的藝術工作者參觀的。【amateur [ˈæmətɚ] n. 業餘愛好者】"
+          },
+          {
+            "en": "The new department store **opened its doors** last week.",
+            "zh": "那家新百貨商店上星期剛開張。"
+          }
+        ]
+      },
+      {
+        "phrase": "open out",
+        "pos": "v.",
+        "zh": "變寬；開放；暢談",
+        "syn": "widen",
+        "emojis": "🌊🌹💬",
+        "caption": "往外展開＝變寬或暢談",
+        "examples": [
+          {
+            "en": "At the foot of the mountain, the river suddenly **opens out** into a broad estuary.",
+            "zh": "這條河流到山腳時，突然向寬闊的入海口伸展開去。【estuary [ˈɛstʃu͵ɛrɪ] n. (河流的)入海口】"
+          },
+          {
+            "en": "They **opened out** to each other.",
+            "zh": "他們相互暢談。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "set up in business",
+        "zh": "開業，從事商業"
+      },
+      {
+        "en": "close down",
+        "zh": "關閉"
+      },
+      {
+        "en": "go bankrupt",
+        "zh": "倒閉，破產"
+      },
+      {
+        "en": "narrow down",
+        "zh": "變窄，縮小，減少"
+      }
+    ]
+  },
+  {
+    "num": 191,
+    "word": "over",
+    "ipa": "[ˈovɚ]",
+    "meaning": "adv. 結束，越過，從頭到尾",
+    "hook": "over=跨到上方或另一側→受制/翻山結束/再三反覆",
+    "cards": [
+      {
+        "phrase": "over a/the barrel",
+        "pos": "adj.",
+        "zh": "受牽制的；無能為力",
+        "syn": "helpless",
+        "emojis": "🛢️😵⛓️",
+        "caption": "被壓在木桶上＝任人擺布",
+        "examples": [
+          {
+            "en": "I have to obey him because he's got me **over a barrel**.",
+            "zh": "我被他所控制，只好服從他。"
+          }
+        ]
+      },
+      {
+        "phrase": "over with",
+        "pos": "v.",
+        "zh": "結束",
+        "syn": "finished",
+        "emojis": "🕙📋✅",
+        "caption": "跨過這關徹底結束",
+        "examples": [
+          {
+            "en": "They were **over with** the meeting by ten o'clock.",
+            "zh": "他們10點鐘會議結束。"
+          }
+        ]
+      },
+      {
+        "phrase": "over and over (again)",
+        "pos": "adv.",
+        "zh": "一遍遍地",
+        "syn": "repeatedly",
+        "emojis": "🔁🗣️⚠️",
+        "caption": "翻過去又翻回來＝一再",
+        "examples": [
+          {
+            "en": "I have warned you **over and over** again not to do that.",
+            "zh": "我已再三警告過你不要做那事。"
+          }
+        ]
+      },
+      {
+        "phrase": "over the hill",
+        "pos": "adj.",
+        "zh": "在衰退中；上了年紀",
+        "syn": "aging",
+        "emojis": "⛰️👴📉",
+        "caption": "翻過人生巔峰走下坡",
+        "examples": [
+          {
+            "en": "Old Peter is no longer what he used to be; he's **over the hill**.",
+            "zh": "老彼得今非昔比，畢竟上了年紀了。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "over and above",
+        "zh": "此外"
+      },
+      {
+        "en": "over the hump",
+        "zh": "度過危機"
+      },
+      {
+        "en": "in hot water",
+        "zh": "遇到麻煩；處於困境"
+      },
+      {
+        "en": "again and again",
+        "zh": "一再"
+      }
+    ]
+  },
+  {
+    "num": 192,
+    "word": "over",
+    "ipa": "[ˈovɚ]",
+    "meaning": "adv. 結束，越過，從頭到尾",
+    "hook": "over=覆蓋整片表面→蒙蔽/寫滿臉/翻頁/踩過去",
+    "cards": [
+      {
+        "phrase": "pull the wool over sb's eyes",
+        "pos": "v.",
+        "zh": "蒙蔽某人的眼睛，欺騙某人",
+        "syn": "deceive",
+        "emojis": "🐑👀🙈",
+        "caption": "拉羊毛遮住雙眼＝欺騙",
+        "examples": [
+          {
+            "en": "He thinks by all his double talk and flattery he can **pull the wool over her eyes**, but she isn't deceived.",
+            "zh": "他認為像這樣胡扯加上奉承就可以蒙蔽她，但她沒有受騙。"
+          }
+        ]
+      },
+      {
+        "phrase": "written all over sb's face",
+        "pos": "v.",
+        "zh": "臉上明顯表露出（某種情感或情緒）",
+        "syn": "evident",
+        "emojis": "😳✍️😶",
+        "caption": "情緒全寫在臉上一目了然",
+        "examples": [
+          {
+            "en": "Guilt was **written all over his face**.",
+            "zh": "他臉上明顯流露著內疚的神情。"
+          }
+        ]
+      },
+      {
+        "phrase": "turn over a new leaf",
+        "pos": "v.",
+        "zh": "翻開新的一頁，重新開始",
+        "syn": "start fresh",
+        "emojis": "📖🔄✨",
+        "caption": "翻過舊書頁重新做人",
+        "examples": [
+          {
+            "en": "He has been very lazy but he is going to **turn over a new leaf** and work hard.",
+            "zh": "他以前一直很懶，但他將改過自新，努力工作。"
+          }
+        ]
+      },
+      {
+        "phrase": "walk over",
+        "pos": "v.",
+        "zh": "虐待(某人)；輕易勝過",
+        "syn": "bully",
+        "emojis": "🥾😣🏆",
+        "caption": "從頭上踩過去＝欺負勝過",
+        "examples": [
+          {
+            "en": "You mustn't let him **walk over** you like that.",
+            "zh": "你不能讓他那麼欺負你。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "cast a shadow over ~",
+        "zh": "為～投下了陰影，蒙上陰影"
+      },
+      {
+        "en": "take in",
+        "zh": "欺騙"
+      },
+      {
+        "en": "show up",
+        "zh": "(使)顯露"
+      },
+      {
+        "en": "push sb. around/about",
+        "zh": "擺布，欺侮"
+      }
+    ]
+  },
+  {
+    "num": 193,
+    "word": "pack",
+    "ipa": "[pæk]",
+    "meaning": "v. 包裝",
+    "hook": "pack=塞進袋箱紮緊→收起來/塞滿/打包走/收工",
+    "cards": [
+      {
+        "phrase": "pack away",
+        "pos": "v.",
+        "zh": "存放（在盒子裡等）",
+        "syn": "store",
+        "emojis": "📚📦🗄️",
+        "caption": "裝箱收進角落＝存放",
+        "examples": [
+          {
+            "en": "I'll try to find that old book, for it's been **packed away** for years.",
+            "zh": "我要設法找到那本舊書，因為它存放在箱子裡多年了。"
+          }
+        ]
+      },
+      {
+        "phrase": "pack in",
+        "pos": "v.",
+        "zh": "停止，放棄；把～塞入；吸引大批（聽眾或觀眾）",
+        "syn": "cram / quit",
+        "emojis": "🛑👥🏟️",
+        "caption": "收攤不幹或把人潮塞爆",
+        "examples": [
+          {
+            "en": "That noise is awful. **Pack it in** immediately!",
+            "zh": "那吵雜聲太可怕了，趕快讓它停止吧！"
+          },
+          {
+            "en": "The singer **packed** the crowds **in**.",
+            "zh": "歌唱家吸引了大批聽眾。"
+          }
+        ]
+      },
+      {
+        "phrase": "pack off",
+        "pos": "v.",
+        "zh": "送走，打發走",
+        "syn": "send off",
+        "emojis": "🎒🍋👋",
+        "caption": "包袱款款打發上路＝送走",
+        "examples": [
+          {
+            "en": "She **packed** him **off** with a bottle of lemonade.",
+            "zh": "她給了他一瓶檸檬汁，把他打發走了。"
+          }
+        ]
+      },
+      {
+        "phrase": "pack up",
+        "pos": "v.",
+        "zh": "包裝；整理行裝；停止，結束",
+        "syn": "wrap up",
+        "emojis": "🧳📦🏁",
+        "caption": "打包收齊準備出發或收工",
+        "examples": [
+          {
+            "en": "Have you **packed up** your things?",
+            "zh": "你的行李打包好了沒有？"
+          },
+          {
+            "en": "It's time to **pack up**.",
+            "zh": "到收工的時候了。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "give up",
+        "zh": "停止，放棄"
+      },
+      {
+        "en": "brush away",
+        "zh": "打發走"
+      },
+      {
+        "en": "have done with",
+        "zh": "做完某事"
+      },
+      {
+        "en": "send away",
+        "zh": "趕走，打發走"
+      }
+    ]
+  },
+  {
+    "num": 194,
+    "word": "part",
+    "ipa": "[part]",
+    "meaning": "n. 部分，局部，角色  vt. 分開，分離，分配",
+    "hook": "part=切分一份份→分開離別/部分比例/就我這份",
+    "cards": [
+      {
+        "phrase": "part company (with)",
+        "pos": "v.",
+        "zh": "分手；分歧",
+        "syn": "split with",
+        "emojis": "👫💔🔀",
+        "caption": "分道揚鑣＝分手或分歧",
+        "examples": [
+          {
+            "en": "He was reluctant to **part company with** her.",
+            "zh": "他不願和她分手。"
+          },
+          {
+            "en": "They **parted company with** us on that question.",
+            "zh": "在那個問題上，他們和我們意見不一致。"
+          }
+        ]
+      },
+      {
+        "phrase": "part from",
+        "pos": "v.",
+        "zh": "離開",
+        "syn": "leave",
+        "emojis": "🫂😢👋",
+        "caption": "從親友身邊分開＝離開",
+        "examples": [
+          {
+            "en": "It's hard to **part from** friends you love.",
+            "zh": "要離開你所愛的朋友是很困難的。"
+          }
+        ]
+      },
+      {
+        "phrase": "in part",
+        "pos": "adv.",
+        "zh": "部分地，在某種程度上",
+        "syn": "partly",
+        "emojis": "🍕🧩🍀",
+        "caption": "只佔其中一塊＝部分地",
+        "examples": [
+          {
+            "en": "His success is **in part** owing to luck.",
+            "zh": "他的成功在某種程度上是由於走運。"
+          }
+        ]
+      },
+      {
+        "phrase": "for the most part",
+        "pos": "adv.",
+        "zh": "大部分，大概",
+        "syn": "mostly",
+        "emojis": "🥧📊✅",
+        "caption": "佔最大那塊餅＝大部分",
+        "examples": [
+          {
+            "en": "**For the most part**, his statement is correct.",
+            "zh": "他說的大部分是正確的。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "for my part",
+        "zh": "至於我，就我而論"
+      },
+      {
+        "en": "take part with",
+        "zh": "支援，站在～一邊"
+      },
+      {
+        "en": "part with",
+        "zh": "分手，告別"
+      },
+      {
+        "en": "participate in",
+        "zh": "加入，參加"
+      }
+    ]
+  },
+  {
+    "num": 195,
+    "word": "pass",
+    "ipa": "[pæs]",
+    "meaning": "v. 經過",
+    "hook": "pass=從一點移動經過→穿過經歷/路過/傳遞/消逝",
+    "cards": [
+      {
+        "phrase": "pass through",
+        "pos": "v.",
+        "zh": "經歷，經過",
+        "syn": "undergo",
+        "emojis": "🚪🚶🌪️",
+        "caption": "從中穿過＝經過或經歷",
+        "examples": [
+          {
+            "en": "The country is **passing through** an economic crisis.",
+            "zh": "這個國家正在經歷一場經濟危機。"
+          },
+          {
+            "en": "He **passed through** the doorway and entered the room.",
+            "zh": "他穿過門口進入室內。"
+          }
+        ]
+      },
+      {
+        "phrase": "pass by",
+        "pos": "v.",
+        "zh": "走過；忽略",
+        "syn": "ignore",
+        "emojis": "🚶💨🙈",
+        "caption": "擦身走過沒理會＝忽略",
+        "examples": [
+          {
+            "en": "He **passed by** without greeting me.",
+            "zh": "他經過我面前時沒打招呼。"
+          },
+          {
+            "en": "We'll **pass** that matter **by** for the moment.",
+            "zh": "我們暫時不去考慮那件事。"
+          }
+        ]
+      },
+      {
+        "phrase": "pass on (to)",
+        "pos": "v.",
+        "zh": "傳遞；繼續",
+        "syn": "hand on",
+        "emojis": "📜🤝➡️",
+        "caption": "接力傳給下一位＝傳遞",
+        "examples": [
+          {
+            "en": "Please read this notice and **pass** it **on** to others.",
+            "zh": "請閱讀這則通知，然後傳給其他人。"
+          },
+          {
+            "en": "Let us now **pass on** to the next subject.",
+            "zh": "現在讓我們繼續看下一個題目。"
+          }
+        ]
+      },
+      {
+        "phrase": "pass away",
+        "pos": "v.",
+        "zh": "消失，去世",
+        "syn": "die / vanish",
+        "emojis": "🌫️☀️🕊️",
+        "caption": "飄走消散或遠行＝去世",
+        "examples": [
+          {
+            "en": "As soon as the sun comes out, the mist will **pass away**.",
+            "zh": "太陽一出來，霧就會消失。"
+          },
+          {
+            "en": "Bruce Lee has **passed away**.",
+            "zh": "李小龍已經去世了。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "pass off",
+        "zh": "消失；把～看作無關緊要"
+      },
+      {
+        "en": "go to the better world",
+        "zh": "去世"
+      },
+      {
+        "en": "lose sight of",
+        "zh": "忘記，忽略"
+      },
+      {
+        "en": "go on",
+        "zh": "繼續，前進"
+      }
+    ]
+  },
+  {
+    "num": 196,
+    "word": "pay",
+    "ipa": "[pe]",
+    "meaning": "n. & v. 支付",
+    "hook": "pay(字根平息)=付出換平息→還錢/付代價/關注",
+    "cards": [
+      {
+        "phrase": "pay back",
+        "pos": "v.",
+        "zh": "報復；還錢",
+        "syn": "repay",
+        "emojis": "💵🔙⚡",
+        "caption": "有借有還或加倍奉還",
+        "examples": [
+          {
+            "en": "We'll **pay** them **back** for their insults one day.",
+            "zh": "總有一天，我們將對他們的辱罵進行報復。"
+          },
+          {
+            "en": "I'm certain that he will **pay back** every cent he owes you.",
+            "zh": "我敢肯定他會分文不差地把欠款還給你。"
+          }
+        ]
+      },
+      {
+        "phrase": "pay for",
+        "pos": "v.",
+        "zh": "付錢；因～而付出代價",
+        "syn": "suffer for",
+        "emojis": "🖊️💳📉",
+        "caption": "買單或為過錯付出代價",
+        "examples": [
+          {
+            "en": "I have **paid for** these pens.",
+            "zh": "我已付過這些鋼筆的錢了。"
+          },
+          {
+            "en": "If you don't work now, you'll **pay for** it later when you fail your exams.",
+            "zh": "你現在不好好學，到考試不及格時就得為此而付出代價。"
+          }
+        ]
+      },
+      {
+        "phrase": "pay attention to",
+        "pos": "v.",
+        "zh": "注意",
+        "syn": "heed",
+        "emojis": "👀🧠📌",
+        "caption": "付出心力專注看＝注意",
+        "examples": [
+          {
+            "en": "Please **pay attention to** the use of this word.",
+            "zh": "請注意這個字的用法。"
+          }
+        ]
+      },
+      {
+        "phrase": "pay up",
+        "pos": "v.",
+        "zh": "付清",
+        "syn": "settle",
+        "emojis": "🚗🧾💯",
+        "caption": "把欠款全部付到頂＝付清",
+        "examples": [
+          {
+            "en": "The monthly installments on the car were **paid up**.",
+            "zh": "每月要繳的車貸已經清。【installment [ɪnˈstɔlmənt] n. 分期付款】"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "pay down",
+        "zh": "付現款；先支付頭期款（部分貨款）"
+      },
+      {
+        "en": "take notice of",
+        "zh": "注意，留心"
+      },
+      {
+        "en": "on account",
+        "zh": "預付；賒購，分期付款"
+      },
+      {
+        "en": "get even with",
+        "zh": "報復"
+      }
+    ]
+  },
+  {
+    "num": 197,
+    "word": "pick",
+    "ipa": "[pɪk]",
+    "meaning": "v. 摘；挑選",
+    "hook": "pick=用指尖或鳥喙點啄→細選/挑剔/小口吃/探路",
+    "cards": [
+      {
+        "phrase": "pick and choose",
+        "pos": "v.",
+        "zh": "挑三揀四，精挑細選",
+        "syn": "be choosy",
+        "emojis": "🖼️🤏🧐",
+        "caption": "左挑右揀百般篩選",
+        "examples": [
+          {
+            "en": "You haven't time to **pick and choose** from among so many pictures.",
+            "zh": "這麼多的圖片，你是沒有時間從中細選的。"
+          }
+        ]
+      },
+      {
+        "phrase": "pick one's way",
+        "pos": "v.",
+        "zh": "謹慎前進",
+        "syn": "tread carefully",
+        "emojis": "🚙🪨🐢",
+        "caption": "挑好落腳處小心前進",
+        "examples": [
+          {
+            "en": "The driver **picked his way** across the rough and rocky hillside.",
+            "zh": "司機小心地越過崎嶇的山坡。"
+          }
+        ]
+      },
+      {
+        "phrase": "pick apart",
+        "pos": "v.",
+        "zh": "分拆，挑剔(毛病)",
+        "syn": "criticize",
+        "emojis": "🔍✂️😠",
+        "caption": "逐一拆開來檢視＝挑剔",
+        "examples": [
+          {
+            "en": "He is always **picking apart** every girl he meets. Naturally everyone has some faults.",
+            "zh": "他總愛挑剔遇到的每個小姐，其實每個人都會有缺點的。"
+          }
+        ]
+      },
+      {
+        "phrase": "pick at",
+        "pos": "v.",
+        "zh": "吃得少(沒胃口)；對～吹毛求疵",
+        "syn": "nibble / nag",
+        "emojis": "🍽️🤏😒",
+        "caption": "小口啄食或不斷找碴",
+        "examples": [
+          {
+            "en": "She had no appetite and only **picked at** food.",
+            "zh": "她食慾不振，只吃了一點點食物。"
+          },
+          {
+            "en": "They showed their displeasure by continually **picking at** her.",
+            "zh": "他們不斷挑她的毛病以示他們的不滿。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "pick over",
+        "zh": "精挑細選"
+      },
+      {
+        "en": "single out",
+        "zh": "挑選"
+      },
+      {
+        "en": "take apart",
+        "zh": "拆開，剖析"
+      },
+      {
+        "en": "pick a hole in",
+        "zh": "吹毛求疵，找碴"
+      }
+    ]
+  },
+  {
+    "num": 198,
+    "word": "pick",
+    "ipa": "[pɪk]",
+    "meaning": "v. 摘；挑選",
+    "hook": "pick=伸手摘取與挑選→挑出/找上門/摘下/撿起順載",
+    "cards": [
+      {
+        "phrase": "pick out",
+        "pos": "v.",
+        "zh": "挑選出；區分",
+        "syn": "select",
+        "emojis": "📚👆👀",
+        "caption": "從一群中挑出來認出",
+        "examples": [
+          {
+            "en": "You may **pick out** any two books listed here.",
+            "zh": "你可以在這裡的清單中任選兩本。"
+          },
+          {
+            "en": "He has such a distinctive appearance that I could **pick** him **out** anywhere.",
+            "zh": "他的外貌與眾不同，不論在哪裡我都可以認出他來。"
+          }
+        ]
+      },
+      {
+        "phrase": "pick on",
+        "pos": "v.",
+        "zh": "挑(某人做其不喜歡的事)，選擇",
+        "syn": "bully / choose",
+        "emojis": "👉😓🎓",
+        "caption": "專挑特定對象下手或選中",
+        "examples": [
+          {
+            "en": "They always **pick on** him to do the unpleasant jobs.",
+            "zh": "他們總找他去做那些令人討厭的差事。"
+          },
+          {
+            "en": "He visited a lot of universities, and finally **picked on** Stanford.",
+            "zh": "他去了許多大學，最後選擇了史丹福大學。"
+          }
+        ]
+      },
+      {
+        "phrase": "pick off",
+        "pos": "v.",
+        "zh": "摘下",
+        "syn": "pluck",
+        "emojis": "🌸🤏🚫",
+        "caption": "把花從枝頭摘下來",
+        "examples": [
+          {
+            "en": "Don't **pick off** any of these flowers.",
+            "zh": "這些花一朵也不要摘。"
+          }
+        ]
+      },
+      {
+        "phrase": "pick up",
+        "pos": "v.",
+        "zh": "舉起，拾起；偶得；搭載",
+        "syn": "collect",
+        "emojis": "🐚🖐️🚗",
+        "caption": "從地上撿起或順路載人",
+        "examples": [
+          {
+            "en": "The children **picked up** many sea shells at the seashore.",
+            "zh": "孩子們在海邊拾到很多貝殼。"
+          },
+          {
+            "en": "I'll **pick** you **up** at your office.",
+            "zh": "我到辦公室來接你。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "single out",
+        "zh": "挑選"
+      },
+      {
+        "en": "take one's choice",
+        "zh": "選擇"
+      },
+      {
+        "en": "mix up",
+        "zh": "混淆；混合"
+      },
+      {
+        "en": "put down",
+        "zh": "放下"
+      }
+    ]
+  },
+  {
+    "num": 199,
+    "word": "play",
+    "ipa": "[ple]",
+    "meaning": "v. 玩，扮演，播放，比賽",
+    "hook": "play=自由擺動遊玩演戲→配合演/玩耍/敷衍/回放",
+    "cards": [
+      {
+        "phrase": "play along with",
+        "pos": "v.",
+        "zh": "合作",
+        "syn": "cooperate",
+        "emojis": "🎭🤝😊",
+        "caption": "順著對方演下去＝配合",
+        "examples": [
+          {
+            "en": "We felt that the best way to get what we wanted was to **play along with** them.",
+            "zh": "我們覺得要達成我們的願望，最好的辦法是和他們合作。"
+          }
+        ]
+      },
+      {
+        "phrase": "play about/around",
+        "pos": "v.",
+        "zh": "玩耍",
+        "syn": "fool around",
+        "emojis": "🧒🌳⚽",
+        "caption": "到處跑跳嬉戲＝玩耍",
+        "examples": [
+          {
+            "en": "The children are **playing around** in the garden.",
+            "zh": "孩子們在花園裡玩耍。"
+          }
+        ]
+      },
+      {
+        "phrase": "play at",
+        "pos": "v.",
+        "zh": "裝作；不認真做事；參與",
+        "syn": "pretend",
+        "emojis": "🏴‍☠️🎭😒",
+        "caption": "只是當成在玩＝假扮敷衍",
+        "examples": [
+          {
+            "en": "Let's **play at** being pirates.",
+            "zh": "讓我們來假扮海盜。"
+          },
+          {
+            "en": "This is a job that needs to be tackled wholeheartedly, not **played at**.",
+            "zh": "這件工作需要全神貫注認真對待，不能敷衍了事。"
+          }
+        ]
+      },
+      {
+        "phrase": "play back",
+        "pos": "v.",
+        "zh": "重放錄音，播映",
+        "syn": "replay",
+        "emojis": "📼⏪🔊",
+        "caption": "倒帶回來再播一次＝重放",
+        "examples": [
+          {
+            "en": "I'm going to **play back** the first half of Act One.",
+            "zh": "我打算重放第1幕上半部的錄音。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "play ball with sb.",
+        "zh": "與某人合作"
+      },
+      {
+        "en": "by halves",
+        "zh": "不完全，不完善地，敷衍了事"
+      },
+      {
+        "en": "play up",
+        "zh": "大事宣傳；強調；誇大(某事)重要性"
+      },
+      {
+        "en": "talk down",
+        "zh": "貶低，貶抑"
+      }
+    ]
+  }
+]

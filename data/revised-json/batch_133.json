@@ -1,0 +1,1044 @@
+[
+  {
+    "num": 133,
+    "word": "give",
+    "ipa": "[gɪv]",
+    "meaning": "v. 給",
+    "hook": "把手裡的東西「送出」→ 衍生出退讓、發出、放棄",
+    "cards": [
+      {
+        "phrase": "give away",
+        "pos": "v.",
+        "zh": "送掉，分發，放棄",
+        "syn": "donate / distribute",
+        "emojis": "🎁🙌🏅",
+        "caption": "把獎牌大方送出去",
+        "examples": [
+          {
+            "en": "He is **giving away** medals at a sports meeting.",
+            "zh": "他正在運動會上分發獎章。"
+          },
+          {
+            "en": "I can never **give away** such a good chance.",
+            "zh": "我絕不能放棄這麼好的機會。"
+          }
+        ]
+      },
+      {
+        "phrase": "give in",
+        "pos": "v.",
+        "zh": "投降，屈服，呈交",
+        "syn": "surrender / submit",
+        "emojis": "🏳️🙇📄",
+        "caption": "低頭交出文件或投降",
+        "examples": [
+          {
+            "en": "He told me plump that he would not **give in**.",
+            "zh": "他直截了當地告訴我，他不會讓步。"
+          },
+          {
+            "en": "“Please **give in** your essays now,” said the teacher.",
+            "zh": "老師說：「現在請你們把你們的作文交給我。」"
+          }
+        ]
+      },
+      {
+        "phrase": "give ground",
+        "pos": "v.",
+        "zh": "退卻，讓步，失利，撤退",
+        "syn": "retreat / yield",
+        "emojis": "🥾⬅️🛡️",
+        "caption": "把腳下陣地讓步退後",
+        "examples": [
+          {
+            "en": "He refused to **give ground** in the argument.",
+            "zh": "在爭論中他拒絕讓步。"
+          },
+          {
+            "en": "After fighting for a while the troops began to **give ground** slowly.",
+            "zh": "在作戰一陣子後，部隊開始慢慢撤退。"
+          }
+        ]
+      },
+      {
+        "phrase": "give on (to)",
+        "pos": "v.",
+        "zh": "（門、窗等）向著",
+        "syn": "face / overlook",
+        "emojis": "🪟👀🛣️",
+        "caption": "推開窗戶正面朝向街道",
+        "examples": [
+          {
+            "en": "The bedroom windows **give on to** the street.",
+            "zh": "臥室的窗戶面向街道。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "hand out",
+        "zh": "分發"
+      },
+      {
+        "en": "revert to",
+        "zh": "歸還，回復到"
+      },
+      {
+        "en": "draw back",
+        "zh": "退卻"
+      },
+      {
+        "en": "hand in",
+        "zh": "交上，呈交"
+      }
+    ]
+  },
+  {
+    "num": 134,
+    "word": "give",
+    "ipa": "[gɪv]",
+    "meaning": "v. 給",
+    "hook": "從自己「發出/給出」→ 可指發光、發放或退還",
+    "cards": [
+      {
+        "phrase": "give off",
+        "pos": "v.",
+        "zh": "發出(蒸汽、光等)；長出（枝、杈等）",
+        "syn": "emit / release",
+        "emojis": "✨🪲🌿",
+        "caption": "螢火蟲從體內散發微光",
+        "examples": [
+          {
+            "en": "Fireflies **give off** flashes of light when they fly at night.",
+            "zh": "螢火蟲夜間飛行時會發出閃光。"
+          },
+          {
+            "en": "The antlers of stags **give off** short tines like twigs.",
+            "zh": "公鹿的角會生出小樹枝般的短叉。"
+          }
+        ]
+      },
+      {
+        "phrase": "give out",
+        "pos": "v.",
+        "zh": "分發，發出（氣味、熱等），發表，宣布",
+        "syn": "distribute / announce",
+        "emojis": "📚☀️📢",
+        "caption": "向外發送書本與光熱",
+        "examples": [
+          {
+            "en": "The teacher will **give out** the books.",
+            "zh": "老師要發書了。"
+          },
+          {
+            "en": "The fire can be compared with the sun, and both **give out** light and heat.",
+            "zh": "火可以與太陽相比，兩者都要發出光和熱。"
+          }
+        ]
+      },
+      {
+        "phrase": "give back",
+        "pos": "v.",
+        "zh": "歸還",
+        "syn": "return",
+        "emojis": "📖↩️🏛️",
+        "caption": "把借來的書送回圖書館",
+        "examples": [
+          {
+            "en": "I must go to the library to **give back** this book.",
+            "zh": "我必須去圖書館還這本書。"
+          }
+        ]
+      },
+      {
+        "phrase": "give or take",
+        "pos": "v.",
+        "zh": "允許有～的小誤差，（估計時）最多相差～",
+        "syn": "approximately",
+        "emojis": "📏➕➖",
+        "caption": "高度加減幾吋的誤差範圍",
+        "examples": [
+          {
+            "en": "She is five feet tall, **give or take** one inch or two.",
+            "zh": "她身高五英尺，加減一兩英寸。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "give over",
+        "zh": "停止，放棄"
+      },
+      {
+        "en": "send forth",
+        "zh": "長出(枝、芽)"
+      },
+      {
+        "en": "send out",
+        "zh": "發出"
+      },
+      {
+        "en": "call off",
+        "zh": "停止，取消"
+      }
+    ]
+  },
+  {
+    "num": 135,
+    "word": "give",
+    "ipa": "[gɪv]",
+    "meaning": "v. 給",
+    "hook": "把主權「交出去」→ 不再堅持而放棄、讓路或注目",
+    "cards": [
+      {
+        "phrase": "give up",
+        "pos": "v.",
+        "zh": "放棄（念頭、希望等）；停止；拋棄",
+        "syn": "quit / abandon",
+        "emojis": "🚬🚫🙅",
+        "caption": "舉手停止並放棄壞習慣",
+        "examples": [
+          {
+            "en": "The bottom line is that we should never **give up**.",
+            "zh": "最重要的是我們絕不應該放棄。"
+          },
+          {
+            "en": "I’m trying to **give up** smoking.",
+            "zh": "我正在努力戒菸。"
+          }
+        ]
+      },
+      {
+        "phrase": "give way",
+        "pos": "v.",
+        "zh": "撤退；（to）讓路，退讓",
+        "syn": "yield / retreat",
+        "emojis": "🚧🚶⬅️",
+        "caption": "讓開道路往後退讓",
+        "examples": [
+          {
+            "en": "The troops of the enemy had to **give way**.",
+            "zh": "敵軍不得不撤退。"
+          },
+          {
+            "en": "We refused to **give way** to their demands.",
+            "zh": "我們拒絕對他們的要求讓步。"
+          }
+        ]
+      },
+      {
+        "phrase": "give weight to",
+        "pos": "v.",
+        "zh": "重視",
+        "syn": "emphasize / value",
+        "emojis": "⚖️🎨💡",
+        "caption": "在天平上加重藝術份量",
+        "examples": [
+          {
+            "en": "The schools should **give** more **weight to** the arts and creative-thinking activities.",
+            "zh": "學校應該更加注重藝術和創新思考的活動。"
+          }
+        ]
+      },
+      {
+        "phrase": "give the eye",
+        "pos": "v.",
+        "zh": "注目",
+        "syn": "ogle / glance at",
+        "emojis": "👩😉✨",
+        "caption": "把眼神投過去拋媚眼",
+        "examples": [
+          {
+            "en": "The woman is **giving** him **the glad eye**.",
+            "zh": "那個女子在向他拋媚眼。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "give an eye to",
+        "zh": "順便照看一下"
+      },
+      {
+        "en": "cast away",
+        "zh": "拋棄"
+      },
+      {
+        "en": "step aside",
+        "zh": "退讓"
+      },
+      {
+        "en": "attach importance to",
+        "zh": "重視"
+      }
+    ]
+  },
+  {
+    "num": 136,
+    "word": "go",
+    "ipa": "[go]",
+    "meaning": "v. 去，走，進行",
+    "hook": "腳步「向前移動」→ 從走路出發延伸到進行與追求",
+    "cards": [
+      {
+        "phrase": "go along",
+        "pos": "v.",
+        "zh": "沿著～前進；進行",
+        "syn": "proceed / advance",
+        "emojis": "🏖️🚶🗼",
+        "caption": "沿著沙灘一步步往前走",
+        "examples": [
+          {
+            "en": "**Go along** the sand beach till you see the tower on your right.",
+            "zh": "沿著沙灘往前走，直到看到右側的塔為止。"
+          },
+          {
+            "en": "You may have some difficulties at first, but you will find it easier as you **go along**.",
+            "zh": "最初或許有些困難，但進行下去你會覺得容易些。"
+          }
+        ]
+      },
+      {
+        "phrase": "go about",
+        "pos": "v.",
+        "zh": "著手做，從事",
+        "syn": "tackle / undertake",
+        "emojis": "🧰🤔📝",
+        "caption": "繞著任務開始動手處理",
+        "examples": [
+          {
+            "en": "I really don’t know how to **go about** the work.",
+            "zh": "我真不知道該怎麼著手做這項工作。"
+          }
+        ]
+      },
+      {
+        "phrase": "go by",
+        "pos": "v.",
+        "zh": "（從～旁）走過，依照",
+        "syn": "judge by / follow",
+        "emojis": "🚶👀🎭",
+        "caption": "只憑表面走過就做判斷",
+        "examples": [
+          {
+            "en": "You can’t always **go by** appearances.",
+            "zh": "你不能總是根據外表來判斷。"
+          }
+        ]
+      },
+      {
+        "phrase": "go back on",
+        "pos": "v.",
+        "zh": "背棄",
+        "syn": "break / betray",
+        "emojis": "🤝🔄💔",
+        "caption": "回頭走掉而違背承諾",
+        "examples": [
+          {
+            "en": "When you make a promise, you must not **go back on** it.",
+            "zh": "當你許下諾言時，就不可食言。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "go at",
+        "zh": "撲向，努力從事"
+      },
+      {
+        "en": "go for",
+        "zh": "去找～"
+      },
+      {
+        "en": "deal with",
+        "zh": "從事，處理"
+      },
+      {
+        "en": "according to",
+        "zh": "依照"
+      }
+    ]
+  },
+  {
+    "num": 137,
+    "word": "go",
+    "ipa": "[go]",
+    "meaning": "v. 去，走，進行",
+    "hook": "持續「移動/離開」→ 出去熄滅、投入或仔細走一遍",
+    "cards": [
+      {
+        "phrase": "go over",
+        "pos": "v.",
+        "zh": "檢查；複習",
+        "syn": "review / examine",
+        "emojis": "🔍📒✅",
+        "caption": "把帳目和課文重頭看一遍",
+        "examples": [
+          {
+            "en": "The auditor **went over** the accounts with care.",
+            "zh": "審計員仔細地核對了帳目。"
+          },
+          {
+            "en": "Before doing the exercise, you should **go over** the text.",
+            "zh": "做作業之前，應該將課文複習一遍。"
+          }
+        ]
+      },
+      {
+        "phrase": "go out",
+        "pos": "v.",
+        "zh": "出去，熄滅",
+        "syn": "extinguish",
+        "emojis": "🔥💨🕯️",
+        "caption": "風一吹火苗就熄滅不見",
+        "examples": [
+          {
+            "en": "The match **went out** in the wind.",
+            "zh": "火柴被風吹熄了。"
+          }
+        ]
+      },
+      {
+        "phrase": "go in for",
+        "pos": "v.",
+        "zh": "對～感興趣；參加，從事",
+        "syn": "pursue / enjoy",
+        "emojis": "🎻🎿❤️",
+        "caption": "全心投入喜歡的音樂運動",
+        "examples": [
+          {
+            "en": "He **goes in for** classical music.",
+            "zh": "他對古典音樂很感興趣。"
+          },
+          {
+            "en": "He often **goes in for** water skiing.",
+            "zh": "他常參加滑水運動。"
+          }
+        ]
+      },
+      {
+        "phrase": "go without",
+        "pos": "v.",
+        "zh": "沒有～也能對付過去",
+        "syn": "do without / manage",
+        "emojis": "🏕️🚫👥",
+        "caption": "少了夥伴就沒辦法去郊遊",
+        "examples": [
+          {
+            "en": "We can’t **go without** you for this outing.",
+            "zh": "這次郊遊少不了你。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "go to pieces",
+        "zh": "瓦解"
+      },
+      {
+        "en": "take part in",
+        "zh": "參加"
+      },
+      {
+        "en": "put out",
+        "zh": "熄滅"
+      },
+      {
+        "en": "check up",
+        "zh": "檢查"
+      }
+    ]
+  },
+  {
+    "num": 138,
+    "word": "go",
+    "ipa": "[go]",
+    "meaning": "v. 去，走，進行",
+    "hook": "一路「走下去/消失」→ 經歷考驗、響起或沈沒化無",
+    "cards": [
+      {
+        "phrase": "go through",
+        "pos": "v.",
+        "zh": "經歷；檢查",
+        "syn": "experience / inspect",
+        "emojis": "🌪️🧗📄",
+        "caption": "穿過困難考驗並審查文件",
+        "examples": [
+          {
+            "en": "We **went through** hell while working on this project.",
+            "zh": "執行這一計畫時我們經歷了許多困難。"
+          },
+          {
+            "en": "I want to **go through** your papers.",
+            "zh": "我要審查你們的文件。"
+          }
+        ]
+      },
+      {
+        "phrase": "go off",
+        "pos": "v.",
+        "zh": "響起",
+        "syn": "ring / sound",
+        "emojis": "⏰💤🔔",
+        "caption": "鬧鐘沒響一路睡到中午",
+        "examples": [
+          {
+            "en": "I slept away the morning when the alarm clock didn’t **go off**.",
+            "zh": "鬧鐘沒有響，我睡了一上午。"
+          }
+        ]
+      },
+      {
+        "phrase": "go with",
+        "pos": "v.",
+        "zh": "伴隨，與～相配",
+        "syn": "match",
+        "emojis": "👒👗✨",
+        "caption": "帽子跟新衣服搭在一起",
+        "examples": [
+          {
+            "en": "Do you think this hat would **go with** my new dress?",
+            "zh": "你覺得這帽子和我的新衣服相配嗎？"
+          }
+        ]
+      },
+      {
+        "phrase": "go without saying",
+        "pos": "v.",
+        "zh": "不用說，不言而喻",
+        "syn": "be obvious",
+        "emojis": "🤫🔪💡",
+        "caption": "不用開口大家就明白道理",
+        "examples": [
+          {
+            "en": "It **goes without saying** that children should not play with knife.",
+            "zh": "小孩不應該玩刀，這是不用說的。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "go under",
+        "zh": "沈沒，破產"
+      },
+      {
+        "en": "go up in smoke",
+        "zh": "化為烏有"
+      },
+      {
+        "en": "go bankrupt",
+        "zh": "宣告破產"
+      },
+      {
+        "en": "crumble to dust",
+        "zh": "化為烏有"
+      }
+    ]
+  },
+  {
+    "num": 139,
+    "word": "hand",
+    "ipa": "[hænd]",
+    "meaning": "n. 手  vt. 交給",
+    "hook": "用「手」傳遞物品 → 從親手交接延伸到輕鬆取勝",
+    "cards": [
+      {
+        "phrase": "hand out",
+        "pos": "v.",
+        "zh": "分發",
+        "syn": "distribute",
+        "emojis": "🖐️📄👥",
+        "caption": "伸手把傳單發給路人",
+        "examples": [
+          {
+            "en": "I rustle up a few helpers to **hand out** leaflets.",
+            "zh": "我努力找到幾個幫手幫我發傳單。"
+          }
+        ]
+      },
+      {
+        "phrase": "hand over",
+        "pos": "v.",
+        "zh": "移交",
+        "syn": "transfer / turn over",
+        "emojis": "🤝💼🏢",
+        "caption": "把辦公室職務交到下位手上",
+        "examples": [
+          {
+            "en": "He will **hand over** charge of his office tomorrow.",
+            "zh": "他將在明天移交工作。"
+          }
+        ]
+      },
+      {
+        "phrase": "hand down",
+        "pos": "v.",
+        "zh": "傳下來",
+        "syn": "pass down",
+        "emojis": "👕👦👧",
+        "caption": "把舊衣服往下傳給弟妹",
+        "examples": [
+          {
+            "en": "**Hand down** the clothes from one child to the next.",
+            "zh": "將孩子穿舊了的衣服傳給弟弟妹妹穿。"
+          }
+        ]
+      },
+      {
+        "phrase": "hands down",
+        "pos": "adv.",
+        "zh": "易如反掌",
+        "syn": "easily",
+        "emojis": "🏆🙌😎",
+        "caption": "雙手放下就輕鬆贏得比賽",
+        "examples": [
+          {
+            "en": "They won the game **hands down**.",
+            "zh": "他們在比賽中輕而易舉就獲勝。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "hand on",
+        "zh": "傳遞下去"
+      },
+      {
+        "en": "hand in hand",
+        "zh": "手拉手；相伴隨地"
+      },
+      {
+        "en": "pass down",
+        "zh": "把～往下傳遞"
+      },
+      {
+        "en": "give over (to)",
+        "zh": "移交"
+      }
+    ]
+  },
+  {
+    "num": 140,
+    "word": "hand",
+    "ipa": "[hænd]",
+    "meaning": "n. 手  vt. 交給",
+    "hook": "「手」代表掌握力 → 糊口、忙碌或佔據上風的本事",
+    "cards": [
+      {
+        "phrase": "from hand to mouth",
+        "pos": "adv.",
+        "zh": "僅夠糊口，毫無積蓄",
+        "syn": "barely surviving",
+        "emojis": "🖐️🍞👄",
+        "caption": "手一拿到食物立刻送進嘴",
+        "examples": [
+          {
+            "en": "We always lived **from hand to mouth** in those days.",
+            "zh": "那時候，我們總是過著僅夠糊口的生活。"
+          }
+        ]
+      },
+      {
+        "phrase": "get the upper hand of",
+        "pos": "v.",
+        "zh": "占上風",
+        "syn": "gain advantage",
+        "emojis": "🖐️⬆️🏅",
+        "caption": "手壓在上面穩穩占住上風",
+        "examples": [
+          {
+            "en": "He wanted to **get the upper hand** by lessening the achievements of his rivals.",
+            "zh": "他想用貶低對手成就的方式來占上風。"
+          }
+        ]
+      },
+      {
+        "phrase": "have one's hand full",
+        "pos": "v.",
+        "zh": "很忙，無暇他顧",
+        "syn": "be very busy",
+        "emojis": "🤲📦💦",
+        "caption": "雙手抱滿東西根本忙不過來",
+        "examples": [
+          {
+            "en": "I can see that you **have your hands full**.",
+            "zh": "我看得出來，你已經無暇他顧了。"
+          }
+        ]
+      },
+      {
+        "phrase": "with one hand (tied) behind one's back",
+        "pos": "adv.",
+        "zh": "【口】一點都不困難",
+        "syn": "effortlessly",
+        "emojis": "🖐️🔙😎",
+        "caption": "綁住一隻手照樣輕鬆取勝",
+        "examples": [
+          {
+            "en": "The time is past for the United States to compete **with one hand tied behind her back**.",
+            "zh": "美國可毫不費力地與人競爭的時代已一去不復返了。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "an iron hand in a velvet glove",
+        "zh": "表面溫和而內在嚴厲"
+      },
+      {
+        "en": "(with) iron hand",
+        "zh": "鐵腕，強硬的手段"
+      },
+      {
+        "en": "have an advantage over",
+        "zh": "占優勢"
+      },
+      {
+        "en": "a piece of cake",
+        "zh": "輕鬆的事"
+      }
+    ]
+  },
+  {
+    "num": 141,
+    "word": "hang",
+    "ipa": "[hæŋ]",
+    "meaning": "v. 懸掛",
+    "hook": "高「懸」在半空 → 懸而未決地逗留、抓緊或命懸一線",
+    "cards": [
+      {
+        "phrase": "hang around",
+        "pos": "v.",
+        "zh": "閒蕩；廝混",
+        "syn": "loiter",
+        "emojis": "🎰🚶🕶️",
+        "caption": "在賭場周圍晃來晃去閒逛",
+        "examples": [
+          {
+            "en": "Some sleazy characters **hang around** casinos.",
+            "zh": "有些騙子在賭場周圍閒逛的騙子。"
+          },
+          {
+            "en": "Don't **hang around** with those rascals.",
+            "zh": "不要跟那些流氓混在一起。"
+          }
+        ]
+      },
+      {
+        "phrase": "hang by a thread",
+        "pos": "v.",
+        "zh": "千鈞一髮",
+        "syn": "be in great danger",
+        "emojis": "🧵😱⚠️",
+        "caption": "只靠一根細線懸著生命",
+        "examples": [
+          {
+            "en": "He has lost so much blood that his life **hangs by a thread**.",
+            "zh": "他失血過多，生命垂危。"
+          }
+        ]
+      },
+      {
+        "phrase": "hang on",
+        "pos": "v.",
+        "zh": "堅持",
+        "syn": "persevere / hold on",
+        "emojis": "🧗✊🏁",
+        "caption": "緊緊抓住不放堅持到最後",
+        "examples": [
+          {
+            "en": "It is a hard task, but if you **hang on**, you will succeed in the end.",
+            "zh": "任務雖然艱巨，但如果你堅持下去，最終是會成功的。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "idle about/around",
+        "zh": "到處閒逛"
+      },
+      {
+        "en": "close call",
+        "zh": "千鈞一髮"
+      },
+      {
+        "en": "hang out",
+        "zh": "堅持"
+      },
+      {
+        "en": "stick to",
+        "zh": "堅持"
+      }
+    ]
+  },
+  {
+    "num": 142,
+    "word": "have",
+    "ipa": "[hæv]",
+    "meaning": "vt. 有  aux. 已經",
+    "hook": "把事物「握在手裡」→ 擁有關係、穿著或完成某事",
+    "cards": [
+      {
+        "phrase": "have nothing to do with",
+        "pos": "v.",
+        "zh": "與～無關",
+        "syn": "be unrelated to",
+        "emojis": "🙅‍♂️🚫🔗",
+        "caption": "切斷連結表示跟我無關",
+        "examples": [
+          {
+            "en": "I **have nothing to do with** the matter.",
+            "zh": "我和那件事沒有關係。"
+          }
+        ]
+      },
+      {
+        "phrase": "have on",
+        "pos": "v.",
+        "zh": "穿著，戴著；有～安排",
+        "syn": "wear / plan",
+        "emojis": "👠💃🎉",
+        "caption": "身上穿著紅鞋且今晚有約",
+        "examples": [
+          {
+            "en": "She **had on** red shoes.",
+            "zh": "她穿著紅色鞋子。"
+          },
+          {
+            "en": "We will **have on** a welcome party tonight.",
+            "zh": "我們今晚將舉行歡迎會。"
+          }
+        ]
+      },
+      {
+        "phrase": "have to do with",
+        "pos": "v.",
+        "zh": "與～有聯繫或關聯",
+        "syn": "be related to",
+        "emojis": "🔗❓👤",
+        "caption": "問這件事跟你有何關聯",
+        "examples": [
+          {
+            "en": "What does it **have to do with** you?",
+            "zh": "這個跟你有什麼關係？"
+          }
+        ]
+      },
+      {
+        "phrase": "have done with",
+        "pos": "v.",
+        "zh": "做完，與～無關",
+        "syn": "finish / break off",
+        "emojis": "✅🏠💔",
+        "caption": "做完工作回家或徹底斷交",
+        "examples": [
+          {
+            "en": "Please go home as soon as you **have done with** your work.",
+            "zh": "做完工作後，請馬上回家。"
+          },
+          {
+            "en": "I **have done with** her.",
+            "zh": "我和她斷絕關係了。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "get through",
+        "zh": "做完"
+      },
+      {
+        "en": "arrange for",
+        "zh": "為～作安排"
+      },
+      {
+        "en": "tie in with",
+        "zh": "和～聯繫一起"
+      },
+      {
+        "en": "be dressed in",
+        "zh": "穿著"
+      }
+    ]
+  },
+  {
+    "num": 143,
+    "word": "head",
+    "ipa": "[hɛd]",
+    "meaning": "n. 頭  v. 朝向，前進",
+    "hook": "「頭」是方向與理智 → 朝目標前進、冷靜或集思廣益",
+    "cards": [
+      {
+        "phrase": "head off",
+        "pos": "v.",
+        "zh": "阻止，攔截",
+        "syn": "intercept",
+        "emojis": "🏃🛑🏠",
+        "caption": "到家前搶先一步把人攔住",
+        "examples": [
+          {
+            "en": "Try to **head** him **off** before he gets home.",
+            "zh": "試著在他回到家之前截住他。"
+          }
+        ]
+      },
+      {
+        "phrase": "keep one's head",
+        "pos": "v.",
+        "zh": "保持冷靜",
+        "syn": "stay calm",
+        "emojis": "🧠❄️😌",
+        "caption": "緊急關頭仍保持頭腦冷靜",
+        "examples": [
+          {
+            "en": "No one can guarantee to **keep his head** in a tight spot.",
+            "zh": "遇上急事，誰也無法擔保能保持冷靜。"
+          }
+        ]
+      },
+      {
+        "phrase": "head over heels",
+        "pos": "adv.",
+        "zh": "頭朝下，顛倒，完全地",
+        "syn": "completely",
+        "emojis": "🤸💘😵",
+        "caption": "頭下腳上跌倒或徹底墜愛河",
+        "examples": [
+          {
+            "en": "He tripped and fell **head over heels**.",
+            "zh": "他一頭絆倒在地。"
+          },
+          {
+            "en": "He is **head over heels** in love.",
+            "zh": "他深深墮入愛河之中。"
+          }
+        ]
+      },
+      {
+        "phrase": "put heads together",
+        "pos": "v.",
+        "zh": "一起商量",
+        "syn": "consult / brainstorm",
+        "emojis": "🗣️💡🗣️",
+        "caption": "大家靠頭湊一起想辦法",
+        "examples": [
+          {
+            "en": "Let’s **put** our **heads together** and solve this problem.",
+            "zh": "讓我們一起想辦法解決這個問題。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "head and shoulders above",
+        "zh": "遠遠強於～"
+      },
+      {
+        "en": "in advance of",
+        "zh": "優於；在～之前"
+      },
+      {
+        "en": "hold up",
+        "zh": "攔截；延誤"
+      },
+      {
+        "en": "keep one's hair on",
+        "zh": "保持冷靜"
+      }
+    ]
+  },
+  {
+    "num": 144,
+    "word": "heart",
+    "ipa": "[hart]",
+    "meaning": "n. 心",
+    "hook": "「心」是情感核心 → 善良本質、全心投入或緊張掛心",
+    "cards": [
+      {
+        "phrase": "take to heart",
+        "pos": "v.",
+        "zh": "認真對待～，受～影響或困擾",
+        "syn": "be upset by",
+        "emojis": "💬➡️❤️",
+        "caption": "別把批評通通往心裡放",
+        "examples": [
+          {
+            "en": "Don’t **take** my criticism **to heart**.",
+            "zh": "不要把我的批評放在心上。"
+          }
+        ]
+      },
+      {
+        "phrase": "heart of gold",
+        "pos": "n.",
+        "zh": "一顆金子般的心，善良的心",
+        "syn": "kindness",
+        "emojis": "💛✨😇",
+        "caption": "擁有像純金般閃亮的善心",
+        "examples": [
+          {
+            "en": "He is a man with a **heart of gold**.",
+            "zh": "他是一個心地非常善良的人。"
+          }
+        ]
+      },
+      {
+        "phrase": "with one's heart in one's mouth",
+        "pos": "adv.",
+        "zh": "極其害怕或擔心",
+        "syn": "nervously",
+        "emojis": "💓😮🎤",
+        "caption": "心臟緊張到快跳出嘴巴",
+        "examples": [
+          {
+            "en": "He got up to make his first speech with his **heart in his mouth**.",
+            "zh": "他緊張地站起來發表他的第一次演講。"
+          }
+        ]
+      },
+      {
+        "phrase": "heart and soul",
+        "pos": "adv.",
+        "zh": "全心全意地",
+        "syn": "wholeheartedly",
+        "emojis": "❤️🔥🙌",
+        "caption": "把心與靈魂全投入服務",
+        "examples": [
+          {
+            "en": "We must serve the people **heart and soul**.",
+            "zh": "我們必須全心全意為人民服務。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "heart and hand",
+        "zh": "熱心地"
+      },
+      {
+        "en": "heart to heart",
+        "zh": "交心地，坦誠地"
+      },
+      {
+        "en": "heart of stone",
+        "zh": "鐵石心腸"
+      },
+      {
+        "en": "with all one's heart",
+        "zh": "全心全意地"
+      }
+    ]
+  }
+]

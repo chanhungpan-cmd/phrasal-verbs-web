@@ -1,0 +1,1004 @@
+[
+  {
+    "num": 144,
+    "word": "heart",
+    "ipa": "[hart]",
+    "meaning": "n. 心",
+    "hook": "heart＝情感核心：用心對待、金子良心或緊張揪心",
+    "cards": [
+      {
+        "phrase": "take to heart",
+        "pos": "v.",
+        "zh": "認真對待～，受～影響或困擾",
+        "syn": "take seriously",
+        "emojis": "💬➡️❤️😥",
+        "caption": "把話帶進心裡＝放在心上",
+        "examples": [
+          {
+            "en": "Don't **take** my criticism **to heart**.",
+            "zh": "不要把我的批評放在心上。"
+          }
+        ]
+      },
+      {
+        "phrase": "heart of gold",
+        "pos": "n.",
+        "zh": "一顆金子般的心，善良的心",
+        "syn": "kindhearted",
+        "emojis": "💛✨🤝😊",
+        "caption": "金子般的心＝心地善良",
+        "examples": [
+          {
+            "en": "He is a man with a **heart of gold**.",
+            "zh": "他是一個心地非常善良的人。"
+          }
+        ]
+      },
+      {
+        "phrase": "with one's heart in one's mouth",
+        "pos": "adv.",
+        "zh": "極其害怕或擔心",
+        "syn": "terrified",
+        "emojis": "💓⬆️👄😰",
+        "caption": "心臟跳到嘴邊＝極度緊張",
+        "examples": [
+          {
+            "en": "He got up to make his first speech **with** his **heart in his mouth**.",
+            "zh": "他緊張地站起來發表他的第一次演講。"
+          }
+        ]
+      },
+      {
+        "phrase": "heart and soul",
+        "pos": "adv.",
+        "zh": "全心全意地",
+        "syn": "wholeheartedly",
+        "emojis": "❤️🔥🙌💯",
+        "caption": "心與靈魂齊發＝全心全意",
+        "examples": [
+          {
+            "en": "We must serve the people **heart and soul**.",
+            "zh": "我們必須全心全意為人民服務。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "heart and hand",
+        "zh": "adv. 熱心地"
+      },
+      {
+        "en": "heart to heart",
+        "zh": "adv. 交心地，坦誠地"
+      },
+      {
+        "en": "heart of stone",
+        "zh": "n. 鐵石心腸"
+      },
+      {
+        "en": "have one's heart stand still",
+        "zh": "v. 提心吊膽"
+      }
+    ]
+  },
+  {
+    "num": 145,
+    "word": "hit",
+    "ipa": "[hɪt]",
+    "meaning": "v. 打擊，擊中",
+    "hook": "hit＝猛然撞擊：擊中目標、撞出靈感或迎面震撼",
+    "cards": [
+      {
+        "phrase": "hit between the eyes",
+        "pos": "v.",
+        "zh": "留下深刻的印象；使大為驚訝",
+        "syn": "impress deeply",
+        "emojis": "👀💥😲✨",
+        "caption": "正中眉心震撼＝印象深刻",
+        "examples": [
+          {
+            "en": "The acrobatic show was so wonderful that it **hit** us right **between the eyes**.",
+            "zh": "雜技表演非常精彩，給我們留下了深刻的印象。【acrobatic [ˌækrəˈbætɪk] adj. 雜技的】"
+          },
+          {
+            "en": "To learn that his parents had endured poverty for his sake **hit** John **between the eyes**.",
+            "zh": "當他得知他父母為他忍受貧困，約翰大為驚訝。"
+          }
+        ]
+      },
+      {
+        "phrase": "hit out",
+        "pos": "v.",
+        "zh": "猛打",
+        "syn": "strike out",
+        "emojis": "👊💥😠💢",
+        "caption": "揮拳往外猛打＝出拳猛擊",
+        "examples": [
+          {
+            "en": "He was **hitting out** right and left at his assailants.",
+            "zh": "他左右開弓地回擊攻擊他的人。【assailant [əˈselənt] n. 攻擊者】"
+          }
+        ]
+      },
+      {
+        "phrase": "hit the mark",
+        "pos": "v.",
+        "zh": "打中目標(要點，要害)",
+        "syn": "succeed",
+        "emojis": "🏹🎯✅👏",
+        "caption": "一箭正中紅心＝切中要點",
+        "examples": [
+          {
+            "en": "He tried to **hit the mark** with an arrow.",
+            "zh": "他試圖用箭射中目標。"
+          },
+          {
+            "en": "Your answer just **hit the mark**.",
+            "zh": "你的答案切中要題。"
+          }
+        ]
+      },
+      {
+        "phrase": "hit on",
+        "pos": "v.",
+        "zh": "偶然發現",
+        "syn": "stumble upon",
+        "emojis": "🚶📚💡😲",
+        "caption": "無意間撞上寶＝偶然發現",
+        "examples": [
+          {
+            "en": "I **hit on** the book in a small bookshop.",
+            "zh": "我在一家小書店裡偶然發現了這本書。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "hit off",
+        "zh": "v. 適合"
+      },
+      {
+        "en": "make an impression on",
+        "zh": "v. 留下深刻印象"
+      },
+      {
+        "en": "blunder on",
+        "zh": "v. 偶然發現"
+      },
+      {
+        "en": "slash at",
+        "zh": "v. 猛擊"
+      }
+    ]
+  },
+  {
+    "num": 146,
+    "word": "hold",
+    "ipa": "[hold]",
+    "meaning": "v. 拿著，保存",
+    "hook": "hold＝握緊不放：往下壓住物價、往後拉住或拖延不進",
+    "cards": [
+      {
+        "phrase": "hold down",
+        "pos": "v.",
+        "zh": "壓制；保住",
+        "syn": "keep down",
+        "emojis": "✋⬇️📈💼",
+        "caption": "伸手向下壓住＝控制保住",
+        "examples": [
+          {
+            "en": "We must **hold down** prices.",
+            "zh": "我們必須控制物價。"
+          },
+          {
+            "en": "She manages to **hold down** two jobs.",
+            "zh": "她設法保有兩份工作。"
+          }
+        ]
+      },
+      {
+        "phrase": "hold back",
+        "pos": "v.",
+        "zh": "躊躇，退縮；阻止，避免；隱瞞",
+        "syn": "restrain",
+        "emojis": "✋🔙🛑🤐",
+        "caption": "拉住退後不前＝阻止隱瞞",
+        "examples": [
+          {
+            "en": "When danger appeared, every one of them **held back**.",
+            "zh": "當出現危險時，他們中每一個人都退縮了。"
+          },
+          {
+            "en": "I could tell from his nervousness that he was **holding back** something.",
+            "zh": "看他緊張的樣子，我就知道他心裡有事隱瞞著我。"
+          }
+        ]
+      },
+      {
+        "phrase": "hold off",
+        "pos": "v.",
+        "zh": "(from)不接近；拖延",
+        "syn": "delay",
+        "emojis": "✋🚧⏳🙅",
+        "caption": "擋在門外不進＝疏遠拖延",
+        "examples": [
+          {
+            "en": "Mary tends to **hold off** from people.",
+            "zh": "瑪麗總是不接近人。"
+          },
+          {
+            "en": "Let's **hold off** until we have more data.",
+            "zh": "讓我們等到有更多資料的時候再去做。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "shrink back",
+        "zh": "v. 退縮，害怕"
+      },
+      {
+        "en": "hold out on",
+        "zh": "v. 保守秘密，隱瞞"
+      },
+      {
+        "en": "in control of",
+        "zh": "adv. 控制，掌控"
+      },
+      {
+        "en": "drag out",
+        "zh": "v. 拖延(拉長)"
+      }
+    ]
+  },
+  {
+    "num": 147,
+    "word": "hold",
+    "ipa": "[hold]",
+    "meaning": "v. 拿著，保存",
+    "hook": "hold＝緊握支撐：抓緊堅持、伸手撐到底或往後拖延",
+    "cards": [
+      {
+        "phrase": "hold on",
+        "pos": "v.",
+        "zh": "繼續，堅持；不掛斷(電話)；抓住～不放",
+        "syn": "hang on",
+        "emojis": "✊📞💪⏳",
+        "caption": "緊抓話筒不放＝堅持稍等",
+        "examples": [
+          {
+            "en": "Just a moment, I will connect you. **Hold on**, please!",
+            "zh": "請稍等，我為你轉接，請不要掛斷。"
+          },
+          {
+            "en": "He **held on** to my arm with a tenacious grip.",
+            "zh": "他緊緊抓住我的手臂不放。【tenacious [tɪˈneʃəs] adj. 頑強的】"
+          }
+        ]
+      },
+      {
+        "phrase": "hold over",
+        "pos": "v.",
+        "zh": "拖延；繼任；以～威脅",
+        "syn": "postpone",
+        "emojis": "📅➡️⏭️😠",
+        "caption": "跨過期限壓著＝延期威脅",
+        "examples": [
+          {
+            "en": "The meeting will **hold over** until next week.",
+            "zh": "會議延期到下一周。"
+          },
+          {
+            "en": "He is **holding** my past record **over** me.",
+            "zh": "他用我過去的記錄來威脅我。"
+          }
+        ]
+      },
+      {
+        "phrase": "hold out",
+        "pos": "v.",
+        "zh": "伸出；提供；維持",
+        "syn": "extend; last",
+        "emojis": "🫱✨📦⏳",
+        "caption": "伸手撐到最後＝伸出維持",
+        "examples": [
+          {
+            "en": "**Hold out** your right hand.",
+            "zh": "伸出你的右手。"
+          },
+          {
+            "en": "We can stay here for as long as our supplies **hold out**.",
+            "zh": "我們的物資能撐多久，我們就能在這裡待多久。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "keep on",
+        "zh": "v. 繼續"
+      },
+      {
+        "en": "choke back",
+        "zh": "v. 抑制，克制"
+      },
+      {
+        "en": "drag on",
+        "zh": "v. 拖延"
+      },
+      {
+        "en": "keep back",
+        "zh": "v. 阻止前進，遠離"
+      }
+    ]
+  },
+  {
+    "num": 148,
+    "word": "hold",
+    "ipa": "[hold]",
+    "meaning": "v. 拿著，保存",
+    "hook": "hold＝牢牢守住：守住腳下立場、守住嘴沉默或頂起天",
+    "cards": [
+      {
+        "phrase": "hold one's ground",
+        "pos": "v.",
+        "zh": "堅持立場",
+        "syn": "stand firm",
+        "emojis": "🦶🪨🛡️💪",
+        "caption": "站穩腳下土地＝堅持立場",
+        "examples": [
+          {
+            "en": "If you **hold your ground**, then you might have a chance.",
+            "zh": "如果你堅持立場，你就會有機會。"
+          }
+        ]
+      },
+      {
+        "phrase": "hold water",
+        "pos": "v.",
+        "zh": "(容器)不漏水；站得住腳，講得通",
+        "syn": "make sense",
+        "emojis": "🪣💧✅🔍",
+        "caption": "桶子裝水不漏＝說法成立",
+        "examples": [
+          {
+            "en": "His account of the robbery won't **hold water**.",
+            "zh": "他對搶劫案經過的陳述漏洞百出。"
+          }
+        ]
+      },
+      {
+        "phrase": "hold one's tongue",
+        "pos": "v.",
+        "zh": "保持緘默",
+        "syn": "keep silent",
+        "emojis": "👅🔒🤐🤫",
+        "caption": "管住自己舌頭＝保持緘默",
+        "examples": [
+          {
+            "en": "I know when to **hold my tongue**.",
+            "zh": "我知道什麼時候該保持沉默。"
+          }
+        ]
+      },
+      {
+        "phrase": "hold up",
+        "pos": "v.",
+        "zh": "舉起；支撐",
+        "syn": "support",
+        "emojis": "🙌⬆️☁️💪",
+        "caption": "雙手向上托舉＝舉起支撐",
+        "examples": [
+          {
+            "en": "**Hold up** your right hand.",
+            "zh": "舉起你的右手。"
+          },
+          {
+            "en": "Women **hold up** half the sky.",
+            "zh": "婦女能頂起半邊天。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "hold the purse strings",
+        "zh": "v. 【口】掌管財政"
+      },
+      {
+        "en": "hold one's own",
+        "zh": "v. 堅持立場"
+      },
+      {
+        "en": "lame excuse",
+        "zh": "n. 漏洞百出的藉口"
+      },
+      {
+        "en": "hold one's peace",
+        "zh": "v. 保持沉默"
+      }
+    ]
+  },
+  {
+    "num": 149,
+    "word": "idle",
+    "ipa": "[ˈaɪdl]",
+    "meaning": "v. 遊手好閒  adj. 空閒的",
+    "hook": "idle＝空轉不動：遊手好閒到處晃，白白耗掉寶貴時光",
+    "cards": [
+      {
+        "phrase": "idle about / around",
+        "pos": "v.",
+        "zh": "閒逛，無所事事",
+        "syn": "hang around",
+        "emojis": "🚶🛋️🥱🕒",
+        "caption": "沒事到處亂晃＝遊手好閒",
+        "examples": [
+          {
+            "en": "I hate you when you **idle about/around**.",
+            "zh": "我討厭你遊手好閒。"
+          }
+        ]
+      },
+      {
+        "phrase": "idle away",
+        "pos": "v.",
+        "zh": "荒廢，浪費",
+        "syn": "waste",
+        "emojis": "⏳💸😪💨",
+        "caption": "任憑時間流走＝荒廢浪費",
+        "examples": [
+          {
+            "en": "Nobody should **idle away** his precious time.",
+            "zh": "人人都不應浪費寶貴的時光。"
+          }
+        ]
+      },
+      {
+        "phrase": "idle hours",
+        "pos": "n.",
+        "zh": "閒暇的時刻",
+        "syn": "leisure time",
+        "emojis": "☀️🪑☕📖",
+        "caption": "陽光下放空時＝閒暇時刻",
+        "examples": [
+          {
+            "en": "We spent many **idle hours** just sitting in the sun.",
+            "zh": "我們在太陽下閒閒地坐了好幾個鐘頭。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "fool about/around",
+        "zh": "v. 無所事事"
+      },
+      {
+        "en": "fool away",
+        "zh": "v. 白白浪費"
+      },
+      {
+        "en": "laze about/around",
+        "zh": "v. 懶懶散散地閒逛"
+      },
+      {
+        "en": "trifle away",
+        "zh": "v. 浪費"
+      }
+    ]
+  },
+  {
+    "num": 150,
+    "word": "inquire",
+    "ipa": "[ɪnˈkwaɪr]",
+    "meaning": "v. 詢問",
+    "hook": "in+quire(尋)＝往裡追問：打聽、問候或深入調查",
+    "cards": [
+      {
+        "phrase": "inquire about",
+        "pos": "v.",
+        "zh": "查問，打聽，瞭解",
+        "syn": "ask about",
+        "emojis": "🙋❓💼📋",
+        "caption": "開口繞著問事＝查問打聽",
+        "examples": [
+          {
+            "en": "I recommend you to **inquire about** the job.",
+            "zh": "我建議你瞭解一下這項工作。"
+          }
+        ]
+      },
+      {
+        "phrase": "inquire after",
+        "pos": "v.",
+        "zh": "問候",
+        "syn": "ask after",
+        "emojis": "💐🏥😊💬",
+        "caption": "追問近況安好＝探問問候",
+        "examples": [
+          {
+            "en": "He came to **inquire after** his teacher's health.",
+            "zh": "他前來問候他老師的健康。"
+          }
+        ]
+      },
+      {
+        "phrase": "inquire into",
+        "pos": "v.",
+        "zh": "探究，調查",
+        "syn": "investigate",
+        "emojis": "🔍📂🕵️💡",
+        "caption": "往事情裡面鑽＝深入調查",
+        "examples": [
+          {
+            "en": "Let's **inquire into** that matter a little more.",
+            "zh": "讓我們進一步調查那件事。"
+          }
+        ]
+      },
+      {
+        "phrase": "inquire for",
+        "pos": "v.",
+        "zh": "要找(某人)，求見(某人)",
+        "syn": "ask for",
+        "emojis": "🏢🙋🔎👔",
+        "caption": "指名要找某人＝求見詢問",
+        "examples": [
+          {
+            "en": "She is the manager you **inquire for**.",
+            "zh": "她就是你要找的經理。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "inquire of",
+        "zh": "v. 詢問"
+      },
+      {
+        "en": "ask about",
+        "zh": "v. 打聽"
+      },
+      {
+        "en": "ask after",
+        "zh": "v. 問候"
+      },
+      {
+        "en": "probe into",
+        "zh": "v. 探究"
+      }
+    ]
+  },
+  {
+    "num": 151,
+    "word": "join",
+    "ipa": "[dʒɔɪn]",
+    "meaning": "v. 參加，結合，加入",
+    "hook": "join＝相連結合：加入討論、合力、參軍或兩河匯合",
+    "cards": [
+      {
+        "phrase": "join forces",
+        "pos": "v.",
+        "zh": "聯合，通力合作",
+        "syn": "team up",
+        "emojis": "🤝🔬🧪💪",
+        "caption": "把力量合起來＝通力合作",
+        "examples": [
+          {
+            "en": "We must **join forces** in our scientific research.",
+            "zh": "我們必須在科學研究的工作中通力合作。"
+          }
+        ]
+      },
+      {
+        "phrase": "join in",
+        "pos": "v.",
+        "zh": "參加",
+        "syn": "participate",
+        "emojis": "🙋🗣️👥✨",
+        "caption": "走進人群裡面＝參加討論",
+        "examples": [
+          {
+            "en": "We invited him to **join in** our discussion.",
+            "zh": "我們邀請他加入我們的討論。"
+          }
+        ]
+      },
+      {
+        "phrase": "join up",
+        "pos": "v.",
+        "zh": "參軍，入伍",
+        "syn": "enlist",
+        "emojis": "🎓➡️🪖🎖️",
+        "caption": "報到編入行列＝參軍入伍",
+        "examples": [
+          {
+            "en": "He **joined up** at the age of twenty.",
+            "zh": "他20歲入伍。"
+          },
+          {
+            "en": "On leaving collage, my brother **joined up**.",
+            "zh": "我的兄弟大學畢業後入伍了。"
+          }
+        ]
+      },
+      {
+        "phrase": "join up with",
+        "pos": "v.",
+        "zh": "匯合",
+        "syn": "merge with",
+        "emojis": "🌊↘️↙️🏞️",
+        "caption": "兩股水流接上＝匯流相會",
+        "examples": [
+          {
+            "en": "Here the two rivers **join up with** each other.",
+            "zh": "兩條河在這裡匯合。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "take part in",
+        "zh": "v. 參加"
+      },
+      {
+        "en": "participate in",
+        "zh": "v. 參加"
+      },
+      {
+        "en": "fall in with",
+        "zh": "v. 聯合，與～合夥"
+      },
+      {
+        "en": "join hand in hand",
+        "zh": "v. 同心協力"
+      }
+    ]
+  },
+  {
+    "num": 152,
+    "word": "jump",
+    "ipa": "[dʒʌmp]",
+    "meaning": "vt. 跳躍，躍過，突升",
+    "hook": "jump＝猛地一躍：嚇到彈起、撲向機會、跳過去或猛批",
+    "cards": [
+      {
+        "phrase": "jump out of one's skin",
+        "pos": "v.",
+        "zh": "大吃一驚",
+        "syn": "be startled",
+        "emojis": "🚪💥😱⚡",
+        "caption": "嚇得魂飛跳起＝大吃一驚",
+        "examples": [
+          {
+            "en": "The door slammed with such a bang that I nearly **jumped out of my skin**.",
+            "zh": "門砰地一聲關上了，嚇了我一跳。"
+          }
+        ]
+      },
+      {
+        "phrase": "jump on",
+        "pos": "v.",
+        "zh": "嚴厲批評",
+        "syn": "scold",
+        "emojis": "😠👇🗣️💥",
+        "caption": "跳到頭上開罵＝嚴厲批評",
+        "examples": [
+          {
+            "en": "He **jumped on** her for her misbehavior.",
+            "zh": "他對她的錯誤行為進行了嚴厲的批評。"
+          }
+        ]
+      },
+      {
+        "phrase": "jump at",
+        "pos": "v.",
+        "zh": "欣然接受",
+        "syn": "leap at",
+        "emojis": "🤩✈️🏜️🙌",
+        "caption": "見機會馬上撲＝欣然接受",
+        "examples": [
+          {
+            "en": "Alice would **jump at** the chance of going to Egypt.",
+            "zh": "艾麗絲會非常高興地接受這次去埃及的機會。"
+          }
+        ]
+      },
+      {
+        "phrase": "jump over",
+        "pos": "v.",
+        "zh": "忽略；遺漏；略去",
+        "syn": "skip",
+        "emojis": "🦘⏭️📋✅",
+        "caption": "一躍跨過不看＝忽略略過",
+        "examples": [
+          {
+            "en": "Let's **jump over** all those items.",
+            "zh": "讓我們把那些項目全部略去吧。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "make the best of",
+        "zh": "v. 充分利用"
+      },
+      {
+        "en": "take apart",
+        "zh": "v. 嚴厲批評；拆開"
+      },
+      {
+        "en": "call down",
+        "zh": "v. 斥責"
+      },
+      {
+        "en": "jump sb. out",
+        "zh": "v. 斥責某人"
+      }
+    ]
+  },
+  {
+    "num": 153,
+    "word": "just",
+    "ipa": "[dʒʌst]",
+    "meaning": "adv. 正好，僅僅，剛才",
+    "hook": "just＝精準卡點：剛剛、差不多、正像或只這一回",
+    "cards": [
+      {
+        "phrase": "just now",
+        "pos": "adv.",
+        "zh": "剛剛",
+        "syn": "a moment ago",
+        "emojis": "🚪🚶🕒🪜",
+        "caption": "時間卡在剛過＝剛剛才",
+        "examples": [
+          {
+            "en": "He came in **just now**; now, he is probably upstairs.",
+            "zh": "他剛才進來過，現在可能在樓上。"
+          }
+        ]
+      },
+      {
+        "phrase": "just about",
+        "pos": "adv.",
+        "zh": "幾乎，差不多",
+        "syn": "almost",
+        "emojis": "🏷️📈🛒👌",
+        "caption": "精準貼近邊緣＝差不多",
+        "examples": [
+          {
+            "en": "In recent times the price of **just about** everything has gone up.",
+            "zh": "近來差不多樣樣東西都漲價。"
+          }
+        ]
+      },
+      {
+        "phrase": "just as",
+        "pos": "conj.",
+        "zh": "正像",
+        "syn": "exactly like",
+        "emojis": "🗣️➡️🪞✅",
+        "caption": "完全對齊樣子＝正如那樣",
+        "examples": [
+          {
+            "en": "Don't worry! I promise to do **just as** you say.",
+            "zh": "別擔心，我照你說的做就是了。"
+          }
+        ]
+      },
+      {
+        "phrase": "just this once",
+        "pos": "adv.",
+        "zh": "就此一回，下不為例",
+        "syn": "only this time",
+        "emojis": "☝️⚠️🙏🚫",
+        "caption": "僅此唯一一次＝下不為例",
+        "examples": [
+          {
+            "en": "**Just this once**! I'll never ask again.",
+            "zh": "就這麼一次！我不會再這樣要求了。"
+          },
+          {
+            "en": "I will overlook your mistake this time. But **just this once**!",
+            "zh": "這次我寬恕你的過失，但下不為例。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "right now",
+        "zh": "adv. 剛剛"
+      },
+      {
+        "en": "just as they were",
+        "zh": "adv. 照原樣，正好如此"
+      },
+      {
+        "en": "just then",
+        "zh": "adv. 就在這時候"
+      },
+      {
+        "en": "next to",
+        "zh": "adv. 幾乎"
+      }
+    ]
+  },
+  {
+    "num": 154,
+    "word": "just",
+    "ipa": "[dʒʌst]",
+    "meaning": "adv. 正好，僅僅，剛才",
+    "hook": "just＝恰好不偏：剛好趕上、照原樣、不妨或偏倒楣",
+    "cards": [
+      {
+        "phrase": "might/may just as well",
+        "pos": "adv.",
+        "zh": "不妨",
+        "syn": "had better",
+        "emojis": "🥗🤢🗑️🤷",
+        "caption": "乾脆這樣也好＝不妨如此",
+        "examples": [
+          {
+            "en": "No one will eat this food, so it **might just as well** be thrown away.",
+            "zh": "這東西沒人吃，不如扔掉好。"
+          }
+        ]
+      },
+      {
+        "phrase": "only just",
+        "pos": "adv.",
+        "zh": "剛剛，恰好",
+        "syn": "barely",
+        "emojis": "🚌🏃💨😅",
+        "caption": "差一點就錯過＝剛好趕上",
+        "examples": [
+          {
+            "en": "I **only just** caught the last bus.",
+            "zh": "我剛好趕上末班公車。"
+          },
+          {
+            "en": "We **only just** missed having a nasty accident.",
+            "zh": "我們差點發生嚴重事故。"
+          }
+        ]
+      },
+      {
+        "phrase": "just as it is",
+        "pos": "adv.",
+        "zh": "照原樣，恰好如此",
+        "syn": "as is",
+        "emojis": "✋🚫🖼️✨",
+        "caption": "維持原本模樣＝照原樣",
+        "examples": [
+          {
+            "en": "Don't touch it! Leave it **just as it is**.",
+            "zh": "別碰它，讓它保持原樣。"
+          }
+        ]
+      },
+      {
+        "phrase": "just my luck",
+        "pos": "int.",
+        "zh": "真倒楣！我的運氣總是這樣壞！",
+        "syn": "bad luck",
+        "emojis": "🎫❌🌧️😩",
+        "caption": "偏偏輪到我壞＝真倒楣",
+        "examples": [
+          {
+            "en": "They sold the last ticket five minutes before I got there - **just my luck**!",
+            "zh": "我到那裡五分鐘前票賣光了，真倒楣！"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "had better do",
+        "zh": "v. 最好"
+      },
+      {
+        "en": "in the nick of time",
+        "zh": "adv. 恰好；及時"
+      },
+      {
+        "en": "be down on one's luck",
+        "zh": "v. 倒楣"
+      },
+      {
+        "en": "time and again",
+        "zh": "adv. 反覆地"
+      }
+    ]
+  },
+  {
+    "num": 155,
+    "word": "keep",
+    "ipa": "[kip]",
+    "meaning": "v. 保持，保存，遵守，經營，維持",
+    "hook": "keep＝守住維持：繃住臉、緊追在後、看牢或堅持做",
+    "cards": [
+      {
+        "phrase": "keep a straight face",
+        "pos": "v.",
+        "zh": "板著臉",
+        "syn": "look serious",
+        "emojis": "😐😶📖🤐",
+        "caption": "拉直臉部表情＝板著臉",
+        "examples": [
+          {
+            "en": "He **kept a straight face** while he was telling his story.",
+            "zh": "他板著面孔講述自己的故事。"
+          }
+        ]
+      },
+      {
+        "phrase": "keep after",
+        "pos": "v.",
+        "zh": "不停地追趕",
+        "syn": "chase",
+        "emojis": "🚓🏃💨🚨",
+        "caption": "緊跟在後不放＝不停追趕",
+        "examples": [
+          {
+            "en": "The police **kept after** the criminal until at last they caught him.",
+            "zh": "警察不停地追趕犯人，直到最後逮住了他。"
+          }
+        ]
+      },
+      {
+        "phrase": "keep an eye on",
+        "pos": "v.",
+        "zh": "照料",
+        "syn": "watch over",
+        "emojis": "👁️👶🏠✅",
+        "caption": "眼睛盯牢看顧＝照料看管",
+        "examples": [
+          {
+            "en": "Please **keep an eye on** my child while I'm away.",
+            "zh": "我不在時，請你幫我照看一下孩子。"
+          }
+        ]
+      },
+      {
+        "phrase": "keep at",
+        "pos": "v.",
+        "zh": "繼續，堅持做",
+        "syn": "persist in",
+        "emojis": "🧪🔬💪🏆",
+        "caption": "守著目標不停＝堅持不懈",
+        "examples": [
+          {
+            "en": "They **kept at** it, until they succeeded in their experiment.",
+            "zh": "他們堅持不懈，直到試驗成功。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "keep about/around",
+        "zh": "v. 隨手可得"
+      },
+      {
+        "en": "at hand",
+        "zh": "adv. 在手邊"
+      },
+      {
+        "en": "catch up with",
+        "zh": "v. 趕上"
+      },
+      {
+        "en": "insist on",
+        "zh": "v. 堅持"
+      }
+    ]
+  }
+]

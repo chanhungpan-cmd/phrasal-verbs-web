@@ -1,0 +1,978 @@
+[
+  {
+    "num": 243,
+    "word": "swear",
+    "ipa": "[swɛr]",
+    "meaning": "v. 詛咒，宣誓，發誓",
+    "hook": "原義「莊重陳述」→對天發誓，怒極則咒罵",
+    "cards": [
+      {
+        "phrase": "swear to",
+        "pos": "v.",
+        "zh": "斷言，發誓肯定",
+        "syn": "vouch for",
+        "emojis": "🔒🚪🤷🤞",
+        "caption": "鎖門但不敢發誓肯定",
+        "examples": [
+          {
+            "en": "I was sure I locked the door when I left the room, but I can't really **swear to** it.",
+            "zh": "我很確定我離開房間時有鎖門，但我不能把話說死。"
+          }
+        ]
+      },
+      {
+        "phrase": "swear at",
+        "pos": "v.",
+        "zh": "咒罵",
+        "syn": "curse",
+        "emojis": "🤬🗣️😠💢",
+        "caption": "朝著別人破口大罵",
+        "examples": [
+          {
+            "en": "He resented being **sworn at**.",
+            "zh": "他憎恨別人罵他。"
+          }
+        ]
+      },
+      {
+        "phrase": "swear in",
+        "pos": "v.",
+        "zh": "宣誓就職",
+        "syn": "inaugurate",
+        "emojis": "🏛️✋📖👔",
+        "caption": "舉手宣誓正式就職",
+        "examples": [
+          {
+            "en": "The new president was **sworn in** last week.",
+            "zh": "新總統上星期宣誓就職。"
+          }
+        ]
+      },
+      {
+        "phrase": "enough to make a saint swear",
+        "pos": "adj.",
+        "zh": "聖人也會忍無可忍的；任何有涵養的人都要發脾氣的",
+        "syn": "infuriating",
+        "emojis": "🚆⏰😇💢",
+        "caption": "誤點氣到聖人都想罵人",
+        "examples": [
+          {
+            "en": "These regular delays on the trains are **enough to make a saint swear**.",
+            "zh": "火車老是誤點，任何有涵養的人都要發脾氣！"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "abstain from",
+        "zh": "戒掉，放棄"
+      },
+      {
+        "en": "beyond endurance",
+        "zh": "忍無可忍"
+      },
+      {
+        "en": "take an oath",
+        "zh": "立誓，宣誓"
+      },
+      {
+        "en": "take up an appointment",
+        "zh": "就職"
+      }
+    ]
+  },
+  {
+    "num": 244,
+    "word": "swear",
+    "ipa": "[swɛr]",
+    "meaning": "v. 詛咒，宣誓，發誓",
+    "hook": "從莊嚴立誓到發誓戒掉，甚至氣急狂罵",
+    "cards": [
+      {
+        "phrase": "swear black is white",
+        "pos": "v.",
+        "zh": "硬把黑的說成白的，強詞奪理，固執謬見",
+        "syn": "lie brazenly",
+        "emojis": "⬛➡️⬜🗣️",
+        "caption": "指黑為白強詞奪理",
+        "examples": [
+          {
+            "en": "Don't believe a word that man tells you. He'd **swear black was white** if he thought it was to his advantage.",
+            "zh": "別相信那人的話。只要對他有利，他會硬把黑的說成白的。"
+          }
+        ]
+      },
+      {
+        "phrase": "I dare swear",
+        "pos": "phr.",
+        "zh": "我確信，一定〔作插入語用〕",
+        "syn": "I'm sure",
+        "emojis": "✍️📖💯🤞",
+        "caption": "敢發誓拍胸脯保證",
+        "examples": [
+          {
+            "en": "Dean is an excellent writer, **I dare swear**.",
+            "zh": "我確信，迪恩是一個出色的作家。"
+          }
+        ]
+      },
+      {
+        "phrase": "swear off",
+        "pos": "v.",
+        "zh": "發誓不再；發誓戒掉",
+        "syn": "give up",
+        "emojis": "🚬❌✋🤞",
+        "caption": "舉手發誓徹底戒除",
+        "examples": [
+          {
+            "en": "He finally made up his mind to **swear off** smoking.",
+            "zh": "最後他決心戒菸。"
+          }
+        ]
+      },
+      {
+        "phrase": "swear like a trooper",
+        "pos": "v.",
+        "zh": "大罵",
+        "syn": "curse loudly",
+        "emojis": "🪖😡🤬💥",
+        "caption": "像騎兵一樣破口大罵",
+        "examples": [
+          {
+            "en": "He **swore like a trooper** when I complained about his work.",
+            "zh": "我對他的工作提出不滿意見，他便破口大罵。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "chop logic",
+        "zh": "強詞奪理，詭辯"
+      },
+      {
+        "en": "swear like a pirate",
+        "zh": "大罵"
+      },
+      {
+        "en": "feel in one's bones",
+        "zh": "確信，堅信"
+      },
+      {
+        "en": "let fly at",
+        "zh": "罵，向～發射"
+      }
+    ]
+  },
+  {
+    "num": 245,
+    "word": "take",
+    "ipa": "[tek]",
+    "meaning": "v. 拿走，取，佔領，起作用或有效",
+    "hook": "核心意象「用手抓取」→拿走取出、承擔占領",
+    "cards": [
+      {
+        "phrase": "take away",
+        "pos": "v.",
+        "zh": "拿走",
+        "syn": "remove",
+        "emojis": "📖🤏🚶💨",
+        "caption": "伸手把書拿走帶離",
+        "examples": [
+          {
+            "en": "I want to **take away** the book which you showed me yesterday.",
+            "zh": "我想帶走你昨天給我看的那本書。"
+          }
+        ]
+      },
+      {
+        "phrase": "take back",
+        "pos": "v.",
+        "zh": "拿回",
+        "syn": "reclaim",
+        "emojis": "🏃🏠📖↩️",
+        "caption": "跑回家把書拿回來",
+        "examples": [
+          {
+            "en": "He runs with me to my place to **take his book back**.",
+            "zh": "他跟我一起，到我家拿回了他的書。"
+          }
+        ]
+      },
+      {
+        "phrase": "take out",
+        "pos": "v.",
+        "zh": "取出",
+        "syn": "pull out",
+        "emojis": "🎒🤏📚👀",
+        "caption": "從書包裡取出課本",
+        "examples": [
+          {
+            "en": "The students **took out** their textbooks and started reading.",
+            "zh": "學生們拿出課本，開始閱讀。"
+          }
+        ]
+      },
+      {
+        "phrase": "take on",
+        "pos": "v.",
+        "zh": "雇用，承擔",
+        "syn": "hire; undertake",
+        "emojis": "👷🤝💼🏋️",
+        "caption": "把工作與責任攬上身",
+        "examples": [
+          {
+            "en": "No more workers are being **taken on** at present.",
+            "zh": "目前不再雇用工人。"
+          },
+          {
+            "en": "Is he willing to **take on** the responsibility?",
+            "zh": "他願意承擔責任嗎？【responsibility [rɪˌspɑnsəˈbɪlətɪ] n. 責任，職責】"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "take possession of",
+        "zh": "占有，占領"
+      },
+      {
+        "en": "put/bring into effect",
+        "zh": "生效"
+      },
+      {
+        "en": "walk away/off with",
+        "zh": "取走，順手拿走；輕易取勝"
+      }
+    ]
+  },
+  {
+    "num": 246,
+    "word": "take",
+    "ipa": "[tek]",
+    "meaning": "v. 拿走，取，佔領，起作用或有效",
+    "hook": "從伸手「拿取」延伸→帶走、仿效、養成習慣與生效",
+    "cards": [
+      {
+        "phrase": "take to",
+        "pos": "v.",
+        "zh": "開始從事，養成（某種習慣）",
+        "syn": "adopt",
+        "emojis": "🚬🤏📆🔄",
+        "caption": "一拿上手便養成習慣",
+        "examples": [
+          {
+            "en": "I **took to** smoking ten years ago.",
+            "zh": "我10年前開始抽菸。"
+          }
+        ]
+      },
+      {
+        "phrase": "take effect",
+        "pos": "v.",
+        "zh": "生效",
+        "syn": "work",
+        "emojis": "💊⏱️✨✅",
+        "caption": "吃藥兩小時後產生藥效",
+        "examples": [
+          {
+            "en": "The medicine **took effect** two hours ago.",
+            "zh": "藥兩小時前就產生了效果。"
+          }
+        ]
+      },
+      {
+        "phrase": "take after",
+        "pos": "v.",
+        "zh": "效仿",
+        "syn": "emulate",
+        "emojis": "👩👧👀🌟",
+        "caption": "跟在媽媽身後模仿學習",
+        "examples": [
+          {
+            "en": "Try to **take after** your mother who is an honest and hardworking woman.",
+            "zh": "向你媽媽學習，她是個誠實而且勤勞的女人。"
+          }
+        ]
+      },
+      {
+        "phrase": "take up",
+        "pos": "v.",
+        "zh": "占有（時間，空間）",
+        "syn": "occupy",
+        "emojis": "💼⏳📅🈵",
+        "caption": "工作把時間空間都占滿",
+        "examples": [
+          {
+            "en": "This work will **take up** a lot of my time.",
+            "zh": "這項工作將占去我很多時間。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "take off",
+        "zh": "帶走"
+      },
+      {
+        "en": "come into force",
+        "zh": "生效，開始實行"
+      },
+      {
+        "en": "after the fashion of",
+        "zh": "模仿，跟～一樣"
+      },
+      {
+        "en": "have possession of",
+        "zh": "占有，占領"
+      }
+    ]
+  },
+  {
+    "num": 247,
+    "word": "talk",
+    "ipa": "[tɔk]",
+    "meaning": "v. 講，談論，說服某人做某事",
+    "hook": "核心意象「開口交談」→從對談、大聲講到深入討論",
+    "cards": [
+      {
+        "phrase": "talk up",
+        "pos": "v.",
+        "zh": "大聲而清晰地講",
+        "syn": "speak up",
+        "emojis": "🏫🙋🗣️🔊",
+        "caption": "把聲音往上提大聲直說",
+        "examples": [
+          {
+            "en": "He is afraid to **talk up** when he disagrees with the teacher.",
+            "zh": "當他不認同老師的意見時，他都不敢直說。"
+          }
+        ]
+      },
+      {
+        "phrase": "talk over",
+        "pos": "v.",
+        "zh": "討論",
+        "syn": "discuss",
+        "emojis": "👥💬🔄📋",
+        "caption": "把事情翻來覆去好好討論",
+        "examples": [
+          {
+            "en": "I suggest we **talk the matter over** in earnest.",
+            "zh": "我建議，我們認真討論一下這件事。【in earnest adv. 認真地，誠摯地】"
+          }
+        ]
+      },
+      {
+        "phrase": "talk to",
+        "pos": "v.",
+        "zh": "和～談話",
+        "syn": "speak to",
+        "emojis": "🗣️➡️👦😠",
+        "caption": "朝著對方開口談話",
+        "examples": [
+          {
+            "en": "Don't **talk to** that rough boy any more.",
+            "zh": "不要和那個粗野的男孩再談下去了。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "speak to",
+        "zh": "對～說，談論，提及"
+      },
+      {
+        "en": "prevail on/upon",
+        "zh": "勸說；說服"
+      },
+      {
+        "en": "deliver oneself of",
+        "zh": "講，表達"
+      }
+    ]
+  },
+  {
+    "num": 248,
+    "word": "talk",
+    "ipa": "[tɔk]",
+    "meaning": "v. 講，談論，說服某人做某事",
+    "hook": "講話的力量→說服人、壓倒對方，或傳遍全城成話題",
+    "cards": [
+      {
+        "phrase": "talk into = talk round",
+        "pos": "v.",
+        "zh": "說服（某人）做（某事）",
+        "syn": "persuade",
+        "emojis": "🗣️🧠➡️🚗",
+        "caption": "把人說動繞進自己想法",
+        "examples": [
+          {
+            "en": "Can you **talk your father into** buying a new car?",
+            "zh": "你能說服父親買一輛新車嗎？"
+          }
+        ]
+      },
+      {
+        "phrase": "talk of the town",
+        "pos": "n.",
+        "zh": "家喻戶曉的事情，大家談論的話題。",
+        "syn": "hot topic",
+        "emojis": "🏆🏘️🗣️💬",
+        "caption": "全城街坊都在熱議的話題",
+        "examples": [
+          {
+            "en": "His success has become the **talk of the town**.",
+            "zh": "他的成功已成為大家談論的話題。"
+          }
+        ]
+      },
+      {
+        "phrase": "talk down",
+        "pos": "v.",
+        "zh": "高聲壓過（別人的話）",
+        "syn": "outshout",
+        "emojis": "🗣️📢⬇️🤐",
+        "caption": "大聲壓低對方的音量",
+        "examples": [
+          {
+            "en": "He tried to argue back but his opponent **talked him down**.",
+            "zh": "他想反駁，但他的對手高聲壓倒了他的話。"
+          }
+        ]
+      },
+      {
+        "phrase": "talk of/about",
+        "pos": "v.",
+        "zh": "談到，說到",
+        "syn": "mention",
+        "emojis": "👥💬❓💭",
+        "caption": "圍繞著某件事來談論",
+        "examples": [
+          {
+            "en": "What are you **talking of/about**?",
+            "zh": "你們正談論什麼？"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "win over",
+        "zh": "爭取過來，拉過來；戰勝"
+      },
+      {
+        "en": "refer to",
+        "zh": "談到，提到"
+      },
+      {
+        "en": "talk down to (sb.)",
+        "zh": "用高人一等的口氣對人說話"
+      },
+      {
+        "en": "a household word",
+        "zh": "人人皆知的詞語，家喻戶曉的字"
+      }
+    ]
+  },
+  {
+    "num": 249,
+    "word": "tell",
+    "ipa": "[tɛl]",
+    "meaning": "vi. 講述，洩密，辨別",
+    "hook": "核心「數說、分辨」→把事情說出來是告密，分清楚是辨別",
+    "cards": [
+      {
+        "phrase": "tell (up) on",
+        "pos": "v.",
+        "zh": "告密",
+        "syn": "snitch",
+        "emojis": "🤫👉🏫🗣️",
+        "caption": "偷偷向老師打小報告",
+        "examples": [
+          {
+            "en": "I'll **tell on** you when the teacher gets back.",
+            "zh": "老師回來時，我將把你的事告訴老師。"
+          }
+        ]
+      },
+      {
+        "phrase": "tell from/apart",
+        "pos": "v.",
+        "zh": "識別，辨識",
+        "syn": "distinguish",
+        "emojis": "🔵🟢🔍👀",
+        "caption": "把藍跟綠區分開來",
+        "examples": [
+          {
+            "en": "Some people can't **tell** blue **from** green.",
+            "zh": "在些人分辨不出藍色與綠色。"
+          }
+        ]
+      },
+      {
+        "phrase": "tell off",
+        "pos": "v.",
+        "zh": "訓斥，斥責",
+        "syn": "scold",
+        "emojis": "⏰👔😤👉",
+        "caption": "遲到被主任指著痛罵",
+        "examples": [
+          {
+            "en": "The director **told** Jim **off** for being late be work again.",
+            "zh": "吉姆上班時又遲到了，受到主任的訓斥。"
+          }
+        ]
+      },
+      {
+        "phrase": "tell by",
+        "pos": "v.",
+        "zh": "根據～判斷",
+        "syn": "judge by",
+        "emojis": "😏👀🕵️💡",
+        "caption": "憑表情細節一眼看穿",
+        "examples": [
+          {
+            "en": "I could **tell by** his look that he had something up his sleeve.",
+            "zh": "我可以從他的表情看出他必有妙計。【have something up one's sleeve 心中有妙計，暗中有應急的計畫】"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "distinguish from",
+        "zh": "區別，識別"
+      },
+      {
+        "en": "let out",
+        "zh": "洩漏"
+      },
+      {
+        "en": "judge by/from",
+        "zh": "由～判斷"
+      },
+      {
+        "en": "bawl against",
+        "zh": "斥責"
+      }
+    ]
+  },
+  {
+    "num": 250,
+    "word": "think",
+    "ipa": "[θɪŋk]",
+    "meaning": "v. 想，思索",
+    "hook": "核心「動腦思索」→想出點子、徹底想通與三思後行",
+    "cards": [
+      {
+        "phrase": "think out/up",
+        "pos": "v.",
+        "zh": "想出，推想出",
+        "syn": "devise",
+        "emojis": "🧠💡🧩✅",
+        "caption": "絞盡腦汁想出好點子",
+        "examples": [
+          {
+            "en": "I must **think out** a way of solving the problem.",
+            "zh": "我必須想出一個解決這個問題的辦法。"
+          }
+        ]
+      },
+      {
+        "phrase": "think through",
+        "pos": "v.",
+        "zh": "想通，想透，徹底考慮",
+        "syn": "analyze",
+        "emojis": "🤔🔍➡️🔓",
+        "caption": "從頭到尾徹底想通透",
+        "examples": [
+          {
+            "en": "You must **think a problem through** before acting.",
+            "zh": "在採取行動之前你必須將問題考慮清楚。"
+          }
+        ]
+      },
+      {
+        "phrase": "think of",
+        "pos": "v.",
+        "zh": "想像；想出",
+        "syn": "imagine",
+        "emojis": "👩❓💭🤷",
+        "caption": "腦海裡浮現想像畫面",
+        "examples": [
+          {
+            "en": "Can you **think of** why she should do such a thing?",
+            "zh": "你能想像得出她為什麼該做這樣一件事嗎？"
+          }
+        ]
+      },
+      {
+        "phrase": "think twice",
+        "pos": "v.",
+        "zh": "再三考慮，猶豫",
+        "syn": "hesitate",
+        "emojis": "🧠2️⃣⚖️🛑",
+        "caption": "決定前先踩煞車想兩遍",
+        "examples": [
+          {
+            "en": "You need to **think twice** before you make a decision.",
+            "zh": "在做出決定以前，你需要三思。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "think about",
+        "zh": "考慮"
+      },
+      {
+        "en": "figure out",
+        "zh": "想通，理解"
+      },
+      {
+        "en": "Look before you leap.",
+        "zh": "三思而後行"
+      },
+      {
+        "en": "in one's mind's eye",
+        "zh": "在想像之中"
+      }
+    ]
+  },
+  {
+    "num": 251,
+    "word": "throw",
+    "ipa": "[θro]",
+    "meaning": "v. 扔，拋",
+    "hook": "核心動作「用力拋開」→甩掉追兵、丟掉機會、辭掉工作",
+    "cards": [
+      {
+        "phrase": "throw off",
+        "pos": "v.",
+        "zh": "擺脫掉",
+        "syn": "shake off",
+        "emojis": "🏃💨🕵️❌",
+        "caption": "用力甩開身後的跟蹤",
+        "examples": [
+          {
+            "en": "She finds it difficult to **throw off** her pursuers.",
+            "zh": "她發現很難擺脫追求她的人。"
+          }
+        ]
+      },
+      {
+        "phrase": "throw away",
+        "pos": "v.",
+        "zh": "因愚蠢或疏忽而失去或放棄",
+        "syn": "squander",
+        "emojis": "🌟🎟️🗑️🤦",
+        "caption": "把好機會當垃圾扔掉",
+        "examples": [
+          {
+            "en": "He has **thrown away** a good opportunity.",
+            "zh": "他已經失去了一個良好的機會。"
+          }
+        ]
+      },
+      {
+        "phrase": "throw out",
+        "pos": "v.",
+        "zh": "逐出，排斥",
+        "syn": "expel",
+        "emojis": "🏠🚪🦵😡",
+        "caption": "把人直接趕出門外",
+        "examples": [
+          {
+            "en": "We'll **throw** him **out** of the club.",
+            "zh": "我們將把他逐出俱樂部。"
+          }
+        ]
+      },
+      {
+        "phrase": "throw up",
+        "pos": "v.",
+        "zh": "辭職",
+        "syn": "quit",
+        "emojis": "🥱💻📄👋",
+        "caption": "受夠無聊把工作甩手辭掉",
+        "examples": [
+          {
+            "en": "My job was very boring, so I **threw it up** last week.",
+            "zh": "我的工作枯燥無味，所以我上星期就辭掉了。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "cast away/aside",
+        "zh": "丟掉，拋棄"
+      },
+      {
+        "en": "resign office",
+        "zh": "辭職"
+      },
+      {
+        "en": "fling off",
+        "zh": "擺脫；遺棄"
+      },
+      {
+        "en": "chuck away",
+        "zh": "扔掉，失去（機會）"
+      }
+    ]
+  },
+  {
+    "num": 252,
+    "word": "turn",
+    "ipa": "[tɜn]",
+    "meaning": "v. 旋轉，轉變，反對，致力於",
+    "hook": "核心「轉動方向」→轉身調頭、翻船轉變、或轉而對立",
+    "cards": [
+      {
+        "phrase": "turn against/on",
+        "pos": "v.",
+        "zh": "對～採取敵對態度，反抗",
+        "syn": "oppose",
+        "emojis": "🤝🔄😠⚔️",
+        "caption": "轉頭倒戈變成敵對",
+        "examples": [
+          {
+            "en": "He **turned against** his best friends.",
+            "zh": "他對最好的朋友也採取了敵對態度。"
+          }
+        ]
+      },
+      {
+        "phrase": "turn to",
+        "pos": "v.",
+        "zh": "致力於，專心於；開始行動",
+        "syn": "focus on",
+        "emojis": "🧠➡️📚✍️",
+        "caption": "把心思轉向專心讀書",
+        "examples": [
+          {
+            "en": "You should **turn** your thoughts **to** study.",
+            "zh": "你應該專心用功讀書。"
+          }
+        ]
+      },
+      {
+        "phrase": "turn over",
+        "pos": "v.",
+        "zh": "翻轉",
+        "syn": "capsize",
+        "emojis": "⚖️⛵🔄🌊",
+        "caption": "重心一歪船身整個翻覆",
+        "examples": [
+          {
+            "en": "A sudden shift in weight caused the boat to **turn over**.",
+            "zh": "重量的突然轉移使船翻了。"
+          }
+        ]
+      },
+      {
+        "phrase": "turn into",
+        "pos": "v.",
+        "zh": "變成，譯成",
+        "syn": "translate",
+        "emojis": "🀄🔄🔤📖",
+        "caption": "把中文轉換變成英文",
+        "examples": [
+          {
+            "en": "**Turn** the following Chinese **into** English.",
+            "zh": "將下列中文譯成英語。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "turn around",
+        "zh": "轉向，轉身"
+      },
+      {
+        "en": "turn round",
+        "zh": "旋轉"
+      },
+      {
+        "en": "on the turn",
+        "zh": "正在轉變中"
+      },
+      {
+        "en": "devote to",
+        "zh": "致力於"
+      }
+    ]
+  },
+  {
+    "num": 253,
+    "word": "under",
+    "ipa": "[ˈʌndɚ]",
+    "meaning": "prep. 在～之下，在～之內  adv. 在下",
+    "hook": "核心「被壓在底下」→壓住火勢是控制，壓在名下是歸類",
+    "cards": [
+      {
+        "phrase": "under consideration",
+        "pos": "adj.",
+        "zh": "在～考慮下，考慮中的",
+        "syn": "being reviewed",
+        "emojis": "📄🔍🤔🏢",
+        "caption": "提案放在案下審慎考慮",
+        "examples": [
+          {
+            "en": "Your proposals are still **under consideration** by the company.",
+            "zh": "你的提案公司仍在考慮之中。"
+          },
+          {
+            "en": "The matter is at present **under consideration** by him.",
+            "zh": "那件事他目前正在考慮中。"
+          }
+        ]
+      },
+      {
+        "phrase": "keep under",
+        "pos": "v.",
+        "zh": "控制，抑制",
+        "syn": "suppress",
+        "emojis": "🚒💦🔥⬇️",
+        "caption": "把猛烈火勢壓制在底下",
+        "examples": [
+          {
+            "en": "The firemen battled against the flames for several hours before **keeping** them **under**.",
+            "zh": "消防隊員跟大火搏鬥了幾個小時才把火勢控制住。"
+          },
+          {
+            "en": "The old man **kept** his feelings **under** for too long.",
+            "zh": "老人長期以來就抑制住自己的感情。"
+          }
+        ]
+      },
+      {
+        "phrase": "bring under",
+        "pos": "v.",
+        "zh": "包括在內；分類在～之下",
+        "syn": "categorize",
+        "emojis": "📑📂🗂️⬇️",
+        "caption": "把重點收編在標題之下",
+        "examples": [
+          {
+            "en": "Your suggestions can be **brought under** four headings.",
+            "zh": "你的建議可包括在四個項目內。"
+          },
+          {
+            "en": "The point to discuss can be **brought under** three main headings.",
+            "zh": "所討論的重點可以歸類為三個主要項目。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "count in=take in",
+        "zh": "包括"
+      },
+      {
+        "en": "choke back",
+        "zh": "抑制，克制"
+      },
+      {
+        "en": "take account of",
+        "zh": "對～加以考慮"
+      },
+      {
+        "en": "keep down",
+        "zh": "抑制，控制"
+      }
+    ]
+  },
+  {
+    "num": 254,
+    "word": "up",
+    "ipa": "[ʌp]",
+    "meaning": "adv. 向上，起床，靠近地，停住",
+    "hook": "核心「往上、到盡頭」→升起起床、物價飆高、走到跟前停住",
+    "cards": [
+      {
+        "phrase": "get up",
+        "pos": "v.",
+        "zh": "（使）起床",
+        "syn": "rise",
+        "emojis": "⏰🛏️🧍☀️",
+        "caption": "五點鬧鐘一響跳起床",
+        "examples": [
+          {
+            "en": "Please **get up** at five tomorrow.",
+            "zh": "明天請五點起床。"
+          }
+        ]
+      },
+      {
+        "phrase": "keep up",
+        "pos": "v.",
+        "zh": "居高不下，不低落；維持",
+        "syn": "stay high",
+        "emojis": "🏷️📈🔥📆",
+        "caption": "物價全年維持在高點",
+        "examples": [
+          {
+            "en": "Prices have **kept up** all the year.",
+            "zh": "全年物價一直居高不下。"
+          }
+        ]
+      },
+      {
+        "phrase": "come up",
+        "pos": "v.",
+        "zh": "走近",
+        "syn": "approach",
+        "emojis": "👣👂👀🚶",
+        "caption": "身後腳步聲越來越靠近",
+        "examples": [
+          {
+            "en": "I could hear footsteps **coming up** behind me.",
+            "zh": "我聽見身後的腳步聲愈來愈近。"
+          }
+        ]
+      },
+      {
+        "phrase": "pull up",
+        "pos": "v.",
+        "zh": "停止",
+        "syn": "halt",
+        "emojis": "🚗💨🚦🛑",
+        "caption": "看見紅燈把車拉住停下",
+        "examples": [
+          {
+            "en": "The car **pulled up** when the light turned red.",
+            "zh": "紅燈亮時，那輛轎車停了下來。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "go up",
+        "zh": "升起"
+      },
+      {
+        "en": "run up",
+        "zh": "高（價格），提高"
+      },
+      {
+        "en": "make up to",
+        "zh": "接近"
+      },
+      {
+        "en": "seize up",
+        "zh": "(突然)停止；卡住"
+      }
+    ]
+  }
+]

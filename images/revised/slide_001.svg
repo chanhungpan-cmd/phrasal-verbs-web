@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" font-family="'Segoe UI','Microsoft JhengHei',sans-serif">
+  <defs>
+    <linearGradient id="sky1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#BDEBD3"/><stop offset="1" stop-color="#F1FBF5"/></linearGradient>
+    <linearGradient id="sky2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFC9A8"/><stop offset="1" stop-color="#FFF1E8"/></linearGradient>
+    <linearGradient id="hd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1E8A5F"/><stop offset="1" stop-color="#145C41"/></linearGradient>
+    <filter id="sh" x="-5%" y="-5%" width="110%" height="115%"><feDropShadow dx="0" dy="6" stdDeviation="7" flood-opacity="0.14"/></filter>
+    <clipPath id="c1"><rect x="36" y="250" width="352" height="360" rx="24"/></clipPath>
+    <clipPath id="c2"><rect x="412" y="250" width="352" height="360" rx="24"/></clipPath>
+  </defs>
+
+  <rect width="800" height="1000" rx="28" fill="#FFFAF0"/>
+
+  <!-- HEADER -->
+  <rect x="36" y="32" width="728" height="170" rx="24" fill="url(#hd)" filter="url(#sh)"/>
+  <text x="64" y="112" font-size="72" font-weight="800" fill="#fff">abide</text>
+  <text x="64" y="146" font-size="20" fill="#C9F5DF">[əˈbaɪd]  ·  vi. 堅持、遵守   vt. 忍受、容忍</text>
+  <!-- mnemonic ribbon -->
+  <rect x="64" y="160" width="672" height="30" rx="15" fill="#FFE27A"/>
+  <text x="400" y="181" text-anchor="middle" font-size="16" font-weight="700" fill="#5A4300">🧠 記憶口訣：a + BIDE（停留）＝ 站著不動 → 守住規則 / 硬撐著忍</text>
+  <!-- stay-put anchor icon -->
+  <g transform="translate(640,52)">
+    <circle cx="48" cy="48" r="44" fill="#fff" opacity="0.15"/>
+    <circle cx="48" cy="26" r="7" fill="none" stroke="#fff" stroke-width="4"/>
+    <line x1="48" y1="33" x2="48" y2="76" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+    <line x1="34" y1="44" x2="62" y2="44" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+    <path d="M20 64 Q22 84 48 84 Q74 84 76 64" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+  </g>
+
+  <!-- connectors -->
+  <path d="M250 202 L250 236" stroke="#1E8A5F" stroke-width="4" stroke-dasharray="2 8" stroke-linecap="round"/>
+  <path d="M550 202 L550 236" stroke="#E8590C" stroke-width="4" stroke-dasharray="2 8" stroke-linecap="round"/>
+
+  <!-- ============ SCENE 1: abide by ============ -->
+  <g filter="url(#sh)">
+    <rect x="36" y="250" width="352" height="360" rx="24" fill="url(#sky1)"/>
+  </g>
+  <g clip-path="url(#c1)">
+    <!-- sun -->
+    <circle cx="330" cy="300" r="34" fill="#FFE27A"/>
+    <!-- hills -->
+    <path d="M36 500 Q140 440 240 490 T388 470 L388 610 L36 610 Z" fill="#8FD6B0"/>
+    <rect x="36" y="520" width="352" height="90" fill="#5DB98A"/>
+    <!-- big signpost RULES -->
+    <rect x="258" y="360" width="16" height="170" rx="4" fill="#8B5A2B"/>
+    <path d="M150 372 H312 L330 392 L312 412 H150 Z" fill="#fff" stroke="#1E8A5F" stroke-width="4"/>
+    <text x="236" y="400" text-anchor="middle" font-size="22" font-weight="800" fill="#145C41">THE RULES</text>
+    <path d="M200 428 H330 V462 H200 L184 445 Z" fill="#fff" stroke="#1E8A5F" stroke-width="3"/>
+    <text x="262" y="452" text-anchor="middle" font-size="15" font-weight="700" fill="#145C41">合約 · 規定</text>
+    <!-- character standing firmly BY the sign -->
+    <g transform="translate(120,400)">
+      <!-- shadow -->
+      <ellipse cx="40" cy="132" rx="42" ry="9" fill="#000" opacity="0.15"/>
+      <!-- legs planted -->
+      <rect x="18" y="86" width="16" height="44" rx="6" fill="#2D4A7C"/>
+      <rect x="46" y="86" width="16" height="44" rx="6" fill="#2D4A7C"/>
+      <ellipse cx="22" cy="132" rx="14" ry="7" fill="#3B2A1A"/>
+      <ellipse cx="58" cy="132" rx="14" ry="7" fill="#3B2A1A"/>
+      <!-- body -->
+      <rect x="10" y="40" width="60" height="56" rx="18" fill="#3B82F6"/>
+      <!-- arm saluting -->
+      <path d="M68 52 Q92 44 88 22" fill="none" stroke="#3B82F6" stroke-width="14" stroke-linecap="round"/>
+      <circle cx="88" cy="18" r="8" fill="#FFD7B0"/>
+      <path d="M12 54 Q-6 66 4 86" fill="none" stroke="#3B82F6" stroke-width="14" stroke-linecap="round"/>
+      <circle cx="4" cy="88" r="8" fill="#FFD7B0"/>
+      <!-- head -->
+      <circle cx="40" cy="22" r="22" fill="#FFD7B0"/>
+      <path d="M18 18 Q40 -10 62 18 Q40 6 18 18Z" fill="#4A2C17"/>
+      <circle cx="32" cy="24" r="2.6" fill="#222"/><circle cx="48" cy="24" r="2.6" fill="#222"/>
+      <path d="M32 33 Q40 40 48 33" fill="none" stroke="#B3261E" stroke-width="2.4" stroke-linecap="round"/>
+      <!-- hat -->
+      <path d="M16 12 Q40 -14 64 12 Z" fill="#1E8A5F"/>
+      <rect x="14" y="10" width="52" height="6" rx="3" fill="#145C41"/>
+    </g>
+    <!-- roots/anchor lines: stays put -->
+    <path d="M128 536 l-12 14 M150 538 l-4 16 M170 538 l6 14 M190 536 l14 12" stroke="#2F8F63" stroke-width="3" stroke-linecap="round"/>
+    <!-- check badge -->
+    <circle cx="344" cy="560" r="26" fill="#FFB703" stroke="#fff" stroke-width="4"/>
+    <path d="M332 560 l9 10 l18 -20" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- label strip in scene -->
+    <rect x="36" y="250" width="200" height="36" rx="0" fill="#145C41"/>
+    <text x="136" y="274" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">🧍 站在規則旁邊＝遵守</text>
+  </g>
+  <rect x="36" y="250" width="352" height="360" rx="24" fill="none" stroke="#fff" stroke-width="4"/>
+
+  <!-- text under scene 1 -->
+  <g transform="translate(36,626)">
+    <text x="4" y="40" font-size="44" font-weight="800" fill="#145C41">abide <tspan fill="#E8A700">by</tspan></text>
+    <rect x="4" y="52" width="108" height="34" rx="17" fill="#1E8A5F"/>
+    <text x="58" y="76" text-anchor="middle" font-size="19" font-weight="700" fill="#fff">v. 遵守</text>
+    <rect x="124" y="52" width="228" height="34" rx="17" fill="#DFF5E9"/>
+    <text x="238" y="76" text-anchor="middle" font-size="15" font-weight="700" fill="#145C41">≈ obey / follow</text>
+    <rect x="0" y="102" width="352" height="116" rx="16" fill="#fff" stroke="#BDEBD3" stroke-width="2"/>
+    <text x="16" y="132" font-size="16" fill="#222">We must <tspan font-weight="800" fill="#1E8A5F">abide by</tspan> the contract.</text>
+    <text x="16" y="154" font-size="15" fill="#555">我們必須信守合約。</text>
+    <line x1="16" y1="166" x2="336" y2="166" stroke="#E5F3EA" stroke-width="2"/>
+    <text x="16" y="192" font-size="16" fill="#222">I <tspan font-weight="800" fill="#1E8A5F">abide by</tspan> what I said.</text>
+    <text x="16" y="212" font-size="15" fill="#555">我講過的話是算數的。</text>
+  </g>
+
+  <!-- ============ SCENE 2: can't abide ============ -->
+  <g filter="url(#sh)">
+    <rect x="412" y="250" width="352" height="360" rx="24" fill="url(#sky2)"/>
+  </g>
+  <g clip-path="url(#c2)">
+    <!-- room floor -->
+    <rect x="412" y="520" width="352" height="90" fill="#F4B58F"/>
+    <!-- speaker stack -->
+    <g transform="translate(450,380)">
+      <rect x="0" y="0" width="86" height="150" rx="12" fill="#2B2B38"/>
+      <circle cx="43" cy="46" r="22" fill="#44445A"/><circle cx="43" cy="46" r="9" fill="#8A8AA8"/>
+      <circle cx="43" cy="104" r="30" fill="#44445A"/><circle cx="43" cy="104" r="14" fill="#8A8AA8"/>
+    </g>
+    <!-- sound waves -->
+    <g fill="none" stroke="#E8590C" stroke-width="6" stroke-linecap="round">
+      <path d="M550 420 Q574 454 550 488"/><path d="M572 404 Q608 454 572 504"/><path d="M596 388 Q642 454 596 520"/>
+    </g>
+    <text x="620" y="388" font-size="26" font-weight="800" fill="#B3261E" transform="rotate(-12 620 388)">BLAH!</text>
+    <text x="660" y="436" font-size="20" font-weight="800" fill="#E8590C" transform="rotate(10 660 436)">BANG!!</text>
+    <!-- suffering character -->
+    <g transform="translate(640,430)">
+      <ellipse cx="34" cy="100" rx="38" ry="8" fill="#000" opacity="0.15"/>
+      <rect x="8" y="40" width="52" height="54" rx="18" fill="#F97316"/>
+      <rect x="14" y="90" width="14" height="14" rx="5" fill="#2D4A7C"/><rect x="40" y="90" width="14" height="14" rx="5" fill="#2D4A7C"/>
+      <circle cx="34" cy="22" r="24" fill="#FFD7B0"/>
+      <path d="M10 18 Q34 -12 58 18 Q34 4 10 18Z" fill="#4A2C17"/>
+      <!-- squeezed eyes -->
+      <path d="M20 24 L30 20 M20 20 L30 24" stroke="#222" stroke-width="3" stroke-linecap="round"/>
+      <path d="M38 20 L48 24 M38 24 L48 20" stroke="#222" stroke-width="3" stroke-linecap="round"/>
+      <path d="M24 38 Q34 30 44 38" fill="none" stroke="#B3261E" stroke-width="3" stroke-linecap="round"/>
+      <!-- hands on ears -->
+      <circle cx="6" cy="26" r="11" fill="#FFD7B0" stroke="#E0A878" stroke-width="2"/>
+      <circle cx="62" cy="26" r="11" fill="#FFD7B0" stroke="#E0A878" stroke-width="2"/>
+      <path d="M8 48 Q-2 40 4 36" fill="none" stroke="#F97316" stroke-width="10" stroke-linecap="round"/>
+      <path d="M60 48 Q70 40 64 36" fill="none" stroke="#F97316" stroke-width="10" stroke-linecap="round"/>
+      <!-- sweat -->
+      <path d="M62 0 q4 8 0 11 q-4 -3 0 -11Z" fill="#60A5FA"/>
+    </g>
+    <!-- running away arrow: can't STAY put -->
+    <path d="M690 540 H610" stroke="#B3261E" stroke-width="5" stroke-dasharray="3 9" stroke-linecap="round"/>
+    <path d="M618 530 L602 540 L618 550" fill="none" stroke="#B3261E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- no-entry badge -->
+    <circle cx="730" cy="570" r="26" fill="#E5383B" stroke="#fff" stroke-width="4"/>
+    <path d="M718 558 L742 582 M742 558 L718 582" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+    <rect x="412" y="250" width="214" height="36" fill="#B3261E"/>
+    <text x="519" y="274" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">🙉 待不下去＝無法忍受</text>
+  </g>
+  <rect x="412" y="250" width="352" height="360" rx="24" fill="none" stroke="#fff" stroke-width="4"/>
+
+  <g transform="translate(412,626)">
+    <text x="4" y="40" font-size="44" font-weight="800" fill="#7A2E0E">can’t <tspan fill="#E8590C">abide</tspan></text>
+    <rect x="4" y="52" width="138" height="34" rx="17" fill="#E8590C"/>
+    <text x="73" y="76" text-anchor="middle" font-size="19" font-weight="700" fill="#fff">v. 無法忍受</text>
+    <rect x="154" y="52" width="198" height="34" rx="17" fill="#FFE4D3"/>
+    <text x="253" y="76" text-anchor="middle" font-size="15" font-weight="700" fill="#7A2E0E">≈ can’t stand</text>
+    <rect x="0" y="102" width="352" height="116" rx="16" fill="#fff" stroke="#FFC9A8" stroke-width="2"/>
+    <text x="16" y="132" font-size="16" fill="#222">I <tspan font-weight="800" fill="#E8590C">can’t abide</tspan> loud noise.</text>
+    <text x="16" y="154" font-size="15" fill="#555">我忍受不了吵雜聲。</text>
+    <line x1="16" y1="166" x2="336" y2="166" stroke="#FFE9DB" stroke-width="2"/>
+    <text x="16" y="192" font-size="15" fill="#222">I <tspan font-weight="800" fill="#E8590C">can’t abide</tspan> people who keep me waiting.</text>
+    <text x="16" y="212" font-size="15" fill="#555">我無法忍受叫我久等的人。</text>
+  </g>
+
+  <!-- RELATED -->
+  <g transform="translate(36,868)" filter="url(#sh)">
+    <rect width="728" height="100" rx="20" fill="#fff" stroke="#D7EBDF" stroke-width="2"/>
+    <rect x="18" y="12" width="110" height="26" rx="13" fill="#DFF5E9"/>
+    <text x="73" y="30" text-anchor="middle" font-size="14" font-weight="700" fill="#145C41">🔗 相關片語</text>
+    <g font-size="16" font-weight="700">
+      <text x="24" y="66" fill="#1E8A5F">keep one’s word <tspan font-weight="400" fill="#555">遵守諾言</tspan></text>
+      <text x="24" y="90" fill="#1E8A5F">comply with <tspan font-weight="400" fill="#555">遵守、遵照</tspan></text>
+      <text x="390" y="66" fill="#E8590C">put up with <tspan font-weight="400" fill="#555">忍受、容忍</tspan></text>
+      <text x="390" y="90" fill="#E8590C">suffer from <tspan font-weight="400" fill="#555">忍受、遭受</tspan></text>
+    </g>
+  </g>
+</svg>

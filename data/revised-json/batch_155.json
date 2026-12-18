@@ -1,0 +1,1030 @@
+[
+  {
+    "num": 155,
+    "word": "keep",
+    "ipa": "[kip]",
+    "meaning": "v. 保持，保存，遵守，經營，維持",
+    "hook": "雙手緊握不放＝守住、留住、持續下去",
+    "cards": [
+      {
+        "phrase": "keep a straight face",
+        "pos": "v.",
+        "zh": "板著臉",
+        "syn": "stay serious",
+        "emojis": "😐🤐🎭",
+        "caption": "面無表情憋住笑意",
+        "examples": [
+          {
+            "en": "He **kept a straight face** while he was telling his story.",
+            "zh": "他板著面孔講述自己的故事。"
+          }
+        ]
+      },
+      {
+        "phrase": "keep after",
+        "pos": "v.",
+        "zh": "不停地追趕",
+        "syn": "chase",
+        "emojis": "👮🏃💨",
+        "caption": "緊跟在後不停追趕",
+        "examples": [
+          {
+            "en": "The police **kept after** the criminal until at last they caught him.",
+            "zh": "警察不停地追趕犯人，直到最後逮住了他。"
+          }
+        ]
+      },
+      {
+        "phrase": "keep an eye on",
+        "pos": "v.",
+        "zh": "照料",
+        "syn": "watch",
+        "emojis": "👀👶🫶",
+        "caption": "目光緊盯細心照看",
+        "examples": [
+          {
+            "en": "Please **keep an eye on** my child while I'm away.",
+            "zh": "我不在時，請你幫我照看一下孩子。"
+          }
+        ]
+      },
+      {
+        "phrase": "keep at",
+        "pos": "v.",
+        "zh": "繼續，堅持做",
+        "syn": "persist in",
+        "emojis": "🧪🔬💪",
+        "caption": "守在工作旁堅持做",
+        "examples": [
+          {
+            "en": "They **kept at** it, until they succeeded in their experiment.",
+            "zh": "他們堅持不懈，直到試驗成功。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "keep about/around",
+        "zh": "隨手可得"
+      },
+      {
+        "en": "at hand",
+        "zh": "在手邊"
+      },
+      {
+        "en": "chase after",
+        "zh": "追趕"
+      },
+      {
+        "en": "insist on",
+        "zh": "堅持"
+      }
+    ]
+  },
+  {
+    "num": 156,
+    "word": "keep",
+    "ipa": "[kip]",
+    "meaning": "v. 保持，保存，遵守，經營，維持",
+    "hook": "keep 加上方向副詞＝保持距離或守住界線",
+    "cards": [
+      {
+        "phrase": "keep away from",
+        "pos": "v.",
+        "zh": "不要接近，遠離，避開",
+        "syn": "avoid",
+        "emojis": "🐕🚫🚶",
+        "caption": "保持距離遠離危險",
+        "examples": [
+          {
+            "en": "You'd better **keep away from** the dog.",
+            "zh": "你最好不要靠近那條狗。"
+          },
+          {
+            "en": "He **keeps away from** liquor and tobacco.",
+            "zh": "他不沾煙酒。"
+          }
+        ]
+      },
+      {
+        "phrase": "keep clear of",
+        "pos": "v.",
+        "zh": "避開，不接觸",
+        "syn": "steer clear of",
+        "emojis": "🚧🚶↩️",
+        "caption": "繞開障礙不與接觸",
+        "examples": [
+          {
+            "en": "You should **keep clear of** that fellow.",
+            "zh": "你應當避開那傢伙。"
+          }
+        ]
+      },
+      {
+        "phrase": "keep back",
+        "pos": "v.",
+        "zh": "阻止",
+        "syn": "hold back",
+        "emojis": "🧱🌊✋",
+        "caption": "擋在後方阻止前進",
+        "examples": [
+          {
+            "en": "Dykes **keep back** the floodwater.",
+            "zh": "堤坊攔住洪水。"
+          }
+        ]
+      },
+      {
+        "phrase": "keep company",
+        "pos": "v.",
+        "zh": "和～交往，陪伴",
+        "syn": "accompany",
+        "emojis": "🤝☕💬",
+        "caption": "留在身旁作伴同行",
+        "examples": [
+          {
+            "en": "He advised me not to **keep** bad **company**.",
+            "zh": "他勸我不要與壞人交往。"
+          },
+          {
+            "en": "I'm glad to **keep** you **company**.",
+            "zh": "我很高興與你作伴。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "keep at arm's length",
+        "zh": "保持一段距離"
+      },
+      {
+        "en": "keep body and soul together",
+        "zh": "僅能維持生活"
+      },
+      {
+        "en": "keep one's distance",
+        "zh": "保持一定距離"
+      },
+      {
+        "en": "from hand to mouth",
+        "zh": "僅能糊口地"
+      }
+    ]
+  },
+  {
+    "num": 157,
+    "word": "keep",
+    "ipa": "[kip]",
+    "meaning": "v. 保持，保存，遵守，經營，維持",
+    "hook": "留住狀態與聯繫＝冷靜、克制、維持聯絡",
+    "cards": [
+      {
+        "phrase": "keep cool",
+        "pos": "v.",
+        "zh": "保持鎮靜",
+        "syn": "stay calm",
+        "emojis": "🧊😌🆘",
+        "caption": "遇險仍保頭腦冷靜",
+        "examples": [
+          {
+            "en": "Try to **keep cool** when you're in danger.",
+            "zh": "遇到危險時要保持冷靜。"
+          }
+        ]
+      },
+      {
+        "phrase": "keep from",
+        "pos": "v.",
+        "zh": "保密；戒除，阻止",
+        "syn": "refrain from",
+        "emojis": "🤫🍷🚫",
+        "caption": "隔絕在外保密戒除",
+        "examples": [
+          {
+            "en": "You'd better **keep** the bad news **from** Mother.",
+            "zh": "你最好不要把這壞消息告訴母親。"
+          },
+          {
+            "en": "He **kept from** alcohol.",
+            "zh": "他戒酒了。"
+          }
+        ]
+      },
+      {
+        "phrase": "keep going",
+        "pos": "v.",
+        "zh": "維持生活",
+        "syn": "survive",
+        "emojis": "🏥💓🔋",
+        "caption": "持續運轉維持生機",
+        "examples": [
+          {
+            "en": "The doctors manage to **keep** him **going**.",
+            "zh": "醫生們設法維持他的生命。"
+          }
+        ]
+      },
+      {
+        "phrase": "keep in contact/touch with",
+        "pos": "v.",
+        "zh": "與～保持聯繫",
+        "syn": "stay in touch",
+        "emojis": "📞🏠💬",
+        "caption": "每週通話維持聯繫",
+        "examples": [
+          {
+            "en": "When I was at college I **kept in touch with** my parents by phoning them every week.",
+            "zh": "我上大學時，每週打一次電話和父母保持聯繫。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "keep in",
+        "zh": "抑制"
+      },
+      {
+        "en": "keep one's head",
+        "zh": "保持冷靜"
+      },
+      {
+        "en": "refrain from",
+        "zh": "戒除；避免"
+      },
+      {
+        "en": "lose touch with",
+        "zh": "和～失去聯絡"
+      }
+    ]
+  },
+  {
+    "num": 158,
+    "word": "keep",
+    "ipa": "[kip]",
+    "meaning": "v. 保持，保存，遵守，經營，維持",
+    "hook": "把承諾、脾氣、想法都「收好留住」",
+    "cards": [
+      {
+        "phrase": "keep out of",
+        "pos": "v.",
+        "zh": "不介入～；不要靠近",
+        "syn": "stay out of",
+        "emojis": "🚧🚫💣",
+        "caption": "置身事外別惹麻煩",
+        "examples": [
+          {
+            "en": "I hope you'll **keep out of** trouble while I'm away.",
+            "zh": "我不在家時，希望你不要惹事。"
+          }
+        ]
+      },
+      {
+        "phrase": "keep one's word",
+        "pos": "v.",
+        "zh": "遵守諾言",
+        "syn": "keep a promise",
+        "emojis": "🤝📜✨",
+        "caption": "說出口的話要守信",
+        "examples": [
+          {
+            "en": "She is a girl who **keeps her word**.",
+            "zh": "她是一個守信用的女孩。"
+          }
+        ]
+      },
+      {
+        "phrase": "keep on",
+        "pos": "v.",
+        "zh": "繼續",
+        "syn": "continue",
+        "emojis": "🗣️🔄⏰",
+        "caption": "接連不斷一直繼續",
+        "examples": [
+          {
+            "en": "He **kept on** talking all the time.",
+            "zh": "他一直說個不停。"
+          }
+        ]
+      },
+      {
+        "phrase": "keep in mind",
+        "pos": "v.",
+        "zh": "記住",
+        "syn": "remember",
+        "emojis": "🧠📌💡",
+        "caption": "放進心裡牢牢記住",
+        "examples": [
+          {
+            "en": "You must **keep in mind** that he is younger than you.",
+            "zh": "你應該記住，他比你年輕。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "keep pace with",
+        "zh": "與～並駕齊驅，不落後"
+      },
+      {
+        "en": "keep one's temper",
+        "zh": "忍住氣，不發火"
+      },
+      {
+        "en": "bear in mind",
+        "zh": "記住"
+      },
+      {
+        "en": "eat one's words",
+        "zh": "食言，收回前言"
+      }
+    ]
+  },
+  {
+    "num": 159,
+    "word": "kick",
+    "ipa": "[kɪk]",
+    "meaning": "v. & n. 踢",
+    "hook": "用力一踢＝反抗踢開、踢掉惡習、還擊",
+    "cards": [
+      {
+        "phrase": "kick against",
+        "pos": "v.",
+        "zh": "不喜歡，反對",
+        "syn": "oppose",
+        "emojis": "💸😤🦵",
+        "caption": "對著踢開表示反對",
+        "examples": [
+          {
+            "en": "The customers are **kicking against** paying such high prices.",
+            "zh": "顧客不肯出這樣的高價。"
+          }
+        ]
+      },
+      {
+        "phrase": "kick it",
+        "pos": "v.",
+        "zh": "戒除不良惡習(如飲酒、抽菸、吸毒等)",
+        "syn": "quit",
+        "emojis": "🚬🦵💪",
+        "caption": "一腳踢掉壞習慣",
+        "examples": [
+          {
+            "en": "He finally **kicked it**; he's in good shape now.",
+            "zh": "他終於改掉了惡習，現在身體很好。"
+          }
+        ]
+      },
+      {
+        "phrase": "kick in",
+        "pos": "v.",
+        "zh": "捐款；死去",
+        "syn": "chip in",
+        "emojis": "🎄🪙🪦",
+        "caption": "把錢投進去或蹬腿",
+        "examples": [
+          {
+            "en": "He said he would **kick in** for the annual Christmas party.",
+            "zh": "他說他要為一年一度的耶誕節晚會捐款。"
+          },
+          {
+            "en": "After a long illness, the old man **kicked in** last night.",
+            "zh": "那位老人久病不癒，昨晚死了。"
+          }
+        ]
+      },
+      {
+        "phrase": "kick back",
+        "pos": "v.",
+        "zh": "回擊",
+        "syn": "strike back",
+        "emojis": "🗣️💢🦵",
+        "caption": "遭攻擊後反踢回去",
+        "examples": [
+          {
+            "en": "You ought to **kick back** at such malicious slander.",
+            "zh": "你應當反擊這種惡毒的污衊。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "be unwilling to",
+        "zh": "不願意"
+      },
+      {
+        "en": "strike back",
+        "zh": "回擊"
+      },
+      {
+        "en": "pass away",
+        "zh": "去世"
+      },
+      {
+        "en": "give up",
+        "zh": "改掉，戒掉"
+      }
+    ]
+  },
+  {
+    "num": 160,
+    "word": "kick",
+    "ipa": "[kɪk]",
+    "meaning": "v. & n. 踢",
+    "hook": "開球起腳＝開始；踢人＝開除；踢起＝惹事",
+    "cards": [
+      {
+        "phrase": "kick off",
+        "pos": "v.",
+        "zh": "開始；發起",
+        "syn": "start",
+        "emojis": "⚽🦵🎤",
+        "caption": "開球一踢正式開場",
+        "examples": [
+          {
+            "en": "We **kicked off** with group singing.",
+            "zh": "我們以合唱開始了演出。"
+          }
+        ]
+      },
+      {
+        "phrase": "kick oneself",
+        "pos": "v.",
+        "zh": "抱怨自己；自責",
+        "syn": "regret",
+        "emojis": "🚂💨🤦",
+        "caption": "錯過班車懊惱自責",
+        "examples": [
+          {
+            "en": "When John missed the train, he **kicked himself** for not having left earlier.",
+            "zh": "約翰沒趕上火車，他埋怨自己沒早點出門。"
+          }
+        ]
+      },
+      {
+        "phrase": "kick out",
+        "pos": "v.",
+        "zh": "(因犯錯誤)開除某人",
+        "syn": "fire",
+        "emojis": "😠👔🚪",
+        "caption": "一腳踢出門外開除",
+        "examples": [
+          {
+            "en": "The worker was **kicked out** because he had offended the manager.",
+            "zh": "那位員工因得罪經理而被開除了。"
+          }
+        ]
+      },
+      {
+        "phrase": "kick up",
+        "pos": "v.",
+        "zh": "惹起(麻煩)；引起(騷亂等)",
+        "syn": "stir up",
+        "emojis": "🌪️😈💥",
+        "caption": "踢起塵土鬧出麻煩",
+        "examples": [
+          {
+            "en": "You have to handle him diplomatically or else he'll **kick up** a lot of trouble.",
+            "zh": "對待他要用點交際技巧，否則他會搗亂的。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "kick up one's heels",
+        "zh": "慶祝；興奮"
+      },
+      {
+        "en": "set out",
+        "zh": "開始，著手"
+      },
+      {
+        "en": "fire out",
+        "zh": "開除"
+      },
+      {
+        "en": "stir up",
+        "zh": "激起，煽動"
+      }
+    ]
+  },
+  {
+    "num": 161,
+    "word": "knock",
+    "ipa": "[nak]",
+    "meaning": "v. 敲，敲打，敲擊，(使)碰撞",
+    "hook": "敲擊碰撞的畫面＝打倒、偶遇、四處碰壁漫遊",
+    "cards": [
+      {
+        "phrase": "knock down",
+        "pos": "v.",
+        "zh": "擊倒；擊敗；撞倒",
+        "syn": "strike down",
+        "emojis": "🥊💥😵",
+        "caption": "一拳重擊打倒在地",
+        "examples": [
+          {
+            "en": "With one blow he **knocked** his assailant **down**.",
+            "zh": "他一拳就把襲擊他的人打倒在地。"
+          }
+        ]
+      },
+      {
+        "phrase": "knock about/around",
+        "pos": "v.",
+        "zh": "漫遊，無目的地遊逛",
+        "syn": "roam about",
+        "emojis": "🌍🎒🚶",
+        "caption": "四處碰撞隨興漫遊",
+        "examples": [
+          {
+            "en": "He has been **knocking about** Africa most of his life.",
+            "zh": "他已經在非洲旅行大半輩子了。"
+          }
+        ]
+      },
+      {
+        "phrase": "knock back",
+        "pos": "v.",
+        "zh": "迅速用光；花費",
+        "syn": "cost",
+        "emojis": "🥃💸🧥",
+        "caption": "仰頭灌酒或大筆花費",
+        "examples": [
+          {
+            "en": "He **knocked back** two glasses of whisky.",
+            "zh": "他一口氣喝光了兩杯威士忌。"
+          },
+          {
+            "en": "How much did your new jacket **knock** you **back**?",
+            "zh": "你那件新夾克花多少錢買的？"
+          }
+        ]
+      },
+      {
+        "phrase": "knock against",
+        "pos": "v.",
+        "zh": "偶然碰到某人",
+        "syn": "run into",
+        "emojis": "🌳🚶💥",
+        "caption": "迎面撞上偶然遇見",
+        "examples": [
+          {
+            "en": "I **knocked against** Mr. Smith in the park this afternoon.",
+            "zh": "今天下午我在公園碰到了史密斯先生。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "knock away",
+        "zh": "不停地敲(門)"
+      },
+      {
+        "en": "roam about",
+        "zh": "漫遊"
+      },
+      {
+        "en": "use up",
+        "zh": "花光，用完"
+      },
+      {
+        "en": "strike down",
+        "zh": "擊倒"
+      }
+    ]
+  },
+  {
+    "num": 162,
+    "word": "knock",
+    "ipa": "[nak]",
+    "meaning": "v. 敲，敲打，敲擊，(使)碰撞",
+    "hook": "敲門叫醒、敲鐘下班、一拳打翻或擊昏",
+    "cards": [
+      {
+        "phrase": "knock up",
+        "pos": "v.",
+        "zh": "敲門把人叫醒",
+        "syn": "wake up",
+        "emojis": "🚪✊⏰",
+        "caption": "清晨敲門把人叫醒",
+        "examples": [
+          {
+            "en": "Will you please **knock** me **up** at 7:30 in the morning?",
+            "zh": "你早上7點半敲門把我叫醒好嗎？"
+          }
+        ]
+      },
+      {
+        "phrase": "knock over",
+        "pos": "v.",
+        "zh": "把～打翻，打倒",
+        "syn": "topple",
+        "emojis": "🥷👊💥",
+        "caption": "一拳揮過打翻在地",
+        "examples": [
+          {
+            "en": "He **knocked** the thief **over** with one blow.",
+            "zh": "他一拳將小偷打翻在地。"
+          }
+        ]
+      },
+      {
+        "phrase": "knock out",
+        "pos": "v.",
+        "zh": "擊昏",
+        "syn": "stun",
+        "emojis": "🤕💫🥊",
+        "caption": "擊中要害當場昏倒",
+        "examples": [
+          {
+            "en": "He received a blow on the head which **knocked** him **out**.",
+            "zh": "他頭上挨了一拳就昏倒了。"
+          }
+        ]
+      },
+      {
+        "phrase": "knock off",
+        "pos": "v.",
+        "zh": "中止(工作)；停工；扣去；減去",
+        "syn": "stop work",
+        "emojis": "⚾🏷️✂️",
+        "caption": "敲鐘收工或砍價扣掉",
+        "examples": [
+          {
+            "en": "Let's **knock off** early today and go to see the ball game.",
+            "zh": "我們今天早點下班去看球賽。"
+          },
+          {
+            "en": "He **knocked off** ten percent from the price.",
+            "zh": "他殺價10%。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "knock off sb.'s feet",
+        "zh": "使人驚慌失措"
+      },
+      {
+        "en": "knock on",
+        "zh": "繼續工作"
+      },
+      {
+        "en": "call it a day",
+        "zh": "今天到此為止，暫停止"
+      },
+      {
+        "en": "work on",
+        "zh": "繼續工作"
+      }
+    ]
+  },
+  {
+    "num": 163,
+    "word": "know",
+    "ipa": "[no]",
+    "meaning": "v. 知道，認識，熟悉",
+    "hook": "心中有數＝知道狀況、滾瓜爛熟、眾所周知",
+    "cards": [
+      {
+        "phrase": "know about/of",
+        "pos": "v.",
+        "zh": "知道～的情況，聽說過",
+        "syn": "hear of",
+        "emojis": "👂🍽️💡",
+        "caption": "聽說消息略知一二",
+        "examples": [
+          {
+            "en": "I didn't **know about** that.",
+            "zh": "我不知道那件事。"
+          },
+          {
+            "en": "I **know of** an excellent little restaurant near by.",
+            "zh": "我知道附近有一家很棒的小餐館。"
+          }
+        ]
+      },
+      {
+        "phrase": "know~backwards",
+        "pos": "v.",
+        "zh": "完全瞭解，倒背如流",
+        "syn": "know thoroughly",
+        "emojis": "🎭📜🔄",
+        "caption": "正背倒背全都熟透",
+        "examples": [
+          {
+            "en": "Every actor ought to **know** his lines **backwards** before he goes on stage.",
+            "zh": "每一位演員在登臺之前都必須背熟臺詞。"
+          }
+        ]
+      },
+      {
+        "phrase": "be known as",
+        "pos": "v.",
+        "zh": "被稱為，以～著名",
+        "syn": "be called",
+        "emojis": "🏛️🏷️🌟",
+        "caption": "以此稱號聞名於世",
+        "examples": [
+          {
+            "en": "He **is known as** a great statesman.",
+            "zh": "眾所皆知他是一位偉大的政治家。"
+          }
+        ]
+      },
+      {
+        "phrase": "be known for",
+        "pos": "v.",
+        "zh": "因～而出名",
+        "syn": "be famous for",
+        "emojis": "🏞️🇹🇼🏆",
+        "caption": "因這特色名揚四海",
+        "examples": [
+          {
+            "en": "Taiwan **is known for** the Sun Moon Lake.",
+            "zh": "台灣以日月潭聞名。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "known from",
+        "zh": "辨別"
+      },
+      {
+        "en": "hear about/of",
+        "zh": "聽說，接到消息"
+      },
+      {
+        "en": "tell from",
+        "zh": "區別"
+      },
+      {
+        "en": "go by the name of",
+        "zh": "被稱為"
+      }
+    ]
+  },
+  {
+    "num": 164,
+    "word": "know",
+    "ipa": "[no]",
+    "meaning": "v. 知道，認識，熟悉",
+    "hook": "摸透繩結懂內情，像手背一樣瞭如指掌",
+    "cards": [
+      {
+        "phrase": "as far as I know",
+        "pos": "conj.",
+        "zh": "據我所知",
+        "syn": "so far as I know",
+        "emojis": "🤔🧭💬",
+        "caption": "就我所知範圍來說",
+        "examples": [
+          {
+            "en": "**As far as I know**, he is honest.",
+            "zh": "據我所知他很誠實。"
+          }
+        ]
+      },
+      {
+        "phrase": "know the ropes",
+        "pos": "v.",
+        "zh": "知道內情",
+        "syn": "know the tricks",
+        "emojis": "⛵🪢🧠",
+        "caption": "摸熟繩索懂得訣竅",
+        "examples": [
+          {
+            "en": "You have to practice many years before you really **know the ropes**.",
+            "zh": "你必須練習多年後，才會真正懂得訣竅。"
+          }
+        ]
+      },
+      {
+        "phrase": "be known to",
+        "pos": "v.",
+        "zh": "為～所知",
+        "syn": "be familiar to",
+        "emojis": "👥📢✨",
+        "caption": "人人皆知他的名聲",
+        "examples": [
+          {
+            "en": "He **is known to** everyone as an honest man.",
+            "zh": "人們都知道他是一位誠實的人。"
+          }
+        ]
+      },
+      {
+        "phrase": "know sth. like the back of one's hand",
+        "pos": "v.",
+        "zh": "對某事/物瞭如指掌",
+        "syn": "know inside out",
+        "emojis": "🚕🗺️🤚",
+        "caption": "熟得像看自己手背",
+        "examples": [
+          {
+            "en": "The taxi driver **knows** the city **like the back of his hand**.",
+            "zh": "計程車司機對這個城市瞭若指掌。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "know sb. by sight",
+        "zh": "會過面，和某人面熟"
+      },
+      {
+        "en": "know sb. by name",
+        "zh": "只知道某人之名字(沒有過會面和交談)"
+      },
+      {
+        "en": "not know whether (one is) coming or going",
+        "zh": "處於非常困惑的狀態"
+      },
+      {
+        "en": "know sth. inside out",
+        "zh": "徹底瞭解某事"
+      }
+    ]
+  },
+  {
+    "num": 165,
+    "word": "lay",
+    "ipa": "[le]",
+    "meaning": "v. 放置",
+    "hook": "把東西放著＝放一邊暫停、放旁邊存錢、放下",
+    "cards": [
+      {
+        "phrase": "lay aside",
+        "pos": "v.",
+        "zh": "暫停某一工作或活動；拋棄",
+        "syn": "put aside",
+        "emojis": "📖🛏️🚭",
+        "caption": "放到一旁暫停戒除",
+        "examples": [
+          {
+            "en": "**Lay aside** your book and go to bed.",
+            "zh": "放下你的書去睡覺吧。"
+          },
+          {
+            "en": "He has **laid aside** the habit of smoking.",
+            "zh": "他已戒菸。"
+          }
+        ]
+      },
+      {
+        "phrase": "lay by",
+        "pos": "v.",
+        "zh": "儲蓄，儲存",
+        "syn": "save up",
+        "emojis": "💵🐷🏖️",
+        "caption": "放著備用慢慢儲蓄",
+        "examples": [
+          {
+            "en": "He **laid** a little money **by** every week till he had enough for a trip to Florida.",
+            "zh": "他每週儲蓄點錢直到足以去佛羅里達旅行為止。"
+          }
+        ]
+      },
+      {
+        "phrase": "lay down",
+        "pos": "v.",
+        "zh": "放下",
+        "syn": "put down",
+        "emojis": "⚔️⬇️🏳️",
+        "caption": "放下武器不再爭戰",
+        "examples": [
+          {
+            "en": "Tell your men to **lay down** their arms. The war is over.",
+            "zh": "告訴你們的人投降吧，戰爭已經結束了。"
+          }
+        ]
+      },
+      {
+        "phrase": "lay down the law",
+        "pos": "v.",
+        "zh": "下命令",
+        "syn": "give orders",
+        "emojis": "🗣️📜👉",
+        "caption": "拍桌定規矩發號施令",
+        "examples": [
+          {
+            "en": "He could usually be found in the center of a small group of people to whom he was **laying down the law**.",
+            "zh": "我們常看到他在一小群人當中發號施令。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "lay about",
+        "zh": "向四面八方出擊"
+      },
+      {
+        "en": "cast away",
+        "zh": "拋棄"
+      },
+      {
+        "en": "save up",
+        "zh": "儲蓄"
+      },
+      {
+        "en": "put down",
+        "zh": "放下"
+      }
+    ]
+  },
+  {
+    "num": 166,
+    "word": "lay",
+    "ipa": "[le]",
+    "meaning": "v. 放置",
+    "hook": "裝好管線供水電、放進倉庫儲藏、湊頭商議",
+    "cards": [
+      {
+        "phrase": "lay on",
+        "pos": "v.",
+        "zh": "供應（煤氣、水電等）；提供",
+        "syn": "supply",
+        "emojis": "🏠💧⚡",
+        "caption": "接上管線供應水電",
+        "examples": [
+          {
+            "en": "The house has water and electricity **laid on**.",
+            "zh": "這座房子有水電供應。"
+          }
+        ]
+      },
+      {
+        "phrase": "lay off",
+        "pos": "v.",
+        "zh": "臨時解雇",
+        "syn": "dismiss temporarily",
+        "emojis": "💼⏸️📦",
+        "caption": "暫時放下工作辭退",
+        "examples": [
+          {
+            "en": "Was John fired or **laid off**?",
+            "zh": "約翰是被解雇了，還是被臨時辭退一段時間？"
+          }
+        ]
+      },
+      {
+        "phrase": "lay in",
+        "pos": "v.",
+        "zh": "儲藏",
+        "syn": "stock up",
+        "emojis": "🍞🥫❄️",
+        "caption": "放進倉庫儲存過冬",
+        "examples": [
+          {
+            "en": "We have **laid in** a good supply of food for the winter.",
+            "zh": "我們已儲備了足夠的糧食來過冬。"
+          }
+        ]
+      },
+      {
+        "phrase": "lay/put heads together",
+        "pos": "v.",
+        "zh": "商議",
+        "syn": "consult",
+        "emojis": "🧠🤝💬",
+        "caption": "把頭湊一起討論商議",
+        "examples": [
+          {
+            "en": "We'd better **lay** our **heads together** before we draw a conclusion.",
+            "zh": "在下結論之前，我們最好是一起討論一下。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "lay for",
+        "zh": "等待時機（抓住、襲擊）"
+      },
+      {
+        "en": "watch one's time",
+        "zh": "等待時機"
+      },
+      {
+        "en": "check with",
+        "zh": "商議"
+      },
+      {
+        "en": "get the sack",
+        "zh": "【美俚】被解雇"
+      }
+    ]
+  }
+]

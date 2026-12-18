@@ -1,0 +1,1022 @@
+[
+  {
+    "num": 177,
+    "word": "look",
+    "ipa": "[luk]",
+    "meaning": "v. 看，注意",
+    "hook": "眼神(look)朝不同方向看→延伸出小心、檢查與看待",
+    "cards": [
+      {
+        "phrase": "look out",
+        "pos": "v.",
+        "zh": "小心，留意；尋找",
+        "syn": "watch out",
+        "emojis": "👀🚦⚠️",
+        "caption": "過馬路張大眼看外面＝小心",
+        "examples": [
+          {
+            "en": "**Look out** when you're crossing the street.",
+            "zh": "過街時要小心。"
+          },
+          {
+            "en": "She's **looked out** some clothes for her trip.",
+            "zh": "她為自己的旅行挑選了幾件衣服。"
+          }
+        ]
+      },
+      {
+        "phrase": "look (up)on",
+        "pos": "v.",
+        "zh": "旁觀；看待",
+        "syn": "regard",
+        "emojis": "🧍👀🔧",
+        "caption": "站在旁邊冷眼觀看＝旁觀看待",
+        "examples": [
+          {
+            "en": "I **looked on** as they tried to fix the machine which had broken down.",
+            "zh": "當他們在修理壞掉的機器時，我在一旁看著。"
+          },
+          {
+            "en": "I don't know how you **look upon** this matter.",
+            "zh": "我不知道你怎麼看待這件事。"
+          }
+        ]
+      },
+      {
+        "phrase": "look round/around",
+        "pos": "v.",
+        "zh": "四處遊覽，參觀",
+        "syn": "visit",
+        "emojis": "👀🔄🏭",
+        "caption": "轉頭環視四面八方＝四處參觀",
+        "examples": [
+          {
+            "en": "Do we have time to **look round** before lunch?",
+            "zh": "午飯前我們還有時間逛逛嗎？"
+          },
+          {
+            "en": "The party was **looking round** the factory.",
+            "zh": "這一行人在參觀工廠。"
+          }
+        ]
+      },
+      {
+        "phrase": "look over",
+        "pos": "v.",
+        "zh": "檢查",
+        "syn": "check over",
+        "emojis": "👀📋🔍",
+        "caption": "目光掃過整份帳目＝仔細檢查",
+        "examples": [
+          {
+            "en": "They have **looked over** the accounts.",
+            "zh": "他們已經查過帳目。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "look through",
+        "zh": "溫習"
+      },
+      {
+        "en": "pick out",
+        "zh": "挑選"
+      },
+      {
+        "en": "pay a visit to",
+        "zh": "去參觀，拜訪"
+      },
+      {
+        "en": "brush up",
+        "zh": "溫習"
+      }
+    ]
+  },
+  {
+    "num": 178,
+    "word": "lose",
+    "ipa": "[luz]",
+    "meaning": "v. 失去，錯過",
+    "hook": "東西掉出掌握(lose)→失聯、失望、失措與迷失方向",
+    "cards": [
+      {
+        "phrase": "lose contact with",
+        "pos": "v.",
+        "zh": "與～失去聯繫",
+        "syn": "lose touch with",
+        "emojis": "📵👋😢",
+        "caption": "電話斷訊再也聯絡不上＝失聯",
+        "examples": [
+          {
+            "en": "We have **lost contact with** him since he left last summer.",
+            "zh": "自從他去年夏天離開後，我們就與他失去了聯繫。"
+          }
+        ]
+      },
+      {
+        "phrase": "lose heart",
+        "pos": "v.",
+        "zh": "氣餒，失望",
+        "syn": "get discouraged",
+        "emojis": "💔🏆😞",
+        "caption": "心掉在地上沒了鬥志＝好氣餒",
+        "examples": [
+          {
+            "en": "The team had won no games and it **lost heart**.",
+            "zh": "球隊一場未贏，所以隊員很失望。"
+          }
+        ]
+      },
+      {
+        "phrase": "lose one's head",
+        "pos": "v.",
+        "zh": "驚慌失措",
+        "syn": "panic",
+        "emojis": "🔥🤯😱",
+        "caption": "遇火警丟了冷靜腦袋＝慌了手腳",
+        "examples": [
+          {
+            "en": "She **lost her head** when she found the house on fire.",
+            "zh": "她發現房子著火時驚慌失措。"
+          }
+        ]
+      },
+      {
+        "phrase": "lose one's way",
+        "pos": "v.",
+        "zh": "迷路",
+        "syn": "get lost",
+        "emojis": "🌲🧭❓",
+        "caption": "在森林裡丟掉方向感＝迷路",
+        "examples": [
+          {
+            "en": "He **lost his way** in the woods.",
+            "zh": "他在森林裡迷路了。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "lose one's tongue",
+        "zh": "張口結舌"
+      },
+      {
+        "en": "lose sight of",
+        "zh": "看不見"
+      },
+      {
+        "en": "keep in touch with",
+        "zh": "與～保持聯絡"
+      },
+      {
+        "en": "out of one's wits",
+        "zh": "不知所措"
+      }
+    ]
+  },
+  {
+    "num": 179,
+    "word": "make",
+    "ipa": "[mek]",
+    "meaning": "vt. 製造，成為，認為，產生",
+    "hook": "雙手打造創造(make)→做出補償、改變、財富與玩笑",
+    "cards": [
+      {
+        "phrase": "make amends",
+        "pos": "v.",
+        "zh": "彌補；賠償",
+        "syn": "make up for",
+        "emojis": "🛠️🤝💐",
+        "caption": "親手修補破洞重修舊好＝補償",
+        "examples": [
+          {
+            "en": "The instructor then suggested that we find ways to **make amends**.",
+            "zh": "接著，指導老師建議大家想些辦法去做出彌補。"
+          }
+        ]
+      },
+      {
+        "phrase": "make a difference",
+        "pos": "v.",
+        "zh": "有影響，關係重大",
+        "syn": "count for much",
+        "emojis": "💧🌊✨",
+        "caption": "小動作造出大大改變＝很關鍵",
+        "examples": [
+          {
+            "en": "It's the little things that **make a difference**.",
+            "zh": "這雖是些小事，但卻關係重大。"
+          }
+        ]
+      },
+      {
+        "phrase": "make a fool of",
+        "pos": "v.",
+        "zh": "愚弄，欺騙",
+        "syn": "play tricks on",
+        "emojis": "🤡🎭🤭",
+        "caption": "把人裝成小丑來耍弄＝愚弄人",
+        "examples": [
+          {
+            "en": "He's trying to **make a fool of** you.",
+            "zh": "他正在捉弄你呢。"
+          },
+          {
+            "en": "Don't go and **make a fool of** yourself.",
+            "zh": "別去做蠢事。"
+          }
+        ]
+      },
+      {
+        "phrase": "make a fortune",
+        "pos": "v.",
+        "zh": "發財",
+        "syn": "get rich",
+        "emojis": "⛏️💰🤑",
+        "caption": "拼命打造出大筆財富＝發大財",
+        "examples": [
+          {
+            "en": "He went to Australia and soon **made a fortune**.",
+            "zh": "他去澳大利亞後不久便發了財。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "make a face",
+        "zh": "扮鬼臉"
+      },
+      {
+        "en": "make after",
+        "zh": "追逐"
+      },
+      {
+        "en": "chase after",
+        "zh": "追逐"
+      },
+      {
+        "en": "count for much",
+        "zh": "關係重大"
+      }
+    ]
+  },
+  {
+    "num": 180,
+    "word": "make",
+    "ipa": "[mek]",
+    "meaning": "vt. 製造，成為，認為，產生",
+    "hook": "動手塑造(make)→留下深刻印象、確認與立下規矩",
+    "cards": [
+      {
+        "phrase": "make an impression on sb.",
+        "pos": "v.",
+        "zh": "使～印象深刻",
+        "syn": "impress",
+        "emojis": "🎤✨😍",
+        "caption": "在心裡蓋下深刻印記＝超驚豔",
+        "examples": [
+          {
+            "en": "His speech **made a strong impression on** the audience.",
+            "zh": "他的演說為聽眾留下了深刻的印象。"
+          }
+        ]
+      },
+      {
+        "phrase": "make a point of",
+        "pos": "v.",
+        "zh": "重視；強調",
+        "syn": "attach importance to",
+        "emojis": "📌📖✅",
+        "caption": "拿筆畫重點格外堅持＝很重視",
+        "examples": [
+          {
+            "en": "John **makes a point of** reading a fresh book every month.",
+            "zh": "約翰堅持每月讀一本新書。"
+          }
+        ]
+      },
+      {
+        "phrase": "make certain/sure (of)",
+        "pos": "v.",
+        "zh": "弄清楚，確定",
+        "syn": "confirm",
+        "emojis": "🚂🕒🔎",
+        "caption": "反覆確認讓結果穩妥＝弄清楚",
+        "examples": [
+          {
+            "en": "Have you **made certain of** the time of the train?",
+            "zh": "火車的時間你已弄清楚了嗎？"
+          }
+        ]
+      },
+      {
+        "phrase": "make a fuss about/over",
+        "pos": "v.",
+        "zh": "大驚小怪",
+        "syn": "overreact",
+        "emojis": "☕🌪️😱",
+        "caption": "小事卻鬧得滿城風雨＝大驚小怪",
+        "examples": [
+          {
+            "en": "Please don't **make a fuss over** such a thing.",
+            "zh": "請不要為這點小事大驚小怪。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "make a practice of",
+        "zh": "養成～的習慣"
+      },
+      {
+        "en": "make a long story short",
+        "zh": "長話短說"
+      },
+      {
+        "en": "be accustomed to",
+        "zh": "習慣於"
+      },
+      {
+        "en": "a storm in a teacup",
+        "zh": "大驚小怪"
+      }
+    ]
+  },
+  {
+    "num": 181,
+    "word": "make",
+    "ipa": "[mek]",
+    "meaning": "vt. 製造，成為，認為，產生",
+    "hook": "雙手捏塑關係(make)→交友、釐清、取笑或輕看",
+    "cards": [
+      {
+        "phrase": "make fun of",
+        "pos": "v.",
+        "zh": "開玩笑，取笑",
+        "syn": "laugh at",
+        "emojis": "👉😂😢",
+        "caption": "把別人當成笑話來捏＝取笑",
+        "examples": [
+          {
+            "en": "Don't **make fun of** the poor boy.",
+            "zh": "不要取笑那個可憐的男孩。"
+          }
+        ]
+      },
+      {
+        "phrase": "make clear",
+        "pos": "v.",
+        "zh": "解釋清楚",
+        "syn": "spell out",
+        "emojis": "💡📖✨",
+        "caption": "把模糊處擦得亮晶晶＝講清楚",
+        "examples": [
+          {
+            "en": "The meaning of the story is **made clear** in the introduction.",
+            "zh": "這個故事的含意在引言中已經說清楚了。"
+          }
+        ]
+      },
+      {
+        "phrase": "make friends with",
+        "pos": "v.",
+        "zh": "與～交友",
+        "syn": "befriend",
+        "emojis": "🤝😊💬",
+        "caption": "主動牽起友誼的雙手＝交朋友",
+        "examples": [
+          {
+            "en": "Nobody liked to **make friends with** such a small-minded man.",
+            "zh": "沒有人喜歡與這麼一個心胸狹窄的人交朋友。"
+          }
+        ]
+      },
+      {
+        "phrase": "make light of",
+        "pos": "v.",
+        "zh": "輕視，看不起",
+        "syn": "belittle",
+        "emojis": "🩹🪶😏",
+        "caption": "把重傷看得像羽毛輕＝不當回事",
+        "examples": [
+          {
+            "en": "The soldier **made light of** his wound.",
+            "zh": "這個士兵沒把傷口當一回事。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "make free with",
+        "zh": "隨便用，隨意使用"
+      },
+      {
+        "en": "make out of",
+        "zh": "用～製成"
+      },
+      {
+        "en": "get across",
+        "zh": "使～被理解；越過"
+      },
+      {
+        "en": "turn up one's nose at",
+        "zh": "看不起"
+      }
+    ]
+  },
+  {
+    "num": 182,
+    "word": "make",
+    "ipa": "[mek]",
+    "meaning": "vt. 製造，成為，認為，產生",
+    "hook": "化零為整(make)→利用資源、組成整體、彌補或騰空間",
+    "cards": [
+      {
+        "phrase": "make use of",
+        "pos": "v.",
+        "zh": "利用；使用",
+        "syn": "take advantage of",
+        "emojis": "🔧📚💪",
+        "caption": "拿起身邊工具好好用＝善加利用",
+        "examples": [
+          {
+            "en": "You must **make good use of** any opportunity to practice English.",
+            "zh": "你必須好好利用任何機會來練習英語。"
+          }
+        ]
+      },
+      {
+        "phrase": "make up",
+        "pos": "v.",
+        "zh": "組成",
+        "syn": "consist of",
+        "emojis": "🧩🚗⚙️",
+        "caption": "把零件一塊塊拼起來＝組成",
+        "examples": [
+          {
+            "en": "A car is **made up** of many different parts.",
+            "zh": "汽車是由許多不同的零件所組成的。"
+          }
+        ]
+      },
+      {
+        "phrase": "make up for",
+        "pos": "v.",
+        "zh": "彌補",
+        "syn": "compensate for",
+        "emojis": "📚⏳🏆",
+        "caption": "用勤奮補齊缺的那塊＝彌補",
+        "examples": [
+          {
+            "en": "Hard work can often **make up for** a lack of intelligence.",
+            "zh": "勤奮努力往往可以彌補智力的不足。"
+          }
+        ]
+      },
+      {
+        "phrase": "make room for",
+        "pos": "v.",
+        "zh": "為～騰出空間",
+        "syn": "clear space for",
+        "emojis": "🪑➡️🙋",
+        "caption": "挪出空位給後面的人＝騰出空間",
+        "examples": [
+          {
+            "en": "Can you **make room for** me?",
+            "zh": "你能讓出點地方給我嗎？"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "make the best of",
+        "zh": "儘量利用，善用"
+      },
+      {
+        "en": "make way",
+        "zh": "讓路"
+      },
+      {
+        "en": "give way to",
+        "zh": "讓路，讓步"
+      },
+      {
+        "en": "avail oneself of",
+        "zh": "利用"
+      }
+    ]
+  },
+  {
+    "num": 183,
+    "word": "meet",
+    "ipa": "[mit]",
+    "meaning": "v. 遇見，(赴約)和～會面",
+    "hook": "兩人迎面交會(meet)→偶遇、目光相接、妥協或履約",
+    "cards": [
+      {
+        "phrase": "meet up with",
+        "pos": "v.",
+        "zh": "遇到，接觸",
+        "syn": "run into",
+        "emojis": "🚶‍♂️🚶‍♀️🤗",
+        "caption": "走著走著迎面撞見故友＝碰頭",
+        "examples": [
+          {
+            "en": "It was some years before we **met up with** each other again.",
+            "zh": "幾年之後我們才再度相遇。"
+          }
+        ]
+      },
+      {
+        "phrase": "meet sb. half way",
+        "pos": "v.",
+        "zh": "妥協，和解",
+        "syn": "come to terms with",
+        "emojis": "🏭🚶🤝",
+        "caption": "各退半步在中間握手＝妥協和解",
+        "examples": [
+          {
+            "en": "In an effort to end the strike, the owners agreed to **meet the strikers half way**.",
+            "zh": "為了結束這場罷工，老闆同意與罷工者妥協了。"
+          }
+        ]
+      },
+      {
+        "phrase": "meet one's match",
+        "pos": "v.",
+        "zh": "棋逢敵手",
+        "syn": "find an equal",
+        "emojis": "🎾⚔️🔥",
+        "caption": "終於遇上旗鼓相當對手＝逢敵手",
+        "examples": [
+          {
+            "en": "As a tennis player he has not yet **met his match**.",
+            "zh": "作為一名網球選手，他還沒有遇到敵手。"
+          }
+        ]
+      },
+      {
+        "phrase": "meet one's engagements",
+        "pos": "v.",
+        "zh": "履行（約定、契約）",
+        "syn": "carry out",
+        "emojis": "📝🤝✅",
+        "caption": "準時赴約並完成契約＝履行承諾",
+        "examples": [
+          {
+            "en": "He has **met his engagements**.",
+            "zh": "他已履行了他的契約。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "meet with",
+        "zh": "(偶然)遇見"
+      },
+      {
+        "en": "meet one's eye",
+        "zh": "凝視，和某目光相接"
+      },
+      {
+        "en": "gaze at/upon",
+        "zh": "凝視"
+      },
+      {
+        "en": "come to terms with",
+        "zh": "妥協，達成協定"
+      }
+    ]
+  },
+  {
+    "num": 184,
+    "word": "move",
+    "ipa": "[muv]",
+    "meaning": "vt. 移動，感動",
+    "hook": "物體位移(move)→前進、升遷、搬入搬出與心靈觸動",
+    "cards": [
+      {
+        "phrase": "move on",
+        "pos": "v.",
+        "zh": "繼續前進，繼續進行",
+        "syn": "go on",
+        "emojis": "➡️📋🚶",
+        "caption": "不逗留繼續往下一站＝推進",
+        "examples": [
+          {
+            "en": "We'll now **move on** to your next proposal.",
+            "zh": "我們現在接著討論你的下一個提議。"
+          }
+        ]
+      },
+      {
+        "phrase": "move up",
+        "pos": "v.",
+        "zh": "提升；（兌換率等）升高",
+        "syn": "rise",
+        "emojis": "📈🪜🚀",
+        "caption": "一路往階梯頂端移動＝步步高升",
+        "examples": [
+          {
+            "en": "He's **moved** very rapidly **up** the promotion ladder.",
+            "zh": "他遷升得很快。"
+          },
+          {
+            "en": "The exchange rate of the pound **moved up** sharply.",
+            "zh": "英鎊的匯率急遽上升。"
+          }
+        ]
+      },
+      {
+        "phrase": "move in",
+        "pos": "v.",
+        "zh": "搬進；遷入",
+        "syn": "settle in",
+        "emojis": "📦🚚🏡",
+        "caption": "扛著紙箱走進新房子＝搬進去",
+        "examples": [
+          {
+            "en": "Our new neighbors are **moving in** tomorrow.",
+            "zh": "我們的新鄰居明天搬來。"
+          }
+        ]
+      },
+      {
+        "phrase": "move out",
+        "pos": "v.",
+        "zh": "搬出",
+        "syn": "relocate",
+        "emojis": "🏚️📦🚚",
+        "caption": "收拾行李離開舊公寓＝搬出去",
+        "examples": [
+          {
+            "en": "The tenants of that old house are **moving out** to the new flats.",
+            "zh": "那座老房子的住戶將搬到新公寓去。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "move about/around",
+        "zh": "到處旅行；走來走去"
+      },
+      {
+        "en": "move off",
+        "zh": "離開；死亡"
+      },
+      {
+        "en": "depart from",
+        "zh": "離開"
+      },
+      {
+        "en": "get off",
+        "zh": "出發，離開"
+      }
+    ]
+  },
+  {
+    "num": 185,
+    "word": "mind",
+    "ipa": "[maɪnd]",
+    "meaning": "n. 想法  vt. 注意，留意",
+    "hook": "心智倉庫(mind)→把想法放進記住、專注或改主意",
+    "cards": [
+      {
+        "phrase": "keep in mind",
+        "pos": "v.",
+        "zh": "記住，牢記",
+        "syn": "bear in mind",
+        "emojis": "🧠📌📝",
+        "caption": "把重點牢牢鎖進腦袋＝記在心裡",
+        "examples": [
+          {
+            "en": "You must **keep in mind** that he is younger than you.",
+            "zh": "你應該記住他比你年輕。"
+          }
+        ]
+      },
+      {
+        "phrase": "keep one's mind on",
+        "pos": "v.",
+        "zh": "繼續留神；繼續專心於",
+        "syn": "apply one's mind to",
+        "emojis": "🎯🧠💼",
+        "caption": "把心思緊盯在工作上＝全神貫注",
+        "examples": [
+          {
+            "en": "You ought to **keep your mind on** what you are doing.",
+            "zh": "你應當專心致力於你的工作。"
+          }
+        ]
+      },
+      {
+        "phrase": "have a good mind to",
+        "pos": "v.",
+        "zh": "很想，考慮做",
+        "syn": "be eager for",
+        "emojis": "💭✈️🎓",
+        "caption": "心裡正盤算著某件事＝很想做",
+        "examples": [
+          {
+            "en": "He **has a good mind to** study abroad.",
+            "zh": "他很想出國去讀書。"
+          }
+        ]
+      },
+      {
+        "phrase": "change one's mind",
+        "pos": "v.",
+        "zh": "改變計畫(主意)",
+        "syn": "reconsider",
+        "emojis": "🔄💡🤔",
+        "caption": "腦中念頭突然大轉彎＝改變主意",
+        "examples": [
+          {
+            "en": "He supposed it was too late to **change his mind**.",
+            "zh": "他認為改變主意已太晚了。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "bear in mind",
+        "zh": "記住，考慮"
+      },
+      {
+        "en": "call to mind",
+        "zh": "使想起"
+      },
+      {
+        "en": "bring to mind",
+        "zh": "想起"
+      },
+      {
+        "en": "learn by heart",
+        "zh": "記住，默記"
+      }
+    ]
+  },
+  {
+    "num": 186,
+    "word": "mind",
+    "ipa": "[maɪnd]",
+    "meaning": "n. 想法  vt. 注意，留意",
+    "hook": "心思聚焦(mind)→敞開心聲、下定決心與留神分寸",
+    "cards": [
+      {
+        "phrase": "speak one's mind",
+        "pos": "v.",
+        "zh": "說心裡話；暢所欲言",
+        "syn": "speak out",
+        "emojis": "💬❤️📢",
+        "caption": "把心裡的話直接說出來＝坦白說",
+        "examples": [
+          {
+            "en": "He is not afraid to **speak out his mind**.",
+            "zh": "他不怕把自己的想法談出來。"
+          }
+        ]
+      },
+      {
+        "phrase": "mind one's own business",
+        "pos": "v.",
+        "zh": "不要多管閒事",
+        "syn": "stay out of it",
+        "emojis": "🤐👀🚪",
+        "caption": "管好自家門前那份事＝少管閒事",
+        "examples": [
+          {
+            "en": "You had better **mind your own business**.",
+            "zh": "你最好少管閒事。"
+          }
+        ]
+      },
+      {
+        "phrase": "make up one's mind",
+        "pos": "v.",
+        "zh": "決心",
+        "syn": "decide",
+        "emojis": "🏠🔨✅",
+        "caption": "把猶豫的心意敲定＝下定決心",
+        "examples": [
+          {
+            "en": "He **made up his mind** to sell the house.",
+            "zh": "他下決心要把房子賣掉。"
+          }
+        ]
+      },
+      {
+        "phrase": "set one's mind to/on",
+        "pos": "v.",
+        "zh": "專心於，一心想",
+        "syn": "concentrate on",
+        "emojis": "🔥🎯🏔️",
+        "caption": "把意志釘在目標上＝專心致志",
+        "examples": [
+          {
+            "en": "Nothing in the world is difficult for one who **sets his mind to** it.",
+            "zh": "世上無難事，只怕有心人。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "put in mind of",
+        "zh": "使～想起，提醒"
+      },
+      {
+        "en": "mind out",
+        "zh": "小心；留神"
+      },
+      {
+        "en": "remind of",
+        "zh": "使～想起"
+      },
+      {
+        "en": "have a finger in the pie",
+        "zh": "干預，多管閒事"
+      }
+    ]
+  },
+  {
+    "num": 187,
+    "word": "note",
+    "ipa": "[nəʊt]",
+    "meaning": "n. 短信，便條；筆記；注釋  vt. 記下，記錄",
+    "hook": "作記號留痕(note)→隨手寫下、留心觀察與具分量",
+    "cards": [
+      {
+        "phrase": "note down",
+        "pos": "v.",
+        "zh": "記下",
+        "syn": "take down",
+        "emojis": "👮‍♂️📝📋",
+        "caption": "拿筆迅速寫在紙條上＝記下來",
+        "examples": [
+          {
+            "en": "The police officer **noted down** my name and address.",
+            "zh": "警察把我的姓名和地址記下來了。"
+          }
+        ]
+      },
+      {
+        "phrase": "take note of",
+        "pos": "v.",
+        "zh": "注意，留意",
+        "syn": "take notice of",
+        "emojis": "🚨👀⚠️",
+        "caption": "一眼瞄到閃爍的記號＝留意到",
+        "examples": [
+          {
+            "en": "He failed to **take note of** the warning lights.",
+            "zh": "他沒有注意到警示燈。"
+          }
+        ]
+      },
+      {
+        "phrase": "compare notes",
+        "pos": "v.",
+        "zh": "交換意見",
+        "syn": "exchange views",
+        "emojis": "📓🤝💬",
+        "caption": "攤開彼此筆記對照看＝交換意見",
+        "examples": [
+          {
+            "en": "They often **compare notes** on major issues.",
+            "zh": "他們經常在主要問題上交換意見。"
+          }
+        ]
+      },
+      {
+        "phrase": "of note",
+        "pos": "adj.",
+        "zh": "重要的，有名望的",
+        "syn": "notable",
+        "emojis": "🌟🏛️🎖️",
+        "caption": "名字被大家記在心上＝有名望",
+        "examples": [
+          {
+            "en": "Washington is a man **of note**.",
+            "zh": "華盛頓是一個偉大人物。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "sound/strike a note (of sth.)",
+        "zh": "表達某種情感"
+      },
+      {
+        "en": "give and take",
+        "zh": "交換意見；互讓"
+      },
+      {
+        "en": "take notice of",
+        "zh": "注意，留意"
+      },
+      {
+        "en": "give voice to",
+        "zh": "表達"
+      }
+    ]
+  },
+  {
+    "num": 188,
+    "word": "nothing",
+    "ipa": "[ˈnʌθɪŋ]",
+    "meaning": "pron. 沒有什麼，沒有東西",
+    "hook": "一切歸零(nothing)→白費落空，反襯唯獨與簡直",
+    "cards": [
+      {
+        "phrase": "for nothing",
+        "pos": "adv.",
+        "zh": "白費，徒然",
+        "syn": "in vain",
+        "emojis": "💦⏳🚫",
+        "caption": "忙了半天卻換來零分＝白費工夫",
+        "examples": [
+          {
+            "en": "I went through it all **for nothing**?",
+            "zh": "我熬受這一切都是白費功夫？【go through v. 經歷，經受】"
+          }
+        ]
+      },
+      {
+        "phrase": "nothing but",
+        "pos": "adv.",
+        "zh": "只有",
+        "syn": "no more than",
+        "emojis": "🍎🚫🍽️",
+        "caption": "盤裡除了水果啥都沒＝只有",
+        "examples": [
+          {
+            "en": "His speech was **nothing but** milk and water.",
+            "zh": "他的講話平淡無奇毫無意義。【milk and water n. 淡而無味的東西，淡而無味的談話】"
+          },
+          {
+            "en": "Charles eats **nothing but** fruit.",
+            "zh": "查爾斯除了水果什麼也不吃。"
+          }
+        ]
+      },
+      {
+        "phrase": "to say nothing of",
+        "pos": "adv.",
+        "zh": "更不用說",
+        "syn": "let alone",
+        "emojis": "🏋️‍♂️❌👶",
+        "caption": "大人都不行別提小孩＝更不用說",
+        "examples": [
+          {
+            "en": "Even grown-ups can't lift it, **to say nothing of** children.",
+            "zh": "成人尚且舉不起來，何況小孩。"
+          }
+        ]
+      },
+      {
+        "phrase": "come to nothing",
+        "pos": "v.",
+        "zh": "無結果，落空，失敗",
+        "syn": "fail",
+        "emojis": "🗺️💥💨",
+        "caption": "計畫走到盡頭全化為零＝落空",
+        "examples": [
+          {
+            "en": "All her plans have **come to nothing**.",
+            "zh": "她所有的計畫都落空了。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "nothing less than",
+        "zh": "和～一樣，完全是，簡直是，正是"
+      },
+      {
+        "en": "in vain",
+        "zh": "徒勞地，無效地"
+      },
+      {
+        "en": "let alone",
+        "zh": "更不用說"
+      },
+      {
+        "en": "not to speak of",
+        "zh": "更不用說"
+      }
+    ]
+  }
+]

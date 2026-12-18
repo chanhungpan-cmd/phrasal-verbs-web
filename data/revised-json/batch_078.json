@@ -1,0 +1,984 @@
+[
+  {
+    "num": 78,
+    "word": "company",
+    "ipa": "[ˈkʌmpənɪ]",
+    "meaning": "n. 公司，陪伴",
+    "hook": "com(一起)+pan(麵包)=同桌分食→陪伴、公司",
+    "cards": [
+      {
+        "phrase": "in the company of",
+        "pos": "prep.",
+        "zh": "在～陪同下",
+        "syn": "accompanied by",
+        "emojis": "🚶🤝🎖️",
+        "caption": "與重要人物並肩陪同",
+        "examples": [
+          {
+            "en": "He reviewed a guard of honor **in the company of** the President.",
+            "zh": "他在總統的陪同下檢閱了儀仗隊。"
+          }
+        ]
+      },
+      {
+        "phrase": "part company",
+        "pos": "v.",
+        "zh": "分離，別離",
+        "syn": "disagree",
+        "emojis": "🗣️⚡🚶",
+        "caption": "意見不合分道揚鑣",
+        "examples": [
+          {
+            "en": "On that question, I'm afraid I'll **part company** with you.",
+            "zh": "在那個問題上，恐怕我和你有分歧。"
+          }
+        ]
+      },
+      {
+        "phrase": "for company",
+        "pos": "adv.",
+        "zh": "陪伴",
+        "syn": "as a companion",
+        "emojis": "👫🚉🌙",
+        "caption": "作伴同行不孤單",
+        "examples": [
+          {
+            "en": "I'll go with you as far as the station **for company**.",
+            "zh": "我會陪伴你一直到車站。"
+          }
+        ]
+      },
+      {
+        "phrase": "present company excepted",
+        "pos": "adv.",
+        "zh": "在場者除外",
+        "syn": "excluding those here",
+        "emojis": "💬🙅‍♂️👥",
+        "caption": "吐槽大眾但在座除外",
+        "examples": [
+          {
+            "en": "I think most people are politically naive, **present company excepted** of course.",
+            "zh": "我以為大多數人在政治上是幼稚的，當然不包括在座各位。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "in company (with)",
+        "zh": "一起，一同"
+      }
+    ]
+  },
+  {
+    "num": 79,
+    "word": "count",
+    "ipa": "[kaunt]",
+    "meaning": "v. 數，計算",
+    "hook": "計算數目→清點算入，被算在內＝有份量、可依靠",
+    "cards": [
+      {
+        "phrase": "count up",
+        "pos": "v.",
+        "zh": "清點；算出～的總數",
+        "syn": "total up",
+        "emojis": "🧮📋🔢",
+        "caption": "一筆筆往上加算出總數",
+        "examples": [
+          {
+            "en": "They began to **count up** their losses after the battle.",
+            "zh": "他們在戰役之後清點傷亡損失。"
+          }
+        ]
+      },
+      {
+        "phrase": "count in",
+        "pos": "v.",
+        "zh": "包括",
+        "syn": "include",
+        "emojis": "🙋‍♂️➕📝",
+        "caption": "把人算進名單裡",
+        "examples": [
+          {
+            "en": "Have you **counted in** those who are absent?",
+            "zh": "你把缺席的人也算進去了嗎？"
+          }
+        ]
+      },
+      {
+        "phrase": "count for",
+        "pos": "v.",
+        "zh": "有價值，有重要性",
+        "syn": "matter",
+        "emojis": "⚖️💎🏢",
+        "caption": "在天平上舉足輕重",
+        "examples": [
+          {
+            "en": "He seems to **count for** quite a lot in the firm.",
+            "zh": "他在公司內似乎舉足輕重。"
+          }
+        ]
+      },
+      {
+        "phrase": "count on",
+        "pos": "v.",
+        "zh": "依靠，信賴，期待",
+        "syn": "rely on",
+        "emojis": "🏃‍♂️🤝🏆",
+        "caption": "把希望壓在隊友身上",
+        "examples": [
+          {
+            "en": "The coach was **counting on** me to win the race.",
+            "zh": "教練指望我贏得這場競賽。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "take count of",
+        "zh": "計數"
+      },
+      {
+        "en": "depend on/upon",
+        "zh": "依靠"
+      },
+      {
+        "en": "bring under",
+        "zh": "包括在內，歸納為"
+      },
+      {
+        "en": "hold the balance",
+        "zh": "掌握決定權"
+      }
+    ]
+  },
+  {
+    "num": 80,
+    "word": "cry",
+    "ipa": "[kraɪ]",
+    "meaning": "v. 哭，流淚",
+    "hook": "本義「大聲哭喊」→喊痛呼救、高聲抗議、喊停取消",
+    "cards": [
+      {
+        "phrase": "cry down",
+        "pos": "v.",
+        "zh": "貶低",
+        "syn": "belittle",
+        "emojis": "🗣️👎😠",
+        "caption": "大聲喊話把人踩低",
+        "examples": [
+          {
+            "en": "You shouldn't **cry down** those that disagree with you.",
+            "zh": "你不應貶低哪些與你意見不一致的人。"
+          }
+        ]
+      },
+      {
+        "phrase": "cry out against",
+        "pos": "v.",
+        "zh": "大聲抱怨，強烈抗議",
+        "syn": "protest",
+        "emojis": "📢✊📜",
+        "caption": "群眾高喊反對新規則",
+        "examples": [
+          {
+            "en": "Many people are **crying out against** the new rule.",
+            "zh": "許多人正在強烈抗議這項新的規則。"
+          }
+        ]
+      },
+      {
+        "phrase": "cry off",
+        "pos": "v.",
+        "zh": "取消，撤回(協定或任務)",
+        "syn": "cancel",
+        "emojis": "🤝💨❌",
+        "caption": "臨時喊退取消約定",
+        "examples": [
+          {
+            "en": "John was going to help us, but he **cried off**.",
+            "zh": "約翰本來要幫助我們的，但是他沒有履行諾言。"
+          }
+        ]
+      },
+      {
+        "phrase": "cry out",
+        "pos": "v.",
+        "zh": "大聲喊叫；急需（後接動詞不定式）",
+        "syn": "scream",
+        "emojis": "🩹😱🔧",
+        "caption": "痛得大叫或急切呼喚修理",
+        "examples": [
+          {
+            "en": "The wounded soldier **cried out** in pain.",
+            "zh": "傷兵痛苦地喊叫著。"
+          },
+          {
+            "en": "The car is **crying out** to be repaired.",
+            "zh": "這部車子急待維修。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "cry over",
+        "zh": "因～而哭泣；因～感到悲痛"
+      },
+      {
+        "en": "protest against",
+        "zh": "抗議"
+      },
+      {
+        "en": "tear up",
+        "zh": "取消(合約、協定等)"
+      },
+      {
+        "en": "complain about",
+        "zh": "抱怨，埋怨"
+      }
+    ]
+  },
+  {
+    "num": 81,
+    "word": "cut",
+    "ipa": "[kʌt]",
+    "meaning": "v. 切(割、削)",
+    "hook": "一刀「切」下→切斷中止、削減開支、插刀插嘴、剪裁合身",
+    "cards": [
+      {
+        "phrase": "cut off",
+        "pos": "v.",
+        "zh": "中斷，關掉；切下來，剪下來",
+        "syn": "disconnect",
+        "emojis": "✂️🚰🔌",
+        "caption": "一刀切斷水電或繩索",
+        "examples": [
+          {
+            "en": "Their water supply was **cut off**.",
+            "zh": "他們的供水系統被切斷了。"
+          },
+          {
+            "en": "You can **cut off** the extra length of the rope.",
+            "zh": "你可以把多餘的繩子剪下來了。"
+          }
+        ]
+      },
+      {
+        "phrase": "cut back",
+        "pos": "v.",
+        "zh": "迅速返回；削減，壓縮",
+        "syn": "reduce",
+        "emojis": "🌲🏃‍♂️💸",
+        "caption": "急忙折返或砍掉開支",
+        "examples": [
+          {
+            "en": "He **cut back** into the wood and hid there till darkness came.",
+            "zh": "他急忙返回樹林，在那裡一直躲到天黑。"
+          },
+          {
+            "en": "The only way to do that is to **cut back** expenses.",
+            "zh": "要做到那一點的唯一辦法就是減少開支。"
+          }
+        ]
+      },
+      {
+        "phrase": "cut in",
+        "pos": "v.",
+        "zh": "插嘴（後不帶受詞）；(on)干涉；包括，吸收(cut sb. in)",
+        "syn": "interrupt",
+        "emojis": "🗣️✂️💬",
+        "caption": "硬生生切進別人的對話",
+        "examples": [
+          {
+            "en": "She always **cuts in** when other people are talking.",
+            "zh": "別人談話時她總要插嘴。"
+          },
+          {
+            "en": "I would like to be **cut in** on this project.",
+            "zh": "我想加入這個專案。"
+          }
+        ]
+      },
+      {
+        "phrase": "be cut out for",
+        "pos": "v.",
+        "zh": "適合擔任（常用於否定句）",
+        "syn": "suited for",
+        "emojis": "✂️👔🚫",
+        "caption": "布料剪裁是否合身這行",
+        "examples": [
+          {
+            "en": "I don't think I'm **cut out for** politics.",
+            "zh": "我想我不適合從政。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "run counter to",
+        "zh": "與～背道而馳"
+      },
+      {
+        "en": "break off",
+        "zh": "中斷，突然結束"
+      },
+      {
+        "en": "turn off",
+        "zh": "關掉"
+      },
+      {
+        "en": "cut down (on)",
+        "zh": "減少；減低"
+      }
+    ]
+  },
+  {
+    "num": 82,
+    "word": "cut",
+    "ipa": "[kʌt]",
+    "meaning": "v. 切(割、削)",
+    "hook": "一刀「切」開局面→抄近路橫切、雙面刃兩頭切、長話短切",
+    "cards": [
+      {
+        "phrase": "cut across",
+        "pos": "v.",
+        "zh": "走捷徑；打斷；與～背道而馳",
+        "syn": "take a shortcut",
+        "emojis": "🌾🏃‍♂️⚡",
+        "caption": "橫切田野抄近路或打斷",
+        "examples": [
+          {
+            "en": "We can gain time if we **cut across** this field.",
+            "zh": "如果我們抄近路穿過這片田野，就可以贏爭取時間。"
+          },
+          {
+            "en": "The chairman's decision **cuts across** the opinion of the whole committee.",
+            "zh": "主席的決定與委員會全體成員的意見背道而馳。"
+          }
+        ]
+      },
+      {
+        "phrase": "cut both ways",
+        "pos": "v.",
+        "zh": "有兩種影響，有利有弊",
+        "syn": "have pros and cons",
+        "emojis": "🗡️⚖️🔄",
+        "caption": "雙面利刃兩邊都會傷到",
+        "examples": [
+          {
+            "en": "The higher the interest rate, the greater the financial risk - which, of course, **cuts both ways**.",
+            "zh": "利率愈高，金融風險愈大——當然，這有利有弊。"
+          }
+        ]
+      },
+      {
+        "phrase": "to cut a long story short",
+        "pos": "v.",
+        "zh": "簡而言之",
+        "syn": "in short",
+        "emojis": "📖✂️💬",
+        "caption": "把長篇故事剪短講重點",
+        "examples": [
+          {
+            "en": "**To cut a long story short**, I decided to stay.",
+            "zh": "簡而言之，我決定留下。"
+          }
+        ]
+      },
+      {
+        "phrase": "cut the (umbilical) cord",
+        "pos": "v.",
+        "zh": "割斷臍帶，變得獨立，自力更生",
+        "syn": "become independent",
+        "emojis": "👶✂️🦅",
+        "caption": "剪斷臍帶放手讓孩子獨立",
+        "examples": [
+          {
+            "en": "When your children are old enough to take care of themselves, you have to **cut the cord**.",
+            "zh": "當你的孩子長大可以照顧自己時，你就應該讓他們自力更生。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "be worth one's salt",
+        "zh": "稱職，勝任"
+      },
+      {
+        "en": "make both ends meet",
+        "zh": "量入為出"
+      },
+      {
+        "en": "earn one's own living",
+        "zh": "自食其力"
+      },
+      {
+        "en": "in short",
+        "zh": "簡而言之，總之"
+      }
+    ]
+  },
+  {
+    "num": 83,
+    "word": "die",
+    "ipa": "[daɪ]",
+    "meaning": "v. 死亡，消逝",
+    "hook": "「死去」的動態延伸→聲音漸消、火光熄滅、物種滅絕",
+    "cards": [
+      {
+        "phrase": "die away",
+        "pos": "v.",
+        "zh": "漸漸消失",
+        "syn": "fade away",
+        "emojis": "✈️🔊🌫️",
+        "caption": "飛機飛遠聲音逐漸消逝",
+        "examples": [
+          {
+            "en": "The noise of the plane **died away** in the distance.",
+            "zh": "飛機的聲音漸漸地在遠方消逝了。"
+          }
+        ]
+      },
+      {
+        "phrase": "die out",
+        "pos": "v.",
+        "zh": "滅絕，完全消失",
+        "syn": "become extinct",
+        "emojis": "🐼⚠️💀",
+        "caption": "稀有物種徹底熄滅消失",
+        "examples": [
+          {
+            "en": "If too many of these rare animals are killed, the species will **die out**.",
+            "zh": "這些稀有動物如遭大規模的捕殺就可能滅絕。"
+          }
+        ]
+      },
+      {
+        "phrase": "die of",
+        "pos": "v.",
+        "zh": "因(疾病、饑餓、悲傷等原因)而死",
+        "syn": "succumb to",
+        "emojis": "🤒🏥🕯️",
+        "caption": "因體內疾病痛苦而逝去",
+        "examples": [
+          {
+            "en": "She **died of** cancer two years ago.",
+            "zh": "她兩年前死於癌症。"
+          }
+        ]
+      },
+      {
+        "phrase": "die down",
+        "pos": "v.",
+        "zh": "減弱，逐漸消失",
+        "syn": "subside",
+        "emojis": "🎸🚓🔉",
+        "caption": "警方一到喧鬧聲往下降",
+        "examples": [
+          {
+            "en": "The loud music **died down** after the police came.",
+            "zh": "警察來後，吵鬧的音樂聲變小了。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "die from",
+        "zh": "死於(負傷，衰弱等原因)"
+      },
+      {
+        "en": "fade away",
+        "zh": "逐漸減弱，慢慢消失"
+      },
+      {
+        "en": "root out",
+        "zh": "滅絕，肅清"
+      },
+      {
+        "en": "turn down",
+        "zh": "減弱，調低"
+      }
+    ]
+  },
+  {
+    "num": 84,
+    "word": "drag",
+    "ipa": "[dræg]",
+    "meaning": "v. 拖，拖曳",
+    "hook": "沉重地「拖曳」→往下拖垮拉下、往上硬拔亂養、牽扯舊帳",
+    "cards": [
+      {
+        "phrase": "drag down",
+        "pos": "v.",
+        "zh": "使衰弱，拖垮；把～拉下",
+        "syn": "pull down",
+        "emojis": "⛓️⬇️😩",
+        "caption": "重物把人硬生生往下拖垮",
+        "examples": [
+          {
+            "en": "If you marry that man, he'll **drag** you **down**.",
+            "zh": "如果你嫁給那個人，他會把你給毀了。"
+          },
+          {
+            "en": "The thief was **dragged down** from the platform by the students.",
+            "zh": "學生們把小偷從臺上拉了下來。"
+          }
+        ]
+      },
+      {
+        "phrase": "drag up",
+        "pos": "v.",
+        "zh": "把～拔出來；粗心大意地撫養孩子；不愉快地牽扯",
+        "syn": "uproot",
+        "emojis": "🌳⬆️🗞️",
+        "caption": "連根硬拔或把陳年醜事翻出",
+        "examples": [
+          {
+            "en": "These children seem to have been **dragged up** rather than brought up.",
+            "zh": "這些孩子看來是胡亂撫養大的，並未受到好地教養。"
+          },
+          {
+            "en": "Must you **drag up** all these old scandals?",
+            "zh": "你非要把過去的這些醜事牽扯進來嗎？"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "pull down",
+        "zh": "把～拉下"
+      },
+      {
+        "en": "hang up",
+        "zh": "拖延，耽誤"
+      },
+      {
+        "en": "cut in",
+        "zh": "插入"
+      },
+      {
+        "en": "pull up",
+        "zh": "把～拔出來"
+      }
+    ]
+  },
+  {
+    "num": 85,
+    "word": "drag",
+    "ipa": "[dræg]",
+    "meaning": "v. 拖，拖曳",
+    "hook": "像拖重物般「拉長」→硬拉走人、拖長時間、硬扯進話題",
+    "cards": [
+      {
+        "phrase": "drag out",
+        "pos": "v.",
+        "zh": "無緣無故或令人討厭地延長",
+        "syn": "prolong",
+        "emojis": "🎤⏳😴",
+        "caption": "演講硬生生拉長到聽眾想睡",
+        "examples": [
+          {
+            "en": "He **dragged out** his lecture until no one was listening.",
+            "zh": "他的演講拖得太長，大家都不想聽了。"
+          }
+        ]
+      },
+      {
+        "phrase": "drag off",
+        "pos": "v.",
+        "zh": "強拉(某人)",
+        "syn": "haul away",
+        "emojis": "😤💪🧳",
+        "caption": "不由分說把人硬拉去遠方",
+        "examples": [
+          {
+            "en": "Why did you **drag** me **off** to Beijing?",
+            "zh": "你為什麼把我硬拉到北京來？"
+          }
+        ]
+      },
+      {
+        "phrase": "drag in",
+        "pos": "v.",
+        "zh": "插入討論，扯(不相干的事)",
+        "syn": "bring in",
+        "emojis": "💬🪢🚫",
+        "caption": "把無關瑣事硬拽進討論中",
+        "examples": [
+          {
+            "en": "Don't **drag in** things that are irrelevant to the topic under discussion.",
+            "zh": "不要把與討論無關的內容硬扯進來。【under discussion adv. 在討論中】"
+          }
+        ]
+      },
+      {
+        "phrase": "drag on",
+        "pos": "v.",
+        "zh": "枯燥地拖延時間，過得很慢",
+        "syn": "linger on",
+        "emojis": "🎻🕒🥱",
+        "caption": "時間像爬行般漫長又無聊",
+        "examples": [
+          {
+            "en": "The concert **dragged on** slowly for three hours.",
+            "zh": "音樂會拖延了3小時。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "cut in",
+        "zh": "插話"
+      },
+      {
+        "en": "lay siege to",
+        "zh": "強求，肯求"
+      },
+      {
+        "en": "short and sweet",
+        "zh": "直截了當，簡短扼要"
+      },
+      {
+        "en": "put off",
+        "zh": "拖延，延遲"
+      }
+    ]
+  },
+  {
+    "num": 86,
+    "word": "draw",
+    "ipa": "[drɔ]",
+    "meaning": "v. 拉，曳，牽，畫",
+    "hook": "手「拉」繩索的畫面→拉遠離開、拉回退縮、拉下消耗",
+    "cards": [
+      {
+        "phrase": "draw away",
+        "pos": "v.",
+        "zh": "離開；抽身離開",
+        "syn": "pull away",
+        "emojis": "🚗💨👋",
+        "caption": "車子駛離或人漸漸疏遠",
+        "examples": [
+          {
+            "en": "The car **drew away** as we approached.",
+            "zh": "當我們走近時，車開走了。"
+          },
+          {
+            "en": "She has **drawn away** lately and we can't find out why.",
+            "zh": "她近來不跟人們來往，我們也搞不清是什麼原因。"
+          }
+        ]
+      },
+      {
+        "phrase": "draw down",
+        "pos": "v.",
+        "zh": "拉下；招惹；消耗",
+        "syn": "pull down",
+        "emojis": "☀️🪟⬇️",
+        "caption": "拉下窗簾或招惹來抗議潮",
+        "examples": [
+          {
+            "en": "The sunlight is too strong, you'd better **draw down** the blinds.",
+            "zh": "陽光太強了，你最好拉下百葉窗。"
+          },
+          {
+            "en": "His behavior **drew down** a storm of protest from the workers.",
+            "zh": "他的行為招致工人們的強烈抗議。"
+          }
+        ]
+      },
+      {
+        "phrase": "draw back",
+        "pos": "v.",
+        "zh": "後退；收回",
+        "syn": "retreat",
+        "emojis": "🚒👥⬅️",
+        "caption": "往後退讓或收回先前承諾",
+        "examples": [
+          {
+            "en": "The crowd **drew back** to let the firemen through.",
+            "zh": "人群向後退，讓消防隊員通過。"
+          },
+          {
+            "en": "The firm has **drawn back** from its promise.",
+            "zh": "這家公司收回了承諾。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "depart from",
+        "zh": "離開"
+      },
+      {
+        "en": "get up against",
+        "zh": "觸怒，冒犯"
+      },
+      {
+        "en": "take back",
+        "zh": "收回"
+      },
+      {
+        "en": "win on",
+        "zh": "贏得"
+      }
+    ]
+  },
+  {
+    "num": 87,
+    "word": "draw",
+    "ipa": "[drɔ]",
+    "meaning": "v. 拉，曳，牽，畫",
+    "hook": "把東西「拉出來/拉進來」→引出掌聲、吸引進站、拉近取用",
+    "cards": [
+      {
+        "phrase": "draw forth",
+        "pos": "v.",
+        "zh": "喚起，博得",
+        "syn": "elicit",
+        "emojis": "🎭👏✨",
+        "caption": "精彩演出引出滿堂喝采",
+        "examples": [
+          {
+            "en": "Their performance **drew forth** applause from the audience.",
+            "zh": "他們的表演博得了觀眾的掌聲。"
+          }
+        ]
+      },
+      {
+        "phrase": "draw in",
+        "pos": "v.",
+        "zh": "進站；吸引；吸入",
+        "syn": "arrive; attract",
+        "emojis": "🚆🚉👥",
+        "caption": "火車緩緩進站吸引大批人潮",
+        "examples": [
+          {
+            "en": "As we reached the station, the train was just **drawing in**.",
+            "zh": "我們到達車站時，列車剛好進站。"
+          },
+          {
+            "en": "This play is **drawing in** large crowds every night.",
+            "zh": "這戲每天晚上都吸引著大量觀眾。"
+          }
+        ]
+      },
+      {
+        "phrase": "draw on",
+        "pos": "v.",
+        "zh": "臨近；穿上；動用(錢等)",
+        "syn": "approach; tap into",
+        "emojis": "❄️⏳🏦",
+        "caption": "季節拉近腳步或動用存款",
+        "examples": [
+          {
+            "en": "Winter is **drawing on**.",
+            "zh": "冬天來臨了。"
+          },
+          {
+            "en": "We mustn't **draw on** our savings.",
+            "zh": "我們不可挪用我們的積蓄。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "put on",
+        "zh": "穿上"
+      },
+      {
+        "en": "turn sb. on",
+        "zh": "吸引"
+      },
+      {
+        "en": "draw out",
+        "zh": "(火車)出站"
+      },
+      {
+        "en": "take the fancy of",
+        "zh": "吸引，使喜愛"
+      }
+    ]
+  },
+  {
+    "num": 88,
+    "word": "do",
+    "ipa": "[du]",
+    "meaning": "v. 做，實行",
+    "hook": "動手「做」到底→徹底做完除掉、重做翻新、盡力做到最好",
+    "cards": [
+      {
+        "phrase": "do away with",
+        "pos": "v.",
+        "zh": "廢除，去掉；殺死",
+        "syn": "abolish",
+        "emojis": "📜✂️🗑️",
+        "caption": "把舊法律徹底除掉不再用",
+        "examples": [
+          {
+            "en": "They have **done away with** the old laws.",
+            "zh": "他們廢除了舊法律。"
+          },
+          {
+            "en": "He **did away with** his enemies.",
+            "zh": "他解決了他的敵人。"
+          }
+        ]
+      },
+      {
+        "phrase": "do for",
+        "pos": "v.",
+        "zh": "適合；用作；照料",
+        "syn": "suit; care for",
+        "emojis": "👩‍🏫🏀🩺",
+        "caption": "能勝任教師或替人打理照料",
+        "examples": [
+          {
+            "en": "You won't **do for** a teacher.",
+            "zh": "你不適合當教師。"
+          },
+          {
+            "en": "Mrs. Wang **did for** me during my illness.",
+            "zh": "我生病時王太太照顧了我。"
+          }
+        ]
+      },
+      {
+        "phrase": "do one's best",
+        "pos": "v.",
+        "zh": "盡力",
+        "syn": "try one's hardest",
+        "emojis": "💪🔥🤝",
+        "caption": "全力以赴做到最好",
+        "examples": [
+          {
+            "en": "We should **do our best** to help her.",
+            "zh": "我們應該盡最大努力幫助她。"
+          }
+        ]
+      },
+      {
+        "phrase": "do over",
+        "pos": "v.",
+        "zh": "重做；重新裝飾",
+        "syn": "redo; redecorate",
+        "emojis": "📝🔄🏠",
+        "caption": "作業打掉重做或房屋翻新",
+        "examples": [
+          {
+            "en": "Please **do over** yesterday's assignment.",
+            "zh": "請把昨天的作業重做一遍。"
+          },
+          {
+            "en": "The decoration company **did** my whole house **over**.",
+            "zh": "裝修公司把我的家重新裝潢了一遍。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "do out",
+        "zh": "清除，整理"
+      },
+      {
+        "en": "get rid of",
+        "zh": "廢除"
+      },
+      {
+        "en": "take care of",
+        "zh": "照料"
+      },
+      {
+        "en": "try one's best",
+        "zh": "盡力"
+      }
+    ]
+  },
+  {
+    "num": 89,
+    "word": "do",
+    "ipa": "[du]",
+    "meaning": "v. 做，實行",
+    "hook": "對人「做出」行為→公正對待、帶來益處、造成傷害",
+    "cards": [
+      {
+        "phrase": "do justice to",
+        "pos": "v.",
+        "zh": "公平對待；很像",
+        "syn": "treat fairly",
+        "emojis": "⚖️📸✨",
+        "caption": "公正以待或照片完美還原",
+        "examples": [
+          {
+            "en": "We should **do justice to** everyone.",
+            "zh": "我們應該公正地對待每個人。"
+          },
+          {
+            "en": "The photograph **does justice to** her.",
+            "zh": "這幅照片極像她。"
+          }
+        ]
+      },
+      {
+        "phrase": "do good to sb.",
+        "pos": "v.",
+        "zh": "對(某人)有益處",
+        "syn": "benefit",
+        "emojis": "🏃‍♀️🌞💚",
+        "caption": "運動對身體帶來滿滿好處",
+        "examples": [
+          {
+            "en": "Outdoor sports will **do** you **good**.",
+            "zh": "室外運動對你健康有益。"
+          },
+          {
+            "en": "I don't know what **good** that would **do**?",
+            "zh": "我不明白那樣有什麼好處？"
+          }
+        ]
+      },
+      {
+        "phrase": "do harm to sb.",
+        "pos": "v.",
+        "zh": "對(某人)有害",
+        "syn": "harm",
+        "emojis": "🍷🚫🤕",
+        "caption": "小酌幾杯不至於傷身",
+        "examples": [
+          {
+            "en": "A few drinks will **do** you no **harm**.",
+            "zh": "稍微喝幾杯對你不會有害。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "be beneficial to",
+        "zh": "對～有益處"
+      },
+      {
+        "en": "deprive of",
+        "zh": "剝奪"
+      },
+      {
+        "en": "defraud sb. of sth.",
+        "zh": "騙取"
+      },
+      {
+        "en": "deal with",
+        "zh": "對付，處理"
+      }
+    ]
+  }
+]

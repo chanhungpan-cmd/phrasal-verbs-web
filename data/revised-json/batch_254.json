@@ -1,0 +1,970 @@
+[
+  {
+    "num": 254,
+    "word": "up",
+    "ipa": "[ʌp]",
+    "meaning": "adv. 向上，起床，靠近地，停住",
+    "hook": "UP朝上→起床、物價升；走到面前→靠近、停住",
+    "cards": [
+      {
+        "phrase": "get up",
+        "pos": "v.",
+        "zh": "（使）起床",
+        "syn": "arise",
+        "emojis": "🛏️⏰🧍",
+        "caption": "鬧鐘響起立刻起身下床",
+        "examples": [
+          {
+            "en": "Please **get up** at five tomorrow.",
+            "zh": "明天請五點起床。"
+          }
+        ]
+      },
+      {
+        "phrase": "run up",
+        "pos": "v.",
+        "zh": "高（價格），提高",
+        "syn": "raise",
+        "emojis": "📦🏷️📈",
+        "caption": "特殊包裝推高商品價格",
+        "examples": [
+          {
+            "en": "The special packaging will **run up** the price of the item.",
+            "zh": "特殊包裝會提高這種商品的價格。"
+          }
+        ]
+      },
+      {
+        "phrase": "come up",
+        "pos": "v.",
+        "zh": "走近",
+        "syn": "approach",
+        "emojis": "👣🚶‍♂️💨",
+        "caption": "背後腳步聲愈來愈逼近",
+        "examples": [
+          {
+            "en": "I could hear footsteps **coming up** behind me.",
+            "zh": "我聽見身後的腳步聲愈來愈近。"
+          }
+        ]
+      },
+      {
+        "phrase": "pull up",
+        "pos": "v.",
+        "zh": "停止",
+        "syn": "stop",
+        "emojis": "🚗🚦🛑",
+        "caption": "紅燈亮起轎車煞車停住",
+        "examples": [
+          {
+            "en": "The car **pulled up** when the light turned red.",
+            "zh": "紅燈亮時，那輛轎車停了下來。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "go up",
+        "zh": "升起"
+      },
+      {
+        "en": "keep up",
+        "zh": "居高不下，不低落；維持"
+      },
+      {
+        "en": "make up to",
+        "zh": "接近"
+      },
+      {
+        "en": "push up",
+        "zh": "提高，推高"
+      }
+    ]
+  },
+  {
+    "num": 255,
+    "word": "upon",
+    "ipa": "[əˈpɑn]",
+    "meaning": "prep. 在～之上",
+    "hook": "up+on=放在上方→擺上桌面公開，或念頭一動就立刻行動",
+    "cards": [
+      {
+        "phrase": "upon the table",
+        "pos": "adv.",
+        "zh": "大家都知道，成為公開談論的事情",
+        "syn": "open",
+        "emojis": "📋🔍🗣️",
+        "caption": "事實全擺在桌上人人皆知",
+        "examples": [
+          {
+            "en": "The facts are, so to speak, all **upon the table**.",
+            "zh": "這些事實可以說人人皆知。【so to speak 可以說，可謂】"
+          },
+          {
+            "en": "The facts are all **upon the table** and I will merely touch upon the main heads of the case.",
+            "zh": "事實已是眾所皆知，我只不過將略述此案的幾個重點。【touch upon v. 簡單涉及】"
+          }
+        ]
+      },
+      {
+        "phrase": "upon a thought",
+        "pos": "adv.",
+        "zh": "一剎那，立刻",
+        "syn": "immediately",
+        "emojis": "💡⚡🏃",
+        "caption": "念頭一閃馬上起身離開",
+        "examples": [
+          {
+            "en": "The teacher stood up **upon a thought** and went out of the classroom.",
+            "zh": "老師立即站起來走出了教室。"
+          },
+          {
+            "en": "He stood up **upon a thought** and went out of the house.",
+            "zh": "他立刻站了起來，走出了屋子。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "at once=right away",
+        "zh": "立刻"
+      },
+      {
+        "en": "split second",
+        "zh": "瞬間，一剎那"
+      },
+      {
+        "en": "come to light",
+        "zh": "眾所皆知，東窗事發；真相大白"
+      },
+      {
+        "en": "on the instant",
+        "zh": "立即，馬上"
+      }
+    ]
+  },
+  {
+    "num": 256,
+    "word": "use",
+    "ipa": "[juz]",
+    "meaning": "vt. 使用，利用，耗費  n. 使用，利用",
+    "hook": "古法語us(效用)→拿來「利用」，用到最後就「耗盡」",
+    "cards": [
+      {
+        "phrase": "make use of",
+        "pos": "v.",
+        "zh": "利用，使用",
+        "syn": "utilize",
+        "emojis": "🎯📖💡",
+        "caption": "抓住每個機會好好練英文",
+        "examples": [
+          {
+            "en": "You must **make good use of** any opportunity to practice English.",
+            "zh": "你必須好好利用任何機會練習英語。"
+          }
+        ]
+      },
+      {
+        "phrase": "use up",
+        "pos": "v.",
+        "zh": "用完，耗盡",
+        "syn": "exhaust",
+        "emojis": "💸👛🪹",
+        "caption": "錢包花光一點也不剩",
+        "examples": [
+          {
+            "en": "They have **used up** their money.",
+            "zh": "他們已經把錢花光了。"
+          }
+        ]
+      },
+      {
+        "phrase": "no use",
+        "pos": "n.",
+        "zh": "沒有用",
+        "syn": "useless",
+        "emojis": "🚲💥😭",
+        "caption": "腳踏車壞了哭也沒用",
+        "examples": [
+          {
+            "en": "There is **no use** in crying about your broken bike.",
+            "zh": "你的腳踏車子壞了，哭也沒用。"
+          }
+        ]
+      },
+      {
+        "phrase": "of use",
+        "pos": "adj.",
+        "zh": "有用的",
+        "syn": "useful",
+        "emojis": "📚✨👍",
+        "caption": "好書將來派得上用場",
+        "examples": [
+          {
+            "en": "This book will be **of some use** to you in the future.",
+            "zh": "這本書將來對你會有用的。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "put ... to (good) use",
+        "zh": "充分利用，使用"
+      },
+      {
+        "en": "make the best/most of= make full advantage of",
+        "zh": "充分利用"
+      },
+      {
+        "en": "(be) of no service",
+        "zh": "無用"
+      },
+      {
+        "en": "avail oneself of",
+        "zh": "利用"
+      }
+    ]
+  },
+  {
+    "num": 257,
+    "word": "vote",
+    "ipa": "[vot]",
+    "meaning": "vi. 投票，表決",
+    "hook": "拉丁語votum(發誓/許願)→舉手許諾表態度→投票表決",
+    "cards": [
+      {
+        "phrase": "vote in",
+        "pos": "v.",
+        "zh": "投票選舉出（某人）",
+        "syn": "elect",
+        "emojis": "🗳️📊🎉",
+        "caption": "壓倒性選票送他上任當選",
+        "examples": [
+          {
+            "en": "He was **voted in** by an overwhelming majority.",
+            "zh": "他以壓倒多數的選票當選了。"
+          }
+        ]
+      },
+      {
+        "phrase": "vote out",
+        "pos": "v.",
+        "zh": "投票解除某人職位，罷免",
+        "syn": "oust",
+        "emojis": "🗳️👎🚪",
+        "caption": "多數選票把官員罷免出局",
+        "examples": [
+          {
+            "en": "They **voted** him **out** by a majority of 20.",
+            "zh": "他們以20票的多數罷免他的職位。"
+          }
+        ]
+      },
+      {
+        "phrase": "vote through",
+        "pos": "v.",
+        "zh": "表決通過",
+        "syn": "pass",
+        "emojis": "🏛️📜✅",
+        "caption": "大會投票讓改革案過關",
+        "examples": [
+          {
+            "en": "The assembly has **voted** the new reforms **through**.",
+            "zh": "大會投票通過了新的改革方案。"
+          }
+        ]
+      },
+      {
+        "phrase": "vote of confidence",
+        "pos": "n.",
+        "zh": "信任投票，贊同",
+        "syn": "endorsement",
+        "emojis": "🤝💯🗳️",
+        "caption": "投下贊成票表達力挺支持",
+        "examples": [
+          {
+            "en": "Thanks for your **vote of confidence**.",
+            "zh": "謝謝你對我的支持。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "turn down",
+        "zh": "否決"
+      },
+      {
+        "en": "vote of no confidence",
+        "zh": "不信任票，不贊成"
+      },
+      {
+        "en": "get through",
+        "zh": "通過"
+      },
+      {
+        "en": "express one's thanks to",
+        "zh": "致謝"
+      }
+    ]
+  },
+  {
+    "num": 258,
+    "word": "vote",
+    "ipa": "[vot]",
+    "meaning": "vi. 投票，表決",
+    "hook": "vote(發聲表決)→用手投票否決，也能用雙腳離開表態",
+    "cards": [
+      {
+        "phrase": "vote down",
+        "pos": "v.",
+        "zh": "投票擊敗，否決",
+        "syn": "reject",
+        "emojis": "🗳️📉❌",
+        "caption": "群眾投票把提案拉下否決",
+        "examples": [
+          {
+            "en": "People have **voted** him **down**.",
+            "zh": "人們以投票否決他。"
+          }
+        ]
+      },
+      {
+        "phrase": "vote with one's feet",
+        "pos": "v.",
+        "zh": "退席；退出；對～不滿，不同意",
+        "syn": "walk out",
+        "emojis": "👣🚶‍♀️🚶‍♂️",
+        "caption": "成群離開用雙腳表達不滿",
+        "examples": [
+          {
+            "en": "You can tell what the villagers think of the new rulers; they've been leaving in crowds, **voting with their feet**.",
+            "zh": "你該知道村民們對新統治者的態度了吧；他們成群結隊地離開，以示不滿。"
+          }
+        ]
+      },
+      {
+        "phrase": "vote of thanks",
+        "pos": "n.",
+        "zh": "公開致謝",
+        "syn": "tribute",
+        "emojis": "🎤👏💐",
+        "caption": "全場鼓掌向演講者公開致謝",
+        "examples": [
+          {
+            "en": "Mr. Smith proposed, and Mr. Green seconded, a **vote of thanks** to the lecturer.",
+            "zh": "史密斯先生提議向演說者鼓掌致謝，格林先生附議之。"
+          }
+        ]
+      },
+      {
+        "phrase": "put to the/a vote",
+        "pos": "v.",
+        "zh": "付諸表決，投票表決",
+        "syn": "ballot",
+        "emojis": "✋🗳️⚖️",
+        "caption": "把爭議事項直接交付表決",
+        "examples": [
+          {
+            "en": "Sweeping aside all opposition, he **put** the matter **to a vote**.",
+            "zh": "他置一切反對意見於不顧，堅持將此事進行投票表決。【sweep aside v. 放到一邊，不予理會】"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "lose an election",
+        "zh": "落選"
+      },
+      {
+        "en": "disapprove of",
+        "zh": "不同意"
+      },
+      {
+        "en": "on one's own authority",
+        "zh": "憑一己之意，獨斷專橫"
+      }
+    ]
+  },
+  {
+    "num": 259,
+    "word": "wait",
+    "ipa": "[wet]",
+    "meaning": "v. （～ for）等待，等候",
+    "hook": "源自「守望」→守在原地看著，直到人來或事了→等待",
+    "cards": [
+      {
+        "phrase": "wait about / around",
+        "pos": "v.",
+        "zh": "在某處等待（通常指無聊地和不耐煩地）",
+        "syn": "linger",
+        "emojis": "🚌⌚😤",
+        "caption": "苦等公車不耐煩原地徘徊",
+        "examples": [
+          {
+            "en": "They **waited about** for another bus, but none came.",
+            "zh": "他們不耐煩地等著下一輛公共汽車，可是一直沒有車來。"
+          }
+        ]
+      },
+      {
+        "phrase": "wait up",
+        "pos": "v.",
+        "zh": "熬夜等候",
+        "syn": "stay up",
+        "emojis": "🌙🕯️👀",
+        "caption": "深夜點燈撐著不睡等人歸",
+        "examples": [
+          {
+            "en": "I'll **wait up** for you tonight.",
+            "zh": "今天晚上我不睡覺也要等你。"
+          }
+        ]
+      },
+      {
+        "phrase": "wait out",
+        "pos": "v.",
+        "zh": "等到……結束",
+        "syn": "outlast",
+        "emojis": "⏳🛡️🏳️",
+        "caption": "以靜制動撐到敵人投降",
+        "examples": [
+          {
+            "en": "We shall **wait** the enemy **out**, and watch them starve.",
+            "zh": "我們將以靜制動，看著他們餓死。"
+          }
+        ]
+      },
+      {
+        "phrase": "wait and see",
+        "pos": "v.",
+        "zh": "等著瞧",
+        "syn": "bide one's time",
+        "emojis": "🤐⏳👀",
+        "caption": "先不說話等時間證明一切",
+        "examples": [
+          {
+            "en": "If you don't believe it, **wait and see**.",
+            "zh": "你若不信，請拭目以待。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "wait behind",
+        "zh": "等待"
+      },
+      {
+        "en": "stay up all night",
+        "zh": "熬夜"
+      },
+      {
+        "en": "mark time",
+        "zh": "(停滯不前)等待機會"
+      },
+      {
+        "en": "wait for",
+        "zh": "等待；期待"
+      }
+    ]
+  },
+  {
+    "num": 260,
+    "word": "walk",
+    "ipa": "[wɔk]",
+    "meaning": "vi. 行，走，外出罷工，生活",
+    "hook": "雙腳邁步向前→走路散步、氣憤走出罷工、人生各行各業",
+    "cards": [
+      {
+        "phrase": "walk one's chalks",
+        "pos": "v.",
+        "zh": "不告而別",
+        "syn": "leave secretly",
+        "emojis": "🧳🤫✈️",
+        "caption": "沒說一聲就收拾行李遠走",
+        "examples": [
+          {
+            "en": "He **walked his chalks** and went to Japan.",
+            "zh": "他不辭而別去了日本。"
+          }
+        ]
+      },
+      {
+        "phrase": "walk off",
+        "pos": "v.",
+        "zh": "用走路來消除",
+        "syn": "relieve",
+        "emojis": "🚶🌳💆",
+        "caption": "出門散步把頭痛走掉",
+        "examples": [
+          {
+            "en": "I used to **walk off** my headache.",
+            "zh": "我常常以散步來消除頭痛。"
+          }
+        ]
+      },
+      {
+        "phrase": "walk of life",
+        "pos": "n.",
+        "zh": "生活方式，行業",
+        "syn": "profession",
+        "emojis": "👩‍⚕️👨‍🍳👷",
+        "caption": "各行各業形形色色的人們",
+        "examples": [
+          {
+            "en": "The newsman interviewed people from all **walks of life**.",
+            "zh": "記者採訪了各界人士。"
+          }
+        ]
+      },
+      {
+        "phrase": "walk out",
+        "pos": "v.",
+        "zh": "罷工",
+        "syn": "strike",
+        "emojis": "🏭🪧🚶",
+        "caption": "工人放下工作走出廠區罷工",
+        "examples": [
+          {
+            "en": "There's another strike threatening; some of the workers **walked out** today.",
+            "zh": "又要發生一次罷工了，今天已有一些工人停工不做事了。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "French leave",
+        "zh": "不辭而別"
+      },
+      {
+        "en": "go out",
+        "zh": "罷工"
+      },
+      {
+        "en": "get along/on",
+        "zh": "生活"
+      },
+      {
+        "en": "line of business",
+        "zh": "行業，業務"
+      }
+    ]
+  },
+  {
+    "num": 261,
+    "word": "watch",
+    "ipa": "[watʃ]",
+    "meaning": "v. 注視，留神，觀察，監視，警戒",
+    "hook": "與wake(醒)同源→睜眼清醒不鬆懈→注視、看守、警戒",
+    "cards": [
+      {
+        "phrase": "watch one's step",
+        "pos": "v.",
+        "zh": "留意不犯錯",
+        "syn": "be careful",
+        "emojis": "👀👣⚠️",
+        "caption": "看準腳步小心別再出差錯",
+        "examples": [
+          {
+            "en": "**Watch your step**, young man! If you're late for work again you will lose your job.",
+            "zh": "當心，年輕人！如果你上班再遲到，你就會丟了工作。"
+          }
+        ]
+      },
+      {
+        "phrase": "watch out",
+        "pos": "v.",
+        "zh": "小心，提防",
+        "syn": "beware",
+        "emojis": "🚨👀🛡️",
+        "caption": "睜大眼睛提防上當受騙",
+        "examples": [
+          {
+            "en": "You'll be cheated if you don't **watch out**.",
+            "zh": "如果你不小心，就會上當受騙。"
+          }
+        ]
+      },
+      {
+        "phrase": "watch over",
+        "pos": "v.",
+        "zh": "監視，看守",
+        "syn": "guard",
+        "emojis": "👮🔦🔒",
+        "caption": "警察在旁緊盯看守不放",
+        "examples": [
+          {
+            "en": "They were **watched over** by the policemen.",
+            "zh": "他們由警察看守。"
+          }
+        ]
+      },
+      {
+        "phrase": "on the watch",
+        "pos": "adj.",
+        "zh": "留心，警戒",
+        "syn": "alert",
+        "emojis": "🛃💎🔎",
+        "caption": "海關緊盯走私保持警戒",
+        "examples": [
+          {
+            "en": "The customs inspector was **on the watch** for diamond smugglers.",
+            "zh": "海關檢查人員留心是否有寶石走私犯。【smuggler [ˈsmʌglə] n. 走私犯】"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "look out for",
+        "zh": "密切注意，提防"
+      },
+      {
+        "en": "keep off the grass",
+        "zh": "小心；勿近草坪"
+      },
+      {
+        "en": "keep one's eyes on",
+        "zh": "注視，提防"
+      },
+      {
+        "en": "keep an eye out",
+        "zh": "警覺"
+      }
+    ]
+  },
+  {
+    "num": 262,
+    "word": "wear",
+    "ipa": "[wɛr]",
+    "meaning": "v. 穿，戴，磨損，用舊",
+    "hook": "衣鞋「穿戴」在身上天天摩擦→越穿越薄、磨損用舊",
+    "cards": [
+      {
+        "phrase": "wear away",
+        "pos": "v.",
+        "zh": "磨損",
+        "syn": "erode",
+        "emojis": "🪨💨🕳️",
+        "caption": "石碑銘文歷經風化磨損",
+        "examples": [
+          {
+            "en": "The inscriptions on the stones have **worn away**.",
+            "zh": "石頭上的碑文已經被磨損了。【inscription [ɪnˈskrɪpʃən] n. 碑銘；銘文】"
+          }
+        ]
+      },
+      {
+        "phrase": "wear down",
+        "pos": "v.",
+        "zh": "磨掉；耗損",
+        "syn": "wear out",
+        "emojis": "👟📉🕳️",
+        "caption": "鞋底越磨越平終於破洞",
+        "examples": [
+          {
+            "en": "The soles of my shoes are **worn down**. It's time to get a new pair.",
+            "zh": "我的鞋底磨破了，該換雙新鞋了。"
+          }
+        ]
+      },
+      {
+        "phrase": "wear well",
+        "pos": "v.",
+        "zh": "經久耐用",
+        "syn": "last",
+        "emojis": "👕🧺💪",
+        "caption": "布料好洗又耐磨穿很久",
+        "examples": [
+          {
+            "en": "Nylon is easy to wash. It **wears well** too.",
+            "zh": "尼龍既好洗又耐磨。"
+          }
+        ]
+      },
+      {
+        "phrase": "wear thin",
+        "pos": "v.",
+        "zh": "變薄，磨薄",
+        "syn": "fray",
+        "emojis": "👖🦵🔍",
+        "caption": "舊褲膝蓋布料磨得薄透",
+        "examples": [
+          {
+            "en": "His old pair of pants has **worn thin** at the knees.",
+            "zh": "他舊褲子的膝蓋處已經磨薄了。【pants [pænts] n. 褲子，短褲】"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "wear and tear",
+        "zh": "損耗；磨損"
+      },
+      {
+        "en": "(be) down at heel",
+        "zh": "(鞋履)後跟破損的；邋遢的"
+      },
+      {
+        "en": "pull on",
+        "zh": "穿，戴"
+      }
+    ]
+  },
+  {
+    "num": 263,
+    "word": "win",
+    "ipa": "[wɪn]",
+    "meaning": "v. （獲）勝，贏得",
+    "hook": "古英語winnan(奮鬥)→苦拼突破→終於獲勝贏榮譽",
+    "cards": [
+      {
+        "phrase": "win out/through",
+        "pos": "v.",
+        "zh": "經過艱苦努力和克服困難而取得成功",
+        "syn": "prevail",
+        "emojis": "🧗‍♂️💪🏆",
+        "caption": "咬牙克服難關終於成功",
+        "examples": [
+          {
+            "en": "Although it was a difficult problem, in the end he **won out**.",
+            "zh": "雖然這個問題很棘手，最後他還是把它解決了。"
+          }
+        ]
+      },
+      {
+        "phrase": "win in a walk/breeze",
+        "pos": "v.",
+        "zh": "輕易獲勝",
+        "syn": "cruise",
+        "emojis": "🚶💨🥇",
+        "caption": "像散步吹風般輕鬆奪冠",
+        "examples": [
+          {
+            "en": "He was expected to **win in a walk**, but he was badly beaten instead.",
+            "zh": "人們以為他會輕易獲勝，但是他卻被打得一敗塗地。"
+          }
+        ]
+      },
+      {
+        "phrase": "win one's spurs",
+        "pos": "v.",
+        "zh": "獲得榮譽，成名",
+        "syn": "make a name",
+        "emojis": "💡🏅🌟",
+        "caption": "年少憑發明贏得榮譽成名",
+        "examples": [
+          {
+            "en": "Edison **won his spurs** as an inventor while he was still young.",
+            "zh": "愛迪生很年輕時就因創造發明而一舉成名。【spur [spɝ] n. 激勵】"
+          }
+        ]
+      },
+      {
+        "phrase": "win the day",
+        "pos": "v.",
+        "zh": "戰勝，成功",
+        "syn": "triumph",
+        "emojis": "⚔️🎉🏆",
+        "caption": "決定性一戰贏得今日勝利",
+        "examples": [
+          {
+            "en": "We've **won the day**.",
+            "zh": "我們獲勝了。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "win one's way",
+        "zh": "憑自己的努力而獲得成功"
+      },
+      {
+        "en": "walk away from",
+        "zh": "在比賽中輕而易舉地獲勝"
+      },
+      {
+        "en": "rack up",
+        "zh": "贏得；獲得"
+      },
+      {
+        "en": "triumph over",
+        "zh": "戰勝，克服"
+      }
+    ]
+  },
+  {
+    "num": 264,
+    "word": "work",
+    "ipa": "[wɝk]",
+    "meaning": "v. （使）工作，有作用，經營",
+    "hook": "投入能量「做工」→耕耘事業、產生藥效作用、用心經營",
+    "cards": [
+      {
+        "phrase": "work up",
+        "pos": "v.",
+        "zh": "透過努力、勤奮逐步建立，逐漸發展起來",
+        "syn": "build up",
+        "emojis": "🧱🏢📈",
+        "caption": "白手起家一點一滴建公司",
+        "examples": [
+          {
+            "en": "Smith has **worked** the firm **up** from almost nothing.",
+            "zh": "史密斯幾乎是白手起家才努力建立這家公司。"
+          }
+        ]
+      },
+      {
+        "phrase": "work on",
+        "pos": "v.",
+        "zh": "對～產生影響",
+        "syn": "affect",
+        "emojis": "💊🤒✨",
+        "caption": "良藥發揮作用對症見效",
+        "examples": [
+          {
+            "en": "The medicine that the doctor prescribed **worked on** his illness.",
+            "zh": "醫生開的那種藥對他的病有效果。【prescribe [prɪˈskraɪb] v. 處（方），開（藥）】"
+          }
+        ]
+      },
+      {
+        "phrase": "work at",
+        "pos": "v.",
+        "zh": "致力於，從事於",
+        "syn": "study",
+        "emojis": "🔬📘🧠",
+        "caption": "埋首鑽研一門全新學科",
+        "examples": [
+          {
+            "en": "He is **working at** a new subject.",
+            "zh": "他正在研究一門新的學科。"
+          }
+        ]
+      },
+      {
+        "phrase": "work away",
+        "pos": "v.",
+        "zh": "繼續工作，一個勁地做下去",
+        "syn": "keep working",
+        "emojis": "💻⏰🔥",
+        "caption": "從早忙到晚一刻也不停歇",
+        "examples": [
+          {
+            "en": "He has been **working away** without a break ever since breakfast.",
+            "zh": "他從早飯後就一直在忙個不停。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "have effect on",
+        "zh": "對～有影響"
+      },
+      {
+        "en": "apply oneself to (sth.)",
+        "zh": "致力於"
+      },
+      {
+        "en": "get ground",
+        "zh": "發展，進展，壯大"
+      },
+      {
+        "en": "deal in",
+        "zh": "經營"
+      }
+    ]
+  },
+  {
+    "num": 265,
+    "word": "write",
+    "ipa": "[raɪt]",
+    "meaning": "vi. 寫，寫信，寫作",
+    "hook": "古英語writan(刻畫)→下筆成文→寫出、寫讚或寫貶",
+    "cards": [
+      {
+        "phrase": "write out",
+        "pos": "v.",
+        "zh": "全部寫出",
+        "syn": "write in full",
+        "emojis": "✍️📄✅",
+        "caption": "把事情始末完整寫在紙上",
+        "examples": [
+          {
+            "en": "The teacher asked her to **write** the whole thing **out**.",
+            "zh": "老師讓她把事情的始末都寫出來。"
+          }
+        ]
+      },
+      {
+        "phrase": "write oneself out",
+        "pos": "v.",
+        "zh": "竭盡才智無法再寫，江郎才盡",
+        "syn": "run dry",
+        "emojis": "🖋️🪫😫",
+        "caption": "靈感枯竭寫不出半個字",
+        "examples": [
+          {
+            "en": "He has **written himself out**.",
+            "zh": "他已經竭盡才智，寫不出東西來了。"
+          }
+        ]
+      },
+      {
+        "phrase": "write down",
+        "pos": "v.",
+        "zh": "寫文章貶低或詆毀",
+        "syn": "disparage",
+        "emojis": "📰✍️👎",
+        "caption": "寫文章把這場運動寫臭",
+        "examples": [
+          {
+            "en": "They tried in vain to **write down** the movement.",
+            "zh": "他們試圖寫文章詆毀這個運動，可是枉費心機。【in vain adv. 徒然】"
+          }
+        ]
+      },
+      {
+        "phrase": "write up",
+        "pos": "v.",
+        "zh": "寫文章讚揚",
+        "syn": "praise",
+        "emojis": "🎭✍️👏",
+        "caption": "評論家撰文盛讚演員演技",
+        "examples": [
+          {
+            "en": "The critics **wrote up** the acting of the players.",
+            "zh": "評論家們寫文章讚揚了演員們的演技。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "write off",
+        "zh": "一口氣寫成，寫信寄出"
+      },
+      {
+        "en": "write for",
+        "zh": "撰(投)稿，為(生活)寫文章"
+      },
+      {
+        "en": "play down",
+        "zh": "貶低"
+      },
+      {
+        "en": "play up",
+        "zh": "宣傳，誇大"
+      }
+    ]
+  }
+]

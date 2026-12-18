@@ -1,0 +1,980 @@
+[
+  {
+    "num": 34,
+    "word": "as",
+    "ipa": "[æz]",
+    "meaning": "conj. 與～一樣",
+    "hook": "兩邊拉平「與～一樣」，延伸出照常、不妨與一樣好的對等感",
+    "cards": [
+      {
+        "phrase": "as usual",
+        "pos": "adv.",
+        "zh": "照常",
+        "syn": "as always",
+        "emojis": "🌅☕💼✅",
+        "caption": "每天照常上班不變",
+        "examples": [
+          {
+            "en": "Despite the threat of war, people went about their work **as usual**.",
+            "zh": "儘管面對戰爭的威脅，人們仍然照常工作。【go about v. 著手做，從事】"
+          }
+        ]
+      },
+      {
+        "phrase": "may as well",
+        "pos": "adv.",
+        "zh": "還是～好了；不妨",
+        "syn": "might as well",
+        "emojis": "🤷‍♂️🌙🛏️💤",
+        "caption": "沒事做不如去睡吧",
+        "examples": [
+          {
+            "en": "There is nothing to do, so I **may as well** go to bed.",
+            "zh": "沒什麼事可做，我還是上床睡覺好了。"
+          },
+          {
+            "en": "I **may as well** tell you that you're altogether mistaken.",
+            "zh": "我不妨告訴你，你完全誤解了。"
+          }
+        ]
+      },
+      {
+        "phrase": "as well as",
+        "pos": "conj.",
+        "zh": "既～又、和～都",
+        "syn": "in addition to",
+        "emojis": "🤝😊😢⚖️",
+        "caption": "同甘也共苦兩者兼具",
+        "examples": [
+          {
+            "en": "Let's share in our troubles **as well as** our joys.",
+            "zh": "讓我們同甘共苦吧。【share in v. 分享，分擔】"
+          },
+          {
+            "en": "The editors **as well as** the proofreaders are working overtime.",
+            "zh": "編輯和校對者都在加班。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "as a matter of fact",
+        "zh": "事實上"
+      },
+      {
+        "en": "as a result (of)",
+        "zh": "(作為)結果"
+      },
+      {
+        "en": "as a whole",
+        "zh": "總體上，總而言之"
+      },
+      {
+        "en": "as a rule",
+        "zh": "通常"
+      }
+    ]
+  },
+  {
+    "num": 35,
+    "word": "at",
+    "ipa": "[æt]",
+    "meaning": "prep. 在，在～方面",
+    "hook": "像座標箭頭精準「在」某一點或狀態，串起距離、代價與心境",
+    "cards": [
+      {
+        "phrase": "at a loss",
+        "pos": "adv.",
+        "zh": "困惑，不知所措",
+        "syn": "confused",
+        "emojis": "😵‍💫❓😶💭",
+        "caption": "腦袋打結不知怎麼辦",
+        "examples": [
+          {
+            "en": "They were **at a loss** for a reply.",
+            "zh": "他們張口結舌，不知如何回答。"
+          }
+        ]
+      },
+      {
+        "phrase": "at all/any costs",
+        "pos": "adv.",
+        "zh": "不惜任何代價",
+        "syn": "no matter what",
+        "emojis": "💸🔥🛡️💪",
+        "caption": "花光代價也要守住",
+        "examples": [
+          {
+            "en": "We will save his life **at all costs**.",
+            "zh": "我們將不惜任何代價挽救他的生命。"
+          }
+        ]
+      },
+      {
+        "phrase": "at hand",
+        "pos": "adv.",
+        "zh": "在手邊，在附近，即將到來",
+        "syn": "nearby",
+        "emojis": "✋💵⏳🏆",
+        "caption": "伸手就拿得到就在眼前",
+        "examples": [
+          {
+            "en": "You have to keep some money **at hand** when making a journey.",
+            "zh": "外出旅行時，你要手邊準備些錢。"
+          },
+          {
+            "en": "Victory is **at hand**.",
+            "zh": "勝利在望。"
+          }
+        ]
+      },
+      {
+        "phrase": "at all",
+        "pos": "adv.",
+        "zh": "根本",
+        "syn": "in the slightest",
+        "emojis": "🙅‍♂️😌0️⃣✨",
+        "caption": "一丁點緊張也沒有",
+        "examples": [
+          {
+            "en": "He was not **at all** nervous.",
+            "zh": "他一點都不緊張。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "at ease",
+        "zh": "自由自在，無拘無束"
+      },
+      {
+        "en": "at all events",
+        "zh": "無論如何"
+      },
+      {
+        "en": "at sea",
+        "zh": "不知怎樣才好"
+      },
+      {
+        "en": "at any rate",
+        "zh": "無論如何"
+      }
+    ]
+  },
+  {
+    "num": 36,
+    "word": "at",
+    "ipa": "[æt]",
+    "meaning": "prep. 在，在～方面",
+    "hook": "定點鎖定目標「在」某一刻或對象，延伸出聽憑、隨機與狀態",
+    "cards": [
+      {
+        "phrase": "at one's disposal",
+        "pos": "adv.",
+        "zh": "由某人支配",
+        "syn": "available to",
+        "emojis": "🔑🤲📋✅",
+        "caption": "鑰匙交給你隨意安排",
+        "examples": [
+          {
+            "en": "I'll leave the matter **at your disposal**.",
+            "zh": "我會把這事留給你處理。"
+          }
+        ]
+      },
+      {
+        "phrase": "at intervals",
+        "pos": "adv.",
+        "zh": "不時；相隔一定距離",
+        "syn": "periodically",
+        "emojis": "🏮➖🏮➖",
+        "caption": "隔一段距離就一盞燈",
+        "examples": [
+          {
+            "en": "The doctor visits us **at intervals**.",
+            "zh": "醫生不時來看我們。"
+          },
+          {
+            "en": "Lamp posts stand **at intervals** in the street.",
+            "zh": "街上相隔不遠就有路燈柱子。"
+          }
+        ]
+      },
+      {
+        "phrase": "at random",
+        "pos": "adv.",
+        "zh": "隨便地",
+        "syn": "randomly",
+        "emojis": "🙈📚🎲👉",
+        "caption": "閉眼從書架隨手抽書",
+        "examples": [
+          {
+            "en": "He took a book **at random** from the shelf.",
+            "zh": "他從書架上隨便拿了一本書。"
+          }
+        ]
+      },
+      {
+        "phrase": "at large",
+        "pos": "adv.",
+        "zh": "未被逮捕",
+        "syn": "on the loose",
+        "emojis": "🚨🏃‍♂️🔓🌃",
+        "caption": "嫌犯在逃還沒抓到",
+        "examples": [
+          {
+            "en": "As the murderer was **at large**, people were afraid to go out.",
+            "zh": "因為殺人犯尚未被逮捕，人們害怕出門。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "at will",
+        "zh": "隨意，任意"
+      },
+      {
+        "en": "at one's service",
+        "zh": "樂意幫助，聽～使喚"
+      },
+      {
+        "en": "at home",
+        "zh": "自在，無拘束"
+      },
+      {
+        "en": "at the mercy of",
+        "zh": "在～掌控中；任由～擺佈"
+      }
+    ]
+  },
+  {
+    "num": 37,
+    "word": "attention",
+    "ipa": "[ə'tɛnʃən]",
+    "meaning": "n. 注意",
+    "hook": "ad(朝向)+tend(伸展)=把心神朝某處拉緊「注意」",
+    "cards": [
+      {
+        "phrase": "be all attention",
+        "pos": "v.",
+        "zh": "十分注意，全神貫注",
+        "syn": "listen intently",
+        "emojis": "👀👂🧠✨",
+        "caption": "雙眼耳朵全開專心聽",
+        "examples": [
+          {
+            "en": "He **is all attention**.",
+            "zh": "他全神貫注。"
+          }
+        ]
+      },
+      {
+        "phrase": "draw attention to",
+        "pos": "v.",
+        "zh": "引起注意",
+        "syn": "attract notice",
+        "emojis": "🔦👉🙋‍♀️👀",
+        "caption": "聚光燈打過來吸引目光",
+        "examples": [
+          {
+            "en": "She is reluctant to **draw attention to** herself.",
+            "zh": "她不願引起別人注意自己。"
+          }
+        ]
+      },
+      {
+        "phrase": "rivet one's attention",
+        "pos": "v.",
+        "zh": "集中注意",
+        "syn": "captivate",
+        "emojis": "🔩👁️🧲🔒",
+        "caption": "像鉚釘牢牢鎖住視線",
+        "examples": [
+          {
+            "en": "His voice **riveted their attention**.",
+            "zh": "他的聲音吸引了他們的注意。【rivet ['rɪvɪt] v. 用鉚釘釘牢，固定】"
+          }
+        ]
+      },
+      {
+        "phrase": "pay attention to",
+        "pos": "v.",
+        "zh": "注意",
+        "syn": "heed",
+        "emojis": "🚦👀⚠️🚗",
+        "caption": "緊盯號誌千萬別分心",
+        "examples": [
+          {
+            "en": "**Pay attention to** the traffic signs!",
+            "zh": "注意交通號誌！"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "call attention to",
+        "zh": "引起注意"
+      },
+      {
+        "en": "give one's attention to",
+        "zh": "注意"
+      },
+      {
+        "en": "steal the show",
+        "zh": "搶出風頭"
+      },
+      {
+        "en": "focus on",
+        "zh": "集中"
+      }
+    ]
+  },
+  {
+    "num": 38,
+    "word": "average",
+    "ipa": "['ævərɪdʒ]",
+    "meaning": "n. 平均水準，平均數  adj. 平均的，一般的，通常的  v. 使達到平均水準，使平衡，均分",
+    "hook": "原指海商均攤貨損，引申把高低拉平算出「平均」水準",
+    "cards": [
+      {
+        "phrase": "average down",
+        "pos": "v.",
+        "zh": "攤薄，攤低(以較低的價格買進更多的證券或商品以降低自己存量的平均成本)",
+        "syn": "lower cost basis",
+        "emojis": "📉🛒💰⚖️",
+        "caption": "逢低加碼把成本攤平",
+        "examples": [
+          {
+            "en": "The investor want to **average down** the cost of his holding by buying the stock again at a lower price.",
+            "zh": "這位投資者想在更低的價格再買入股票以攤低持股成本。"
+          }
+        ]
+      },
+      {
+        "phrase": "average out",
+        "pos": "v.",
+        "zh": "算出～的平均數",
+        "syn": "even out",
+        "emojis": "🧾🧮📊💡",
+        "caption": "帳單加總算出平均值",
+        "examples": [
+          {
+            "en": "How do your living expenses **average out** for the last term?",
+            "zh": "你上學期的生活費用平均是多少？"
+          }
+        ]
+      },
+      {
+        "phrase": "average out to",
+        "pos": "v.",
+        "zh": "平均達",
+        "syn": "amount to on average",
+        "emojis": "🍱📅💴⚖️",
+        "caption": "伙食攤算下來每天幾元",
+        "examples": [
+          {
+            "en": "Meals at school **average out to** about 15 Yuan per day.",
+            "zh": "學校伙食平均每天約15元。"
+          }
+        ]
+      },
+      {
+        "phrase": "above average",
+        "pos": "adv.",
+        "zh": "高於平均水準",
+        "syn": "superior",
+        "emojis": "📊📈🌟🎓",
+        "caption": "分數越過均線名列前茅",
+        "examples": [
+          {
+            "en": "Tom is **above average** in his lessons.",
+            "zh": "湯姆的成績高於平均標準。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "average out at",
+        "zh": "平均是"
+      },
+      {
+        "en": "average up",
+        "zh": "把(薪資等)提高到平均水準"
+      },
+      {
+        "en": "below average",
+        "zh": "低於平均水準"
+      },
+      {
+        "en": "take an average",
+        "zh": "平均起，折衷"
+      }
+    ]
+  },
+  {
+    "num": 39,
+    "word": "back",
+    "ipa": "[bæk]",
+    "meaning": "adj. 後面的  adv. 向後地  n. 後面，背部  v. 後退，支援",
+    "hook": "人往「背後」退能當靠山「支援」，轉向來回、暗中與熟悉",
+    "cards": [
+      {
+        "phrase": "back up",
+        "pos": "v.",
+        "zh": "支援，證明；倒退",
+        "syn": "support / reverse",
+        "emojis": "🛡️📄🚗↩️",
+        "caption": "找證據撐腰或倒車後退",
+        "examples": [
+          {
+            "en": "Do you have any facts to **back up** all this?",
+            "zh": "你有任何事實可以證明這一切嗎？"
+          },
+          {
+            "en": "You'll have to **back up** and turn around.",
+            "zh": "你得後退，然後掉過頭來。"
+          }
+        ]
+      },
+      {
+        "phrase": "back and forth",
+        "pos": "adv.",
+        "zh": "來回地",
+        "syn": "to and fro",
+        "emojis": "🚶‍♂️↔️🏠💭",
+        "caption": "在屋裡不停來回踱步",
+        "examples": [
+          {
+            "en": "He walked **back and forth** in the room, thinking about the problem.",
+            "zh": "他在屋裡來回走動，思考著這個問題。"
+          }
+        ]
+      },
+      {
+        "phrase": "know something like the back of one's hand",
+        "pos": "v.",
+        "zh": "瞭如指掌；非常熟悉(某地等)",
+        "syn": "know inside out",
+        "emojis": "🚕🗺️✋🔍",
+        "caption": "像看自己手背般熟悉",
+        "examples": [
+          {
+            "en": "The taxi driver **knows** the layout of the back streets **like the back of her hand**.",
+            "zh": "這位計程車司機對那些偏僻的街道瞭如指掌。"
+          }
+        ]
+      },
+      {
+        "phrase": "behind one's back",
+        "pos": "adv.",
+        "zh": "背地裡，在暗中",
+        "syn": "secretly",
+        "emojis": "🗣️🤫👥💢",
+        "caption": "趁轉身在背後說壞話",
+        "examples": [
+          {
+            "en": "It's shabby to speak ill of others **behind their back**.",
+            "zh": "在背後講人壞話是令人鄙視的。【speak ill of v. 說壞話】"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "back door",
+        "zh": "後門，秘密的手段"
+      },
+      {
+        "en": "to and from",
+        "zh": "來回地，往返地"
+      },
+      {
+        "en": "back away (from)",
+        "zh": "撤退"
+      },
+      {
+        "en": "pull strings",
+        "zh": "走後門，運用關係(源於拉木偶的線)，操縱、影響某人"
+      }
+    ]
+  },
+  {
+    "num": 40,
+    "word": "bad",
+    "ipa": "[bæd]",
+    "meaning": "adj. 壞的",
+    "hook": "核心是「壞的、腐敗的」，延伸出恩怨、爛帳、低潮與惡化",
+    "cards": [
+      {
+        "phrase": "bad blood",
+        "pos": "n.",
+        "zh": "不快或恩怨",
+        "syn": "ill will",
+        "emojis": "😠⚡💔😒",
+        "caption": "兩人之間火藥味恩怨深",
+        "examples": [
+          {
+            "en": "There is **bad blood** between them.",
+            "zh": "他們之間感情不和。"
+          }
+        ]
+      },
+      {
+        "phrase": "bad debt",
+        "pos": "n.",
+        "zh": "呆帳(收不回來的帳)，壞帳",
+        "syn": "uncollectible debt",
+        "emojis": "🧾💸🕳️❌",
+        "caption": "錢收不回來變壞帳勾銷",
+        "examples": [
+          {
+            "en": "If it's a small amount we write it off as a **bad debt**.",
+            "zh": "如果金額小，就以壞帳結案。【write off v. 登出，勾銷】"
+          }
+        ]
+      },
+      {
+        "phrase": "a bad patch",
+        "pos": "n.",
+        "zh": "倒楣時期，衰敗時期",
+        "syn": "rough patch",
+        "emojis": "🌧️⛈️😩⏳",
+        "caption": "走進烏雲籠罩的艱難期",
+        "examples": [
+          {
+            "en": "She's been through **a bad patch** recently.",
+            "zh": "她最近經歷了一段困難的時期。"
+          }
+        ]
+      },
+      {
+        "phrase": "go from bad to worse",
+        "pos": "v.",
+        "zh": "每況愈下",
+        "syn": "deteriorate",
+        "emojis": "📉🏭🌫️😱",
+        "caption": "情況一路下滑越變越糟",
+        "examples": [
+          {
+            "en": "In recent years, pollution has **gone from bad to worse** all over the world.",
+            "zh": "最近幾年，全世界的污染日益嚴重。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "bad egg",
+        "zh": "壞蛋；不好的東西"
+      },
+      {
+        "en": "bad apple",
+        "zh": "【美俚】壞傢伙，壞蛋"
+      },
+      {
+        "en": "bad to the core",
+        "zh": "壞到極點"
+      },
+      {
+        "en": "in a bad way",
+        "zh": "病重的；在困境中"
+      }
+    ]
+  },
+  {
+    "num": 41,
+    "word": "bag",
+    "ipa": "[bæg]",
+    "meaning": "n. 袋子",
+    "hook": "「袋子」把東西裝進去＝穩操勝券、全套法寶或全部家當",
+    "cards": [
+      {
+        "phrase": "the whole bag of tricks",
+        "pos": "n.",
+        "zh": "一切方法",
+        "syn": "every possible method",
+        "emojis": "🎩🐰🪄🧰",
+        "caption": "魔術袋裡的法寶全出盡",
+        "examples": [
+          {
+            "en": "I've tried **the whole bag of tricks**, but matters remain just as they were.",
+            "zh": "我所有的方法我都試過了，但問題依然沒有解決。"
+          }
+        ]
+      },
+      {
+        "phrase": "a bag of bones",
+        "pos": "n.",
+        "zh": "骨瘦如柴的人",
+        "syn": "skinny person",
+        "emojis": "🦴👜🧍‍♀️💨",
+        "caption": "瘦得像袋子裝滿骨頭",
+        "examples": [
+          {
+            "en": "The fashion model is **a bag of bones**.",
+            "zh": "這位時裝模特兒骨瘦如柴。"
+          }
+        ]
+      },
+      {
+        "phrase": "in the bag",
+        "pos": "adv.",
+        "zh": "十拿九穩，確定無疑",
+        "syn": "guaranteed",
+        "emojis": "🏆💼🔒✅",
+        "caption": "獎盃已放進袋裡穩贏了",
+        "examples": [
+          {
+            "en": "My promotion is **in the bag**.",
+            "zh": "我的升遷已經確定了。"
+          }
+        ]
+      },
+      {
+        "phrase": "bag and baggage",
+        "pos": "n.",
+        "zh": "全部財物，全部家當；徹底地",
+        "syn": "all belongings",
+        "emojis": "🧳🎒📦🚪",
+        "caption": "大包小包連家當全搬走",
+        "examples": [
+          {
+            "en": "Her tenant left, **bag and baggage**, without paying the rent.",
+            "zh": "她的房客未付房租就帶著全部家當離開了。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "beyond doubt",
+        "zh": "無疑地"
+      },
+      {
+        "en": "give sb. the bag",
+        "zh": "解雇某人"
+      },
+      {
+        "en": "set one's bag for",
+        "zh": "對～有野心，設計謀取"
+      },
+      {
+        "en": "let the cat out of the bag",
+        "zh": "洩漏秘密"
+      }
+    ]
+  },
+  {
+    "num": 42,
+    "word": "ball",
+    "ipa": "[bɔl]",
+    "meaning": "n. 球，球狀物，子彈，舞會，盡情地玩",
+    "hook": "「球」滾動代表機會與推進，「舞會」則引申為盡情狂歡",
+    "cards": [
+      {
+        "phrase": "have the ball at one's feet",
+        "pos": "v.",
+        "zh": "有成功的好機會",
+        "syn": "have the advantage",
+        "emojis": "⚽👟🎯🏆",
+        "caption": "球正好在腳邊等著起腳",
+        "examples": [
+          {
+            "en": "Don't hesitate! You **have the ball at your feet**.",
+            "zh": "別猶豫了！你有成功的好機會。"
+          }
+        ]
+      },
+      {
+        "phrase": "have a ball",
+        "pos": "v.",
+        "zh": "【美俚】玩得痛快",
+        "syn": "have a great time",
+        "emojis": "🎉💃🕺🥳",
+        "caption": "舞會派對嗨翻玩得痛快",
+        "examples": [
+          {
+            "en": "We **had a ball** at the party.",
+            "zh": "我們在派對上玩得很痛快。"
+          }
+        ]
+      },
+      {
+        "phrase": "keep the ball rolling",
+        "pos": "v.",
+        "zh": "使某事繼續下去",
+        "syn": "keep going",
+        "emojis": "⚽💨🔄🏃‍♂️",
+        "caption": "讓球一直滾下去別停",
+        "examples": [
+          {
+            "en": "Don't stop! **Keep the ball rolling**!",
+            "zh": "別停下來！繼續！"
+          }
+        ]
+      },
+      {
+        "phrase": "keep one's eye on the ball",
+        "pos": "v.",
+        "zh": "保持警惕",
+        "syn": "stay alert",
+        "emojis": "👁️⚾🧠⚠️",
+        "caption": "雙眼緊盯來球絕不鬆懈",
+        "examples": [
+          {
+            "en": "You must **keep your eye on the ball** to make sure nothing goes wrong.",
+            "zh": "你必須保持警惕，以確定沒有差錯。【go wrong v. 出錯】"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "ball of fire",
+        "zh": "【口】生龍活虎，精力充沛的人"
+      },
+      {
+        "en": "play ball with",
+        "zh": "與～合作"
+      },
+      {
+        "en": "curve ball",
+        "zh": "【美】(棒球)曲球；花招"
+      },
+      {
+        "en": "set the ball rolling",
+        "zh": "開始進行某種工作"
+      }
+    ]
+  },
+  {
+    "num": 43,
+    "word": "bare",
+    "ipa": "[bɛr]",
+    "meaning": "adj. 赤裸的",
+    "hook": "「赤裸」剝去外層＝只剩骨頭(本質)、揭露與赤手空拳",
+    "cards": [
+      {
+        "phrase": "bare bones",
+        "pos": "n.",
+        "zh": "大概，本質",
+        "syn": "essentials",
+        "emojis": "🦴🔍📝💡",
+        "caption": "剝掉外肉只剩核心骨架",
+        "examples": [
+          {
+            "en": "The **bare bones** of the conflict are profit.",
+            "zh": "衝突的本質是利益。"
+          }
+        ]
+      },
+      {
+        "phrase": "lay bare",
+        "pos": "v.",
+        "zh": "揭露",
+        "syn": "expose",
+        "emojis": "📖🕵️‍♂️🔦🔓",
+        "caption": "掀開遮布把真相攤出來",
+        "examples": [
+          {
+            "en": "In his book, he **laid bare** the foulness of man.",
+            "zh": "他在他的著作裡，揭露了人類的卑鄙。"
+          }
+        ]
+      },
+      {
+        "phrase": "with one's bare hands",
+        "pos": "adv.",
+        "zh": "赤手空拳地",
+        "syn": "unarmed",
+        "emojis": "✋👊🐅💥",
+        "caption": "手無寸鐵直接空手搏鬥",
+        "examples": [
+          {
+            "en": "He killed a tiger **with his bare hands**.",
+            "zh": "他赤手空拳打死了一隻老虎。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "in one's bare skin",
+        "zh": "裸體的，一絲不掛的"
+      },
+      {
+        "en": "make/earn a bare living",
+        "zh": "過著僅能糊口的日子"
+      },
+      {
+        "en": "bare land",
+        "zh": "不毛之地"
+      },
+      {
+        "en": "show up",
+        "zh": "揭露，露出，露面"
+      }
+    ]
+  },
+  {
+    "num": 44,
+    "word": "bark",
+    "ipa": "[bark]",
+    "meaning": "v. 吠；n. 樹皮",
+    "hook": "狗「吠」聲勢大但未必咬人，亂吠月亮或錯樹＝徒勞弄錯",
+    "cards": [
+      {
+        "phrase": "one's bark is worse than one's bite",
+        "pos": "v.",
+        "zh": "說話嚴厲，但並無惡意",
+        "syn": "harmless despite harsh words",
+        "emojis": "🐕📢😤😇",
+        "caption": "吠很大聲其實不會真咬",
+        "examples": [
+          {
+            "en": "Don't worry about it too much! **His bark is worse than his bite**.",
+            "zh": "別太擔心！他說得嚴厲，但並無惡意。"
+          }
+        ]
+      },
+      {
+        "phrase": "bark at the moon",
+        "pos": "v.",
+        "zh": "吠月，徒勞",
+        "syn": "waste effort",
+        "emojis": "🐺🌕🗣️💨",
+        "caption": "對著高掛月亮叫也白費",
+        "examples": [
+          {
+            "en": "Want a raise? Don't **bark at the moon**!",
+            "zh": "想加薪？別徒勞了！"
+          }
+        ]
+      },
+      {
+        "phrase": "bark up the wrong tree",
+        "pos": "v.",
+        "zh": "弄錯，認錯目標",
+        "syn": "accuse the wrong person",
+        "emojis": "🐶🌳❌🕵️‍♂️",
+        "caption": "獵犬找錯樹狂吠搞錯人",
+        "examples": [
+          {
+            "en": "I'm not the informer. You are **barking up the wrong tree**.",
+            "zh": "我不是告密者。你錯怪人了。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "go between the bark and the tree",
+        "zh": "管閒事(特別是別人的家務事)"
+      },
+      {
+        "en": "bark at",
+        "zh": "對～咆哮"
+      },
+      {
+        "en": "tighter than the bark on a tree",
+        "zh": "【美】極吝嗇的"
+      },
+      {
+        "en": "talk the bark off a tree",
+        "zh": "【美口】嘰哩呱啦地說個不停；痛罵一頓"
+      }
+    ]
+  },
+  {
+    "num": 45,
+    "word": "beat",
+    "ipa": "[bit]",
+    "meaning": "n. 敲打，拍子，巡邏區域  v. 打，打敗",
+    "hook": "用力「敲打」延伸出擊退、反覆灌輸、壓低價格與痛扁",
+    "cards": [
+      {
+        "phrase": "beat back",
+        "pos": "v.",
+        "zh": "擊退；逼退",
+        "syn": "repel",
+        "emojis": "🛡️⚔️💥🔙",
+        "caption": "猛攻把敵人打退回去",
+        "examples": [
+          {
+            "en": "They **beat back** the enemy.",
+            "zh": "他們擊退了敵人。"
+          }
+        ]
+      },
+      {
+        "phrase": "beat (sth.) into (sb.)",
+        "pos": "v.",
+        "zh": "反覆對（對人）講（某事）",
+        "syn": "drum into",
+        "emojis": "🥁🗣️🧠💡",
+        "caption": "像敲鼓反覆把道理敲進腦",
+        "examples": [
+          {
+            "en": "I'll **beat** some sense **into** him.",
+            "zh": "我要教他懂點道理。"
+          }
+        ]
+      },
+      {
+        "phrase": "beat down",
+        "pos": "v.",
+        "zh": "(太陽等)照射；擊敗；殺價，討價還價",
+        "syn": "haggle / shine fiercely",
+        "emojis": "☀️🔥🏷️📉",
+        "caption": "烈日猛曬或把價格壓低",
+        "examples": [
+          {
+            "en": "The sun **beat down** on his neck and shoulders.",
+            "zh": "陽光照在他的脖子和肩膀上。"
+          },
+          {
+            "en": "Can we **beat down** the price?",
+            "zh": "我們能把價格壓下來嗎？"
+          }
+        ]
+      },
+      {
+        "phrase": "beat somebody black and blue",
+        "pos": "v.",
+        "zh": "把(人)打得遍體鱗傷",
+        "syn": "bruise badly",
+        "emojis": "👊💥🖤💙",
+        "caption": "被打得瘀青發黑又發紫",
+        "examples": [
+          {
+            "en": "She **beat** the poor boy **black and blue**.",
+            "zh": "她把那個可憐的男孩打得遍體鱗傷。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "beat down to bedrock",
+        "zh": "追根究底"
+      },
+      {
+        "en": "beat off",
+        "zh": "打退"
+      },
+      {
+        "en": "beat about the bush",
+        "zh": "拐彎抹角，旁敲側擊"
+      },
+      {
+        "en": "on the beat",
+        "zh": "合拍子"
+      }
+    ]
+  }
+]

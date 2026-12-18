@@ -1,0 +1,1006 @@
+[
+  {
+    "num": 89,
+    "word": "do",
+    "ipa": "[du]",
+    "meaning": "v. 做，實行",
+    "hook": "DO＝雙手行動去「做」，做好事有益、做壞事有害",
+    "cards": [
+      {
+        "phrase": "do justice to",
+        "pos": "v.",
+        "zh": "公平對待；很像",
+        "syn": "treat fairly",
+        "emojis": "⚖️🤝📸",
+        "caption": "天平兩端一樣平＝公平極像",
+        "examples": [
+          {
+            "en": "We should **do justice to** everyone.",
+            "zh": "我們應該公正地對待每個人。"
+          },
+          {
+            "en": "The photograph **does justice to** her.",
+            "zh": "這幅照片極像她。"
+          }
+        ]
+      },
+      {
+        "phrase": "do good to sb.",
+        "pos": "v.",
+        "zh": "對(某人)有益處",
+        "syn": "benefit",
+        "emojis": "🏃‍♂️💪✨",
+        "caption": "行動帶來好能量＝有益處",
+        "examples": [
+          {
+            "en": "Outdoor sports will **do you good**.",
+            "zh": "室外運動對你健康有益。"
+          },
+          {
+            "en": "I don't know what **good** that would **do**?",
+            "zh": "我不明白那樣有什麼好處？"
+          }
+        ]
+      },
+      {
+        "phrase": "do harm to sb.",
+        "pos": "v.",
+        "zh": "對(某人)有害",
+        "syn": "harm",
+        "emojis": "🍷🤕⚠️",
+        "caption": "行動帶來損傷＝對人有害",
+        "examples": [
+          {
+            "en": "A few drinks will **do** you no **harm**.",
+            "zh": "稍微喝幾杯對你不會有害。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "be beneficial to",
+        "zh": "對～有益處"
+      },
+      {
+        "en": "defraud sb. of sth.",
+        "zh": "騙取"
+      },
+      {
+        "en": "deprive of",
+        "zh": "剝奪"
+      },
+      {
+        "en": "deal with",
+        "zh": "對付，處理"
+      }
+    ]
+  },
+  {
+    "num": 90,
+    "word": "do",
+    "ipa": "[du]",
+    "meaning": "v. 做，實行",
+    "hook": "DO＝出手處理，OUT騙光、WITHOUT少了也行",
+    "cards": [
+      {
+        "phrase": "do sb. out of",
+        "pos": "v.",
+        "zh": "從某人處騙取某物；剝奪",
+        "syn": "cheat out of",
+        "emojis": "🦊💸😭",
+        "caption": "被狡猾踢出局＝騙取剝奪",
+        "examples": [
+          {
+            "en": "The crafty salesman **did** the child **out of** all her money.",
+            "zh": "那個狡詐的商人騙走了孩子所有的錢。"
+          },
+          {
+            "en": "He thinks that they **did** him **out of** that job.",
+            "zh": "他認為是他們剝奪了他的那份工作。"
+          }
+        ]
+      },
+      {
+        "phrase": "can do without",
+        "pos": "v.",
+        "zh": "沒有～也行",
+        "syn": "manage without",
+        "emojis": "🚫😴👌",
+        "caption": "沒有它也能照做＝沒有也行",
+        "examples": [
+          {
+            "en": "No one **can do without** sleep for very long.",
+            "zh": "沒有人能長時間不睡覺。"
+          }
+        ]
+      },
+      {
+        "phrase": "do with",
+        "pos": "v.",
+        "zh": "對付，處理",
+        "syn": "handle",
+        "emojis": "📦🤔🛠️",
+        "caption": "拿這堆東西去處理＝對付",
+        "examples": [
+          {
+            "en": "What will you **do with** these imported goods?",
+            "zh": "你們準備如何處理這些進口貨？"
+          }
+        ]
+      },
+      {
+        "phrase": "do sb. a good turn",
+        "pos": "v.",
+        "zh": "對(某人)有幫助",
+        "syn": "help",
+        "emojis": "🆘💰🤝",
+        "caption": "危急時轉向幫忙＝幫了大忙",
+        "examples": [
+          {
+            "en": "They **did** him **a good turn** by lending him the money during the crisis.",
+            "zh": "他們在緊要關頭把錢借給了他，幫了他大忙。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "cannot do without",
+        "zh": "沒有～不行"
+      },
+      {
+        "en": "strip of",
+        "zh": "剝奪"
+      },
+      {
+        "en": "reckon with",
+        "zh": "對付，和～算帳"
+      },
+      {
+        "en": "(be) a great help",
+        "zh": "大有幫助"
+      }
+    ]
+  },
+  {
+    "num": 91,
+    "word": "drive",
+    "ipa": "[draɪv]",
+    "meaning": "vt. 開車，驅趕",
+    "hook": "DRIVE＝強推向前，趕走敵人、推瘋心神、推出用意",
+    "cards": [
+      {
+        "phrase": "drive crazy",
+        "pos": "v.",
+        "zh": "使～陷於精神錯亂，使～發狂",
+        "syn": "madden",
+        "emojis": "🔊😵💥",
+        "caption": "噪音猛推腦袋＝逼到發狂",
+        "examples": [
+          {
+            "en": "This endless loud music is **driving** me **crazy**.",
+            "zh": "這種無休止的吵鬧音樂快讓我發瘋了。"
+          }
+        ]
+      },
+      {
+        "phrase": "drive away",
+        "pos": "v.",
+        "zh": "驅走，驅散",
+        "syn": "dispel",
+        "emojis": "😔💨☀️",
+        "caption": "把陰霾趕遠一點＝驅散",
+        "examples": [
+          {
+            "en": "She can't **drive away** her feelings of sadness.",
+            "zh": "她趕不走心頭的悲哀。"
+          }
+        ]
+      },
+      {
+        "phrase": "drive at",
+        "pos": "v.",
+        "zh": "用意",
+        "syn": "mean",
+        "emojis": "🗣️🎯❓",
+        "caption": "話語推向哪裡＝用意何在",
+        "examples": [
+          {
+            "en": "I don't know what you are **driving at**.",
+            "zh": "我不知道你用意何在。"
+          }
+        ]
+      },
+      {
+        "phrase": "drive back",
+        "pos": "v.",
+        "zh": "擊退",
+        "syn": "repel",
+        "emojis": "🛡️⚔️🔙",
+        "caption": "強力推回敵軍＝擊退進攻",
+        "examples": [
+          {
+            "en": "The soldiers **drove back** the enemy five times in a day.",
+            "zh": "士兵們在一天之內擊退了敵人五次的進攻。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "drive away at",
+        "zh": "努力做(工作等)"
+      },
+      {
+        "en": "drive home to",
+        "zh": "使～相信或瞭解，說明清楚"
+      },
+      {
+        "en": "blow away",
+        "zh": "吹走，驅散"
+      },
+      {
+        "en": "fight off",
+        "zh": "擊退，克服"
+      }
+    ]
+  },
+  {
+    "num": 92,
+    "word": "drink",
+    "ipa": "[drɪŋk]",
+    "meaning": "v. 喝，喝酒",
+    "hook": "DRINK＝大口吸飲，喝走煩惱、吸進甘霖與故事",
+    "cards": [
+      {
+        "phrase": "drink away",
+        "pos": "v.",
+        "zh": "不停地喝酒；飲酒消愁解悶；把(錢、時間等)浪費在飲酒上",
+        "syn": "drown in drink",
+        "emojis": "🍺😔💸",
+        "caption": "一口口喝掉時間與錢＝消愁",
+        "examples": [
+          {
+            "en": "You can't **drink** your sorrow **away**.",
+            "zh": "你不可能借酒消愁的。"
+          },
+          {
+            "en": "Tom **drank** the whole of his father's fortune **away**.",
+            "zh": "湯姆喝光了他父親的財產。"
+          }
+        ]
+      },
+      {
+        "phrase": "drink in",
+        "pos": "v.",
+        "zh": "吸收；全神貫注地傾聽；陶醉於，欣賞(景色等)",
+        "syn": "absorb",
+        "emojis": "🌱🌧️🎶",
+        "caption": "像植物般吸飽＝全神貫注",
+        "examples": [
+          {
+            "en": "The thirsty plants **drank in** the welcomed rain.",
+            "zh": "乾渴的植物吸取著及時的甘霖。"
+          },
+          {
+            "en": "The boy **drank in** every word of the sailor's story of his adventures.",
+            "zh": "這個男孩全神貫注地傾聽那位水手的冒險故事的每一個字。"
+          }
+        ]
+      },
+      {
+        "phrase": "drink to",
+        "pos": "v.",
+        "zh": "為～祝酒",
+        "syn": "toast",
+        "emojis": "🥂🎉✨",
+        "caption": "舉杯指向成功＝為此祝酒",
+        "examples": [
+          {
+            "en": "I propose that we **drink to** our success.",
+            "zh": "我提議為我們的成功乾杯。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "drink sorrow down",
+        "zh": "借酒消愁"
+      },
+      {
+        "en": "carry away",
+        "zh": "陶醉，使～著迷"
+      },
+      {
+        "en": "be all ears",
+        "zh": "專心傾聽"
+      },
+      {
+        "en": "bottom up",
+        "zh": "乾杯"
+      }
+    ]
+  },
+  {
+    "num": 93,
+    "word": "drop",
+    "ipa": "[drap]",
+    "meaning": "v. 滴下，落下",
+    "hook": "DROP＝水滴墜落，氣溫下降、人數減少、順路落下串門",
+    "cards": [
+      {
+        "phrase": "drop down",
+        "pos": "v.",
+        "zh": "下降；俯身",
+        "syn": "fall",
+        "emojis": "🌡️⬇️🧎",
+        "caption": "高度往下掉＝氣溫降或跪下",
+        "examples": [
+          {
+            "en": "The temperature has **dropped down**.",
+            "zh": "氣溫已經下降了。"
+          },
+          {
+            "en": "The peasants **dropped down** on their knees in front of the temple.",
+            "zh": "那些農民在寺廟前跪了下來。"
+          }
+        ]
+      },
+      {
+        "phrase": "drop around",
+        "pos": "v.",
+        "zh": "串門，拜訪；帶來",
+        "syn": "visit",
+        "emojis": "🎒🏠📚",
+        "caption": "順路停在朋友家＝串門帶來",
+        "examples": [
+          {
+            "en": "On my way back from school I'll **drop across** at my friend's home.",
+            "zh": "放學回來的路上，我要順便去我朋友家看看。"
+          },
+          {
+            "en": "I'll **drop round** the book to you this evening.",
+            "zh": "我今晚會幫你把書帶來。"
+          }
+        ]
+      },
+      {
+        "phrase": "drop back",
+        "pos": "v.",
+        "zh": "落後；減少；撤退",
+        "syn": "retreat",
+        "emojis": "🏃‍♂️🔙🏳️",
+        "caption": "往後退一格＝落後或撤退",
+        "examples": [
+          {
+            "en": "He has **dropped back** to be the fifth in his class.",
+            "zh": "他在班上的名次已經退到第五名。"
+          },
+          {
+            "en": "The enemy **dropped back** before our army's attack.",
+            "zh": "我軍還沒有發動進攻，敵軍就撤退了。"
+          }
+        ]
+      },
+      {
+        "phrase": "drop away",
+        "pos": "v.",
+        "zh": "減少",
+        "syn": "decrease",
+        "emojis": "📉👥💨",
+        "caption": "一點一滴溜走＝人數減少",
+        "examples": [
+          {
+            "en": "The attendance has **dropped away** in recent months.",
+            "zh": "最近幾個月的出勤人數減少了。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "cut down",
+        "zh": "減少"
+      },
+      {
+        "en": "drop behind",
+        "zh": "落後"
+      },
+      {
+        "en": "give way to",
+        "zh": "撤退，讓步"
+      },
+      {
+        "en": "bend over",
+        "zh": "俯身"
+      }
+    ]
+  },
+  {
+    "num": 94,
+    "word": "drop",
+    "ipa": "[drap]",
+    "meaning": "v. 滴下，落下",
+    "hook": "DROP＝突然落定，膝蓋落地、眼皮落下、半路放下乘客",
+    "cards": [
+      {
+        "phrase": "drop to one's knees",
+        "pos": "v.",
+        "zh": "跪下",
+        "syn": "kneel down",
+        "emojis": "🧎🙏😢",
+        "caption": "雙膝猛然墜地＝跪下求饒",
+        "examples": [
+          {
+            "en": "The man **dropped to his knees**, begging for mercy.",
+            "zh": "那人跪了下來，請求原諒。"
+          }
+        ]
+      },
+      {
+        "phrase": "drop off",
+        "pos": "v.",
+        "zh": "掉下；減少；睡著；讓某人下車",
+        "syn": "fall off",
+        "emojis": "😴🚗📉",
+        "caption": "扣子掉、想睡、放人下車",
+        "examples": [
+          {
+            "en": "I was just **dropping off** when the telephone rang.",
+            "zh": "我剛要睡著，突然電話鈴響了。"
+          },
+          {
+            "en": "Where do you want me to **drop** you **off**?",
+            "zh": "你要我在哪裡讓你下車？"
+          }
+        ]
+      },
+      {
+        "phrase": "drop in",
+        "pos": "v.",
+        "zh": "順便拜訪",
+        "syn": "visit casually",
+        "emojis": "🚪☕😊",
+        "caption": "突然掉進朋友家＝順便拜訪",
+        "examples": [
+          {
+            "en": "Some friends **dropped in** for tea.",
+            "zh": "幾位朋友順便來喝茶。"
+          }
+        ]
+      },
+      {
+        "phrase": "drop out",
+        "pos": "v.",
+        "zh": "離去，不出席",
+        "syn": "withdraw",
+        "emojis": "🚶‍♂️🚪❌",
+        "caption": "從隊伍掉出來＝退出離去",
+        "examples": [
+          {
+            "en": "She has **dropped out** of society.",
+            "zh": "她已經脫離社會。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "fall asleep",
+        "zh": "入睡"
+      },
+      {
+        "en": "get off",
+        "zh": "下車"
+      },
+      {
+        "en": "retreat from",
+        "zh": "撤退，放棄"
+      },
+      {
+        "en": "fall on one's knees",
+        "zh": "跪下"
+      }
+    ]
+  },
+  {
+    "num": 95,
+    "word": "dry",
+    "ipa": "[draɪ]",
+    "meaning": "adj. 乾的，乾燥的，口渴的  v. (使)乾燥，(使)變乾",
+    "hook": "DRY＝去除水分變乾，火藥不沾水濕就是有備無患",
+    "cards": [
+      {
+        "phrase": "keep one's powder dry",
+        "pos": "v.",
+        "zh": "做好準備",
+        "syn": "stay prepared",
+        "emojis": "💣🔥🛡️",
+        "caption": "保持火藥乾燥＝做好準備",
+        "examples": [
+          {
+            "en": "The problem may not arise, but there's no harm in **keeping our powder dry**.",
+            "zh": "問題不一定會發生，但有備無患並無害處。"
+          }
+        ]
+      },
+      {
+        "phrase": "dry out",
+        "pos": "v.",
+        "zh": "乾透",
+        "syn": "parch",
+        "emojis": "🌧️☀️🏜️",
+        "caption": "水分從裡到外散去＝乾透",
+        "examples": [
+          {
+            "en": "I don't know when the ground will **dry out**.",
+            "zh": "我不知道地面何時才能全乾？"
+          }
+        ]
+      },
+      {
+        "phrase": "dry off",
+        "pos": "v.",
+        "zh": "變乾，弄乾",
+        "syn": "wipe dry",
+        "emojis": "🏊‍♂️🧖‍♂️💨",
+        "caption": "擦掉身上水珠＝弄乾身體",
+        "examples": [
+          {
+            "en": "**Dry** yourself **off** thoroughly after swimming, or you might catch cold.",
+            "zh": "游泳之後要把身體擦乾，否則可能感冒。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "dry as a bone",
+        "zh": "極乾的"
+      },
+      {
+        "en": "dripping wet",
+        "zh": "濕透的，濕淋淋的"
+      },
+      {
+        "en": "wet up",
+        "zh": "弄濕，潤濕"
+      },
+      {
+        "en": "wet out",
+        "zh": "打濕，浸濕"
+      }
+    ]
+  },
+  {
+    "num": 96,
+    "word": "dry",
+    "ipa": "[draɪ]",
+    "meaning": "adj. 乾的，乾燥的，口渴的  v. (使)乾燥，(使)變乾",
+    "hook": "DRY＝水氣、靈感或財富全被抽乾，就只剩乾涸困境",
+    "cards": [
+      {
+        "phrase": "(as) dry as a bone",
+        "pos": "adj.",
+        "zh": "乾透的",
+        "syn": "bone-dry",
+        "emojis": "🦴☀️🏜️",
+        "caption": "像乾枯骨頭一樣＝極乾涸",
+        "examples": [
+          {
+            "en": "After four months with no rain, even the riverbed became **as dry as a bone**.",
+            "zh": "由於四個月沒下雨，連河床都乾涸了。"
+          }
+        ]
+      },
+      {
+        "phrase": "dry up",
+        "pos": "v.",
+        "zh": "乾涸；(靈感)枯竭",
+        "syn": "run dry",
+        "emojis": "🏞️🥀💡",
+        "caption": "水位降到底＝乾涸或枯竭",
+        "examples": [
+          {
+            "en": "The lake has **dried up**.",
+            "zh": "那湖乾涸了。"
+          },
+          {
+            "en": "His power of invention will never **dry up**.",
+            "zh": "他的創造力永遠也不會枯竭。"
+          }
+        ]
+      },
+      {
+        "phrase": "leave ~ high and dry",
+        "pos": "v.",
+        "zh": "陷於困境",
+        "syn": "abandon",
+        "emojis": "⛵🏝️😰",
+        "caption": "船擱淺在高乾處＝陷困境",
+        "examples": [
+          {
+            "en": "He took all the money and **left** me **high and dry**.",
+            "zh": "他拿走了所有的錢，使我陷入困境。"
+          }
+        ]
+      },
+      {
+        "phrase": "bleed ~ dry",
+        "pos": "v.",
+        "zh": "耗光所有的錢財",
+        "syn": "drain",
+        "emojis": "🩸🏦💸",
+        "caption": "把血與錢全吸乾＝耗盡財力",
+        "examples": [
+          {
+            "en": "The ten-year war has **bled** the country **dry**.",
+            "zh": "十年的戰爭把這個國家的國庫都耗盡了。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "run dry",
+        "zh": "乾涸"
+      },
+      {
+        "en": "gear up for",
+        "zh": "做好準備"
+      },
+      {
+        "en": "drain off",
+        "zh": "漸漸枯竭"
+      },
+      {
+        "en": "in deep/hot water",
+        "zh": "陷入困境，處於困境"
+      }
+    ]
+  },
+  {
+    "num": 97,
+    "word": "end",
+    "ipa": "[ɛnd]",
+    "meaning": "n. 末端，盡頭，結束  v. 結束，終結，終止",
+    "hook": "END＝走到最末端，事情到此結束，智慧走到盡頭就沒轍",
+    "cards": [
+      {
+        "phrase": "at one's wit's end",
+        "pos": "adv.",
+        "zh": "不知所措，黔驢技窮",
+        "syn": "baffled",
+        "emojis": "🧠🔚😵",
+        "caption": "智謀走到盡頭＝不知所措",
+        "examples": [
+          {
+            "en": "The soldier was **at his wit's end** when facing the danger.",
+            "zh": "面對危險，那個士兵不知如何是好。"
+          }
+        ]
+      },
+      {
+        "phrase": "bring to an end",
+        "pos": "v.",
+        "zh": "使～結束",
+        "syn": "terminate",
+        "emojis": "✋🛑📋",
+        "caption": "親手帶到終點＝使之結束",
+        "examples": [
+          {
+            "en": "The teacher **brought** the discussion **to an end**.",
+            "zh": "老師終止了這場討論。"
+          }
+        ]
+      },
+      {
+        "phrase": "come to an end",
+        "pos": "v.",
+        "zh": "結束，終止",
+        "syn": "finish",
+        "emojis": "🕛🔚🚪",
+        "caption": "自己走到終點＝正式結束",
+        "examples": [
+          {
+            "en": "The meeting didn't **come to an end** until midnight.",
+            "zh": "會議直到午夜才結束。"
+          }
+        ]
+      },
+      {
+        "phrase": "end in",
+        "pos": "v.",
+        "zh": "以～告終",
+        "syn": "result in",
+        "emojis": "🌀🔚💥",
+        "caption": "最後落入那局面＝以～告終",
+        "examples": [
+          {
+            "en": "The meeting **ended in** disorder.",
+            "zh": "會議在一片混亂中結束。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "end off",
+        "zh": "結束，完成"
+      },
+      {
+        "en": "be at a loss",
+        "zh": "不知所措，茫然"
+      },
+      {
+        "en": "be at the end of one's rope",
+        "zh": "山窮水盡，黔驢技窮"
+      },
+      {
+        "en": "make an end of",
+        "zh": "結束，完成"
+      }
+    ]
+  },
+  {
+    "num": 98,
+    "word": "end",
+    "ipa": "[ɛnd]",
+    "meaning": "n. 末端，盡頭，結束  v. 結束，終結，終止",
+    "hook": "END＝終點與邊界，沒盡頭就是無限，走到最後自有結果",
+    "cards": [
+      {
+        "phrase": "end up",
+        "pos": "v.",
+        "zh": "終結，死；結束",
+        "syn": "finish up",
+        "emojis": "🛣️🔚🎤",
+        "caption": "最後到達那結局＝終結收尾",
+        "examples": [
+          {
+            "en": "The runaway prisoner **ended up** in a river.",
+            "zh": "那個逃犯最後死在一條河裡。"
+          },
+          {
+            "en": "She **ended up** her speech with a short poem.",
+            "zh": "她朗誦了一首短詩結束了她的演講。"
+          }
+        ]
+      },
+      {
+        "phrase": "in the end",
+        "pos": "adv.",
+        "zh": "最後",
+        "syn": "finally",
+        "emojis": "⛰️🏁🎉",
+        "caption": "走到最末端＝最後終於成功",
+        "examples": [
+          {
+            "en": "They reached the top of the mountain **in the end**.",
+            "zh": "他們最後爬到了山頂。"
+          }
+        ]
+      },
+      {
+        "phrase": "by the end of",
+        "pos": "prep.",
+        "zh": "在～底",
+        "syn": "before the close of",
+        "emojis": "📅📖✅",
+        "caption": "在期限終點前＝在～底前",
+        "examples": [
+          {
+            "en": "**By the end of** July I'll have read all those books.",
+            "zh": "到七月底前，我會讀完那些書。"
+          }
+        ]
+      },
+      {
+        "phrase": "no end of",
+        "pos": "adj.",
+        "zh": "不盡的，無限的",
+        "syn": "countless",
+        "emojis": "✉️♾️📬",
+        "caption": "沒有盡頭湧入＝數不盡的",
+        "examples": [
+          {
+            "en": "There was **no end of** letters pouring into the post office.",
+            "zh": "數不盡的信件投到郵局。"
+          },
+          {
+            "en": "He thinks **no end of** himself.",
+            "zh": "他覺得自己很了不起。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "from beginning to end",
+        "zh": "自始至終"
+      },
+      {
+        "en": "no end",
+        "zh": "非常；不停，繼續"
+      },
+      {
+        "en": "at last",
+        "zh": "終於，最後"
+      },
+      {
+        "en": "at the end of",
+        "zh": "在～之末"
+      }
+    ]
+  },
+  {
+    "num": 99,
+    "word": "ease",
+    "ipa": "[iz]",
+    "meaning": "n. 安逸，悠閒  vt. 使悠閒，放鬆  vi. 減輕，放鬆",
+    "hook": "EASE＝輕柔放鬆無壓力，讓身體舒適、讓疼痛慢慢減輕",
+    "cards": [
+      {
+        "phrase": "at ease",
+        "pos": "adv.",
+        "zh": "安適，輕鬆地",
+        "syn": "relaxed",
+        "emojis": "🩺🛋️😌",
+        "caption": "放下緊繃＝安適輕鬆地",
+        "examples": [
+          {
+            "en": "After the doctor's visit, the patient felt more **at ease**.",
+            "zh": "經醫生出診看過後，病人感覺舒服多了。"
+          }
+        ]
+      },
+      {
+        "phrase": "ease off",
+        "pos": "v.",
+        "zh": "小心翼翼地取下；緩和",
+        "syn": "lessen",
+        "emojis": "🩹💉😌",
+        "caption": "力道輕輕退去＝小心取下緩和",
+        "examples": [
+          {
+            "en": "He **eased** the stamp **off**.",
+            "zh": "他小心翼翼地取下那張郵票。"
+          },
+          {
+            "en": "After the injection his pain began to **ease off**.",
+            "zh": "打針後，他的疼痛開始減輕。"
+          }
+        ]
+      },
+      {
+        "phrase": "ease up",
+        "pos": "v.",
+        "zh": "解除痛苦；放鬆；減速",
+        "syn": "slow down",
+        "emojis": "🧘⚙️🐢",
+        "caption": "緊繃鬆開＝緩解放鬆減速",
+        "examples": [
+          {
+            "en": "A doctor's duty is to **ease up** patients.",
+            "zh": "醫生的職責是解除病人的痛苦。"
+          },
+          {
+            "en": "She refused to **ease up** the least bit, even if she was already tired.",
+            "zh": "雖然她已累了，但她卻毫不鬆懈。"
+          }
+        ]
+      },
+      {
+        "phrase": "ease sb. of",
+        "pos": "v.",
+        "zh": "緩解，減輕",
+        "syn": "relieve",
+        "emojis": "💊🌬️💚",
+        "caption": "把痛從身上卸下＝緩解減輕",
+        "examples": [
+          {
+            "en": "This medicine will **ease** you **of** your pain.",
+            "zh": "這種藥會緩解你的疼痛。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "ill at ease",
+        "zh": "不安的，心神不寧"
+      },
+      {
+        "en": "ease in",
+        "zh": "逐漸適應"
+      },
+      {
+        "en": "take it easy",
+        "zh": "放鬆"
+      },
+      {
+        "en": "with ease",
+        "zh": "熟練地，輕而易舉地"
+      }
+    ]
+  },
+  {
+    "num": 100,
+    "word": "eat",
+    "ipa": "[it]",
+    "meaning": "v. 吃，腐蝕",
+    "hook": "EAT＝一口口咬碎吞下，實體被吃光、抽象心靈被啃蝕",
+    "cards": [
+      {
+        "phrase": "eat at",
+        "pos": "v.",
+        "zh": "打擾，使煩惱",
+        "syn": "bother",
+        "emojis": "🐛💭😣",
+        "caption": "蟲子般啃咬內心＝使煩惱",
+        "examples": [
+          {
+            "en": "What **ate at** her was not what you had said but something else.",
+            "zh": "使她煩惱的事不是你所說的，而是其他事情。"
+          }
+        ]
+      },
+      {
+        "phrase": "eat up",
+        "pos": "v.",
+        "zh": "吃光；用完；使苦惱",
+        "syn": "consume",
+        "emojis": "🥦😋💸",
+        "caption": "大口吞到見底＝吃光耗盡",
+        "examples": [
+          {
+            "en": "Make sure the children **eat** their vegetables **up**!",
+            "zh": "一定要讓孩子們把蔬菜吃光。"
+          },
+          {
+            "en": "Extravagance **ate up** his inheritance.",
+            "zh": "奢侈的生活耗盡了他繼承的遺產。"
+          }
+        ]
+      },
+      {
+        "phrase": "eat away",
+        "pos": "v.",
+        "zh": "(逐漸)腐蝕，消耗；連續不斷地吃",
+        "syn": "erode",
+        "emojis": "📉🪙🍽️",
+        "caption": "一點一滴啃掉＝腐蝕消耗",
+        "examples": [
+          {
+            "en": "Our money was **eaten away** by inflation.",
+            "zh": "我們的錢都被通貨膨脹吞蝕了。"
+          },
+          {
+            "en": "They have been **eating away** for more than three hours.",
+            "zh": "他們一連吃了三個多小時。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "give sb. a pain",
+        "zh": "使～煩惱，令人討厭"
+      },
+      {
+        "en": "break one's promise",
+        "zh": "食言"
+      },
+      {
+        "en": "use up",
+        "zh": "用完"
+      },
+      {
+        "en": "eat dirt",
+        "zh": "忍氣吞聲，認輸"
+      }
+    ]
+  }
+]

@@ -1,0 +1,1024 @@
+[
+  {
+    "num": 221,
+    "word": "run",
+    "ipa": "[rʌn]",
+    "meaning": "v. 跑，奔，逃跑",
+    "hook": "雙腳一直「跑」不停 → 衝向目標、延續、撞見或追趕",
+    "cards": [
+      {
+        "phrase": "run into",
+        "pos": "v.",
+        "zh": "偶然碰見；遭遇到，陷入",
+        "syn": "encounter",
+        "emojis": "🏃💥😲",
+        "caption": "跑著迎面撞上＝偶遇或遇難",
+        "examples": [
+          {
+            "en": "I **ran into** him on the street yesterday evening.",
+            "zh": "昨天晚上，我在街上偶然碰見了他。"
+          },
+          {
+            "en": "He has **run into** trouble on his job.",
+            "zh": "他在工作中遇到了困難。"
+          }
+        ]
+      },
+      {
+        "phrase": "run down",
+        "pos": "v.",
+        "zh": "貶低；追捕",
+        "syn": "belittle / catch",
+        "emojis": "🏃⬇️🗣️",
+        "caption": "往下踩或追到底＝貶低或追捕",
+        "examples": [
+          {
+            "en": "She is jealous of your success, that's why she's always **running** you **down**.",
+            "zh": "她嫉妒你的成功，這就是她總是講你壞話的原因。"
+          },
+          {
+            "en": "The police **ran** the jewel thieves **down** after a long search.",
+            "zh": "警察經過長時間搜查，終於抓獲了盜竊珠寶的小偷。"
+          }
+        ]
+      },
+      {
+        "phrase": "run for",
+        "pos": "v.",
+        "zh": "競選(公職)",
+        "syn": "campaign for",
+        "emojis": "🏃🎯🏛️",
+        "caption": "朝目標衝刺＝出來競選公職",
+        "examples": [
+          {
+            "en": "Who will **run for** the President next year?",
+            "zh": "明年誰將競選總統？"
+          }
+        ]
+      },
+      {
+        "phrase": "run on",
+        "pos": "v.",
+        "zh": "繼續",
+        "syn": "continue",
+        "emojis": "🏃➡️⏳",
+        "caption": "一路跑不停＝繼續延續下去",
+        "examples": [
+          {
+            "en": "The war could **run on** for another year yet.",
+            "zh": "這場戰爭有可能還要延續一年。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "run in",
+        "zh": "非正式地訪問，順便看望"
+      },
+      {
+        "en": "get into",
+        "zh": "陷入"
+      },
+      {
+        "en": "go away",
+        "zh": "逃走"
+      },
+      {
+        "en": "use up",
+        "zh": "用完"
+      }
+    ]
+  },
+  {
+    "num": 222,
+    "word": "run",
+    "ipa": "[rʌn]",
+    "meaning": "v. 跑，奔，逃跑",
+    "hook": "從「跑」延伸：跑走拋棄、跑過頭失控、一路跑到底",
+    "cards": [
+      {
+        "phrase": "run out on",
+        "pos": "v.",
+        "zh": "拋棄",
+        "syn": "abandon",
+        "emojis": "🏃💨💔",
+        "caption": "跑出門丟下人＝狠心拋棄",
+        "examples": [
+          {
+            "en": "His former allies **ran out on** him.",
+            "zh": "他原來的伙伴們拋棄了他。"
+          }
+        ]
+      },
+      {
+        "phrase": "run wild",
+        "pos": "v.",
+        "zh": "失去控制",
+        "syn": "go out of control",
+        "emojis": "🐎🌪️⚠️",
+        "caption": "像野馬亂跑＝失控暴衝",
+        "examples": [
+          {
+            "en": "The new teacher lets the children **run wild**.",
+            "zh": "這位新教師聽任孩子們胡鬧。"
+          },
+          {
+            "en": "Prices were **running wild** all over the country.",
+            "zh": "全國物價暴漲。"
+          }
+        ]
+      },
+      {
+        "phrase": "run through",
+        "pos": "v.",
+        "zh": "揮霍盡，亂花光",
+        "syn": "squander",
+        "emojis": "💸🏃🕳️",
+        "caption": "錢一路穿洞跑光＝揮霍盡",
+        "examples": [
+          {
+            "en": "He **ran through** the family fortune in a year.",
+            "zh": "他在一年內耗盡了全部家產。"
+          }
+        ]
+      },
+      {
+        "phrase": "run over",
+        "pos": "v.",
+        "zh": "溢出；超出限度",
+        "syn": "overflow / exceed",
+        "emojis": "🌊🥛⏰",
+        "caption": "水滿跑出來＝溢出或超時",
+        "examples": [
+          {
+            "en": "The river is **running over** its banks and we shall be flooded.",
+            "zh": "河水正在漫過河岸，我們就要被淹沒了。"
+          },
+          {
+            "en": "His speech **ran over** the time limit.",
+            "zh": "他講話超過了規定的時間。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "run to earth/ground",
+        "zh": "追根究底，追查到底"
+      },
+      {
+        "en": "in the short run",
+        "zh": "短期內"
+      },
+      {
+        "en": "make away with",
+        "zh": "揮霍；偷走；滅掉"
+      },
+      {
+        "en": "shuffle off",
+        "zh": "拋棄，擺脫"
+      }
+    ]
+  },
+  {
+    "num": 223,
+    "word": "save",
+    "ipa": "[sev]",
+    "meaning": "v. 保全，保留，節省，儲蓄",
+    "hook": "原意「保護使安全」→ 留住錢與面子，也留出例外",
+    "cards": [
+      {
+        "phrase": "save on",
+        "pos": "v.",
+        "zh": "節省",
+        "syn": "economize",
+        "emojis": "⛽💰📉",
+        "caption": "在花費上守住＝節省開銷",
+        "examples": [
+          {
+            "en": "Living there will **save on** fuel.",
+            "zh": "住在那可以節省燃料費。"
+          }
+        ]
+      },
+      {
+        "phrase": "save face",
+        "pos": "v.",
+        "zh": "保全面子",
+        "syn": "preserve dignity",
+        "emojis": "🛡️😳✨",
+        "caption": "守住臉面不丟臉＝保全面子",
+        "examples": [
+          {
+            "en": "They hushed up the scandal in an effort to **save face**.",
+            "zh": "他們努力掩蓋了醜聞企圖保全面子。【hush up vt. 掩蓋 scandal [ˈskændl] n. 醜行，醜聞】"
+          }
+        ]
+      },
+      {
+        "phrase": "save up",
+        "pos": "v.",
+        "zh": "儲存",
+        "syn": "save money",
+        "emojis": "🪙🐷📈",
+        "caption": "把錢存起來累積＝儲蓄",
+        "examples": [
+          {
+            "en": "Tom was **saving up** for a new bicycle.",
+            "zh": "湯姆存錢準備買輛新自行車。"
+          }
+        ]
+      },
+      {
+        "phrase": "save for",
+        "pos": "prep.",
+        "zh": "除～之外",
+        "syn": "except for",
+        "emojis": "🛣️☝️👶",
+        "caption": "單單保留這一個＝除～之外",
+        "examples": [
+          {
+            "en": "She walked the highway alone, **save for** the child she bore.",
+            "zh": "除了她懷抱裡的孩子，她可說是一個人在大路上走。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "salt away",
+        "zh": "存錢，儲蓄"
+      },
+      {
+        "en": "apart from",
+        "zh": "除～之外"
+      },
+      {
+        "en": "lay/put aside",
+        "zh": "儲蓄，積蓄"
+      },
+      {
+        "en": "store up",
+        "zh": "儲存"
+      }
+    ]
+  },
+  {
+    "num": 224,
+    "word": "see",
+    "ipa": "[si]",
+    "meaning": "v. 看見，領會，注意，留心",
+    "hook": "眼睛「看見」外在事物，心裡「看清」道理並留意細節",
+    "cards": [
+      {
+        "phrase": "see about",
+        "pos": "v.",
+        "zh": "留意於",
+        "syn": "attend to",
+        "emojis": "👀📋🔍",
+        "caption": "盯著事情周圍看＝留意處理",
+        "examples": [
+          {
+            "en": "He promised to **see about** the matter.",
+            "zh": "他答應會去注意這件事。"
+          }
+        ]
+      },
+      {
+        "phrase": "see light",
+        "pos": "v.",
+        "zh": "領悟",
+        "syn": "understand",
+        "emojis": "👀💡🧠",
+        "caption": "黑暗中看見光＝恍然領悟",
+        "examples": [
+          {
+            "en": "Now I begin to **see light** on their good intentions.",
+            "zh": "現在我對他們的良好動機開始有所領會了。"
+          }
+        ]
+      },
+      {
+        "phrase": "see to it that",
+        "pos": "v.",
+        "zh": "請注意要，記得",
+        "syn": "make sure",
+        "emojis": "👀🔒✅",
+        "caption": "親眼盯著做到位＝記得確保",
+        "examples": [
+          {
+            "en": "Please **see to it that** the door is locked.",
+            "zh": "請注意一下門要上鎖。"
+          }
+        ]
+      },
+      {
+        "phrase": "seeing that",
+        "pos": "conj.",
+        "zh": "既然；因～之故",
+        "syn": "since",
+        "emojis": "👀📌➡️",
+        "caption": "眼見這事實＝既然、因為",
+        "examples": [
+          {
+            "en": "**Seeing that** he's ill, he's unlikely to come.",
+            "zh": "因為他病了，他大概不來了。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "now that",
+        "zh": "既然"
+      },
+      {
+        "en": "keep one's eyes open",
+        "zh": "注意，留心"
+      },
+      {
+        "en": "catch the vision of",
+        "zh": "看見，洞察"
+      },
+      {
+        "en": "pay attention to",
+        "zh": "注意"
+      }
+    ]
+  },
+  {
+    "num": 225,
+    "word": "send",
+    "ipa": "[sɛnd]",
+    "meaning": "vt. 送，寄，發送，派遣",
+    "hook": "把人或物「送出」移動：寄出、送行、上呈或繼續轉交",
+    "cards": [
+      {
+        "phrase": "send on",
+        "pos": "v.",
+        "zh": "轉寄，轉送",
+        "syn": "forward",
+        "emojis": "✉️➡️📬",
+        "caption": "送出後繼續往前＝轉寄轉送",
+        "examples": [
+          {
+            "en": "Would you kindly **send on** the enclosed letter to Xiao Wang?",
+            "zh": "勞駕把這封好的信轉交給小王，好嗎？"
+          }
+        ]
+      },
+      {
+        "phrase": "send in",
+        "pos": "v.",
+        "zh": "遞送，呈送",
+        "syn": "submit",
+        "emojis": "📄➡️📥",
+        "caption": "送進收件處裡＝遞送呈交",
+        "examples": [
+          {
+            "en": "Have they **sent in** the accounts?",
+            "zh": "他們把帳單交上來了嗎？"
+          }
+        ]
+      },
+      {
+        "phrase": "send off",
+        "pos": "v.",
+        "zh": "郵寄；送別",
+        "syn": "mail / see off",
+        "emojis": "📮👋🚆",
+        "caption": "送離車站或郵筒＝郵寄送別",
+        "examples": [
+          {
+            "en": "Have you **sent off** that letter yet?",
+            "zh": "那封信你寄了嗎？"
+          },
+          {
+            "en": "A great crowd gathered at the station to **send** the football team **off**.",
+            "zh": "一大群人聚集在車站為足球隊送行。"
+          }
+        ]
+      },
+      {
+        "phrase": "send out",
+        "pos": "v.",
+        "zh": "派遣；發送",
+        "syn": "dispatch",
+        "emojis": "📤💌🌍",
+        "caption": "向外分送出去＝派遣發送",
+        "examples": [
+          {
+            "en": "They began to trade and **send out** colonies.",
+            "zh": "他們開始從事貿易活動，並派出殖民團。"
+          },
+          {
+            "en": "Please **send out** the invitations as soon as possible.",
+            "zh": "請儘快把將邀請函送出去。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "send along/away",
+        "zh": "發送，派遣"
+      },
+      {
+        "en": "throw out",
+        "zh": "派出"
+      },
+      {
+        "en": "see sb. off",
+        "zh": "為某人送行"
+      },
+      {
+        "en": "hand in",
+        "zh": "交上"
+      }
+    ]
+  },
+  {
+    "num": 226,
+    "word": "serve",
+    "ipa": "[sɝv]",
+    "meaning": "v. 服役，招待",
+    "hook": "為別人或國家「服務」→ 服役期滿、當部屬、端菜招待",
+    "cards": [
+      {
+        "phrase": "serve one's time",
+        "pos": "v.",
+        "zh": "服刑，做滿任期",
+        "syn": "serve a sentence",
+        "emojis": "⏳🪖⛓️",
+        "caption": "把規定時間服完＝服刑期滿",
+        "examples": [
+          {
+            "en": "He has **served his time** in the army.",
+            "zh": "他已服役期滿。"
+          },
+          {
+            "en": "He **served his time** in prison.",
+            "zh": "他在獄中服刑。"
+          }
+        ]
+      },
+      {
+        "phrase": "serve under sb.",
+        "pos": "v.",
+        "zh": "在(某人)手下工作",
+        "syn": "work under",
+        "emojis": "🫡⬇️👑",
+        "caption": "在長官麾下效勞＝手下工作",
+        "examples": [
+          {
+            "en": "Am I worthy to **serve under** Captain Jack?",
+            "zh": "我不配做傑克船長的船員嗎？"
+          }
+        ]
+      },
+      {
+        "phrase": "serve up",
+        "pos": "v.",
+        "zh": "端出(飯菜等)",
+        "syn": "dish up",
+        "emojis": "🍽️🐟😋",
+        "caption": "把好菜端上桌來＝端出飯菜",
+        "examples": [
+          {
+            "en": "If you can get everyone to sit at the table, I'll **serve up** the food.",
+            "zh": "如果你能讓每個人都入席了，我就上菜了。"
+          },
+          {
+            "en": "Father caught a fish and Mother **served** it **up** at dinner.",
+            "zh": "爸爸捉了條魚，媽媽將它燒好後端上餐桌。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "serve a sentence",
+        "zh": "服刑"
+      },
+      {
+        "en": "work under sb.",
+        "zh": "在(某人)手下工作"
+      },
+      {
+        "en": "wait on/upon",
+        "zh": "侍候，吃飯時作招待"
+      },
+      {
+        "en": "wait at/on table",
+        "zh": "端菜送飯，(在餐館)當服務員"
+      }
+    ]
+  },
+  {
+    "num": 227,
+    "word": "set",
+    "ipa": "[sɛt]",
+    "meaning": "v. 放，提出，樹立，使(人或事物處於某種狀態)",
+    "hook": "「放置」定位：放下來、放上前、豎起來，或置於火上",
+    "cards": [
+      {
+        "phrase": "set forward",
+        "pos": "v.",
+        "zh": "提出",
+        "syn": "put forward",
+        "emojis": "💡➡️🗣️",
+        "caption": "把想法放到前面＝提出主張",
+        "examples": [
+          {
+            "en": "The proposal she **set forward** is practicable.",
+            "zh": "她提出的提案是可行的。"
+          }
+        ]
+      },
+      {
+        "phrase": "set down",
+        "pos": "v.",
+        "zh": "放下",
+        "syn": "put down",
+        "emojis": "🎒⬇️😮‍💨",
+        "caption": "把重物放到地上＝放下休息",
+        "examples": [
+          {
+            "en": "He **set down** the bag and rested for a while.",
+            "zh": "他放下袋子，休息了一會兒。"
+          }
+        ]
+      },
+      {
+        "phrase": "set on fire",
+        "pos": "v.",
+        "zh": "使燃燒，點燃",
+        "syn": "ignite",
+        "emojis": "🕯️🔥🪟",
+        "caption": "放到火裡燒起來＝點燃使燒",
+        "examples": [
+          {
+            "en": "Be careful with the candle, or you will **set** those curtains **on fire**.",
+            "zh": "當心蠟燭，不然你會把簾子燒著的。"
+          }
+        ]
+      },
+      {
+        "phrase": "set up",
+        "pos": "v.",
+        "zh": "樹立",
+        "syn": "establish",
+        "emojis": "🏆⬆️✨",
+        "caption": "把標準立起來＝樹立榜樣",
+        "examples": [
+          {
+            "en": "He is **setting up** an example by persisting in manual labor.",
+            "zh": "他在堅持體力勞動方面樹立了榜樣。【manual [ˈmænjuəl] adj. 體力的】"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "set forth",
+        "zh": "提出"
+      },
+      {
+        "en": "light up",
+        "zh": "點燃"
+      },
+      {
+        "en": "build up",
+        "zh": "樹立"
+      },
+      {
+        "en": "put down",
+        "zh": "放下"
+      }
+    ]
+  },
+  {
+    "num": 228,
+    "word": "settle",
+    "ipa": "[setl;sɛtl]",
+    "meaning": "v. 支付，安家，定居，決定",
+    "hook": "來自 sit「讓事情坐定」→ 定居安頓、決定、結清帳款",
+    "cards": [
+      {
+        "phrase": "settle down",
+        "pos": "v.",
+        "zh": "定居，安居樂業",
+        "syn": "put down roots",
+        "emojis": "🧳🏡☀️",
+        "caption": "在某地坐定下來＝定居安居",
+        "examples": [
+          {
+            "en": "Many people **settle down** in San Diego because of the fine weather.",
+            "zh": "許多人在聖地牙哥安居下來，因為那裡的氣候宜人。"
+          }
+        ]
+      },
+      {
+        "phrase": "settle up",
+        "pos": "v.",
+        "zh": "結帳或付債",
+        "syn": "pay the bill",
+        "emojis": "🧾💵🤝",
+        "caption": "把欠款擺平結清＝結帳付債",
+        "examples": [
+          {
+            "en": "He asked the waiter for the bill, and **settled up**.",
+            "zh": "他向侍者要來了帳單，結了帳。"
+          }
+        ]
+      },
+      {
+        "phrase": "settle on",
+        "pos": "v.",
+        "zh": "決定或達成一致意見",
+        "syn": "agree on",
+        "emojis": "🎨🟢✅",
+        "caption": "心意坐定在一處＝達成決定",
+        "examples": [
+          {
+            "en": "She wanted blue and I wanted yellow, so we **settled on** green.",
+            "zh": "她要藍的，我要黃的，最後我們決定要綠的。"
+          }
+        ]
+      },
+      {
+        "phrase": "settle in",
+        "pos": "v.",
+        "zh": "遷入新居並安頓好",
+        "syn": "get comfortable",
+        "emojis": "📦🛋️🏠",
+        "caption": "搬進新屋坐穩＝遷入並安頓",
+        "examples": [
+          {
+            "en": "You must come and see our new house when we **settle in**.",
+            "zh": "等我們安頓好，你一定要來看看我們的新居。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "shell out",
+        "zh": "交付、支付"
+      },
+      {
+        "en": "make one's pitch",
+        "zh": "定居"
+      },
+      {
+        "en": "come down with",
+        "zh": "付錢，出錢"
+      },
+      {
+        "en": "check out",
+        "zh": "付帳後離開"
+      }
+    ]
+  },
+  {
+    "num": 229,
+    "word": "show",
+    "ipa": "[ʃo]",
+    "meaning": "v. & n. 引導，顯示，展出",
+    "hook": "把東西「擺出來給人看」→ 顯露、炫耀、引導或搶盡風頭",
+    "cards": [
+      {
+        "phrase": "show off",
+        "pos": "v.",
+        "zh": "炫耀；賣弄",
+        "syn": "boast",
+        "emojis": "🦚🐚✨",
+        "caption": "孔雀開屏給人看＝炫耀賣弄",
+        "examples": [
+          {
+            "en": "The Science Fair gave Julia a chance to **show off** her shell collection.",
+            "zh": "科學博覽會使朱莉亞有機會炫耀她所收集的貝殼。"
+          }
+        ]
+      },
+      {
+        "phrase": "show up",
+        "pos": "v.",
+        "zh": "使顯露",
+        "syn": "appear / reveal",
+        "emojis": "🧪🔍🖐️",
+        "caption": "浮現到檯面上＝顯露出來",
+        "examples": [
+          {
+            "en": "The detective put a chemical on the paper, and the fingerprints **showed up**.",
+            "zh": "偵探在紙上塗了化學試劑，指紋就顯示了出來。"
+          }
+        ]
+      },
+      {
+        "phrase": "show in/out",
+        "pos": "v.",
+        "zh": "領進(或領出)",
+        "syn": "usher",
+        "emojis": "🤵🚪➡️",
+        "caption": "引領人看清方向＝領進領出",
+        "examples": [
+          {
+            "en": "The usher **showed** us **in** to our seats.",
+            "zh": "引座員領我們入座。"
+          },
+          {
+            "en": "The guards **showed** the visitors **out**.",
+            "zh": "警衛領著客人出去了。"
+          }
+        ]
+      },
+      {
+        "phrase": "steal the show",
+        "pos": "v.",
+        "zh": "搶鏡頭，出風頭",
+        "syn": "outshine",
+        "emojis": "🎭🌟📸",
+        "caption": "把整場秀偷走＝搶盡風頭",
+        "examples": [
+          {
+            "en": "I wouldn't like to **steal the show** on this occasion.",
+            "zh": "我可不願意在這種場合出風頭。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "be on display",
+        "zh": "展出"
+      },
+      {
+        "en": "bring out",
+        "zh": "顯露"
+      },
+      {
+        "en": "show around",
+        "zh": "帶～四處參觀"
+      },
+      {
+        "en": "cut a figure",
+        "zh": "出風頭"
+      }
+    ]
+  },
+  {
+    "num": 230,
+    "word": "shut",
+    "ipa": "[ʃʌt]",
+    "meaning": "v. 關上，閉上，關閉",
+    "hook": "把門或感官「關起來」→ 停業、隔離、圍住或閉眼不理",
+    "cards": [
+      {
+        "phrase": "shut one's eyes/ears to",
+        "pos": "v.",
+        "zh": "不看；不聽",
+        "syn": "ignore",
+        "emojis": "🙈🙉❌",
+        "caption": "關上眼耳當沒見＝不看不聽",
+        "examples": [
+          {
+            "en": "He **shut his eyes to** her faults.",
+            "zh": "他對她的缺點視而不見。"
+          },
+          {
+            "en": "He **shut his ears to** all appeals for help.",
+            "zh": "他對一切求援的呼籲充耳不聞。【appeal [əˈpil] n. 呼籲】"
+          }
+        ]
+      },
+      {
+        "phrase": "shut away",
+        "pos": "v.",
+        "zh": "鎖住，隔絕",
+        "syn": "isolate",
+        "emojis": "🚪🔒📚",
+        "caption": "關進遠離人群處＝鎖住隔絕",
+        "examples": [
+          {
+            "en": "Jim **shut** himself **away** for a month to catch up on his academic work.",
+            "zh": "吉姆為趕寫他的學術著作閉門謝客一個月。【catch up on v. 彌補，趕(工作)】"
+          }
+        ]
+      },
+      {
+        "phrase": "shut down",
+        "pos": "v.",
+        "zh": "完全關閉",
+        "syn": "close down",
+        "emojis": "🏭🔒🛑",
+        "caption": "拉下鐵門徹底關＝完全關閉",
+        "examples": [
+          {
+            "en": "The factory **shuts down** for three weeks every summer.",
+            "zh": "每年夏季這工廠休息3個星期。"
+          }
+        ]
+      },
+      {
+        "phrase": "shut in",
+        "pos": "v.",
+        "zh": "禁閉，圍住",
+        "syn": "enclose",
+        "emojis": "⛰️🏘️⛰️",
+        "caption": "被圍在裡面出不去＝禁閉",
+        "examples": [
+          {
+            "en": "The town is **shut in** by high hills on every side.",
+            "zh": "這城鎮四面環山。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "close up",
+        "zh": "關閉"
+      },
+      {
+        "en": "confine to",
+        "zh": "禁閉；限制～範圍"
+      },
+      {
+        "en": "board up/over",
+        "zh": "(用板)封閉"
+      },
+      {
+        "en": "close one's ears",
+        "zh": "不聽"
+      }
+    ]
+  },
+  {
+    "num": 231,
+    "word": "sign",
+    "ipa": "[saɪn]",
+    "meaning": "v. 簽名(於)，簽署",
+    "hook": "一筆「簽名」留下憑證：簽進來上班、簽出去離開或讓渡",
+    "cards": [
+      {
+        "phrase": "sign away",
+        "pos": "v.",
+        "zh": "簽字放棄(權利等)",
+        "syn": "give up",
+        "emojis": "✍️🏠➡️",
+        "caption": "簽字把權利送走＝簽字放棄",
+        "examples": [
+          {
+            "en": "He **signed away** his share of the house to his daughter.",
+            "zh": "他簽字把他那份房產讓與女兒。"
+          }
+        ]
+      },
+      {
+        "phrase": "sign in",
+        "pos": "v.",
+        "zh": "簽到",
+        "syn": "check in",
+        "emojis": "🏫✍️📋",
+        "caption": "進門簽名報到＝簽到打卡",
+        "examples": [
+          {
+            "en": "Teachers go to the office and **sign in** each morning before going to their classrooms.",
+            "zh": "教師們每天早晨先到辦公室簽到，然後去教室上課。"
+          }
+        ]
+      },
+      {
+        "phrase": "sign out",
+        "pos": "v.",
+        "zh": "簽名登記離開",
+        "syn": "check out",
+        "emojis": "✍️🚪👋",
+        "caption": "簽名記錄離開＝登記離校",
+        "examples": [
+          {
+            "en": "We **signed out** of college on Friday evening and returned on Monday morning.",
+            "zh": "我們星期五晚上登記離校，星期一早上回校。"
+          }
+        ]
+      },
+      {
+        "phrase": "sign on/up",
+        "pos": "v.",
+        "zh": "簽約受雇",
+        "syn": "enlist",
+        "emojis": "🤝✍️💼",
+        "caption": "在合約上簽名＝簽約受雇",
+        "examples": [
+          {
+            "en": "He **signed on** for another six years.",
+            "zh": "他簽約再工作6年。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "clock in",
+        "zh": "簽到，用打卡機記錄上班時間"
+      },
+      {
+        "en": "affix one's name to",
+        "zh": "簽名"
+      },
+      {
+        "en": "check out",
+        "zh": "結帳離開"
+      },
+      {
+        "en": "give up",
+        "zh": "放棄"
+      }
+    ]
+  },
+  {
+    "num": 232,
+    "word": "sit",
+    "ipa": "[sɪt]",
+    "meaning": "v. (使)就座，(使)坐",
+    "hook": "「屁股坐著」的各種姿態：起身、死守、閒坐或坐冷板凳",
+    "cards": [
+      {
+        "phrase": "sit tight",
+        "pos": "v.",
+        "zh": "坐著不動",
+        "syn": "stay put",
+        "emojis": "🪑🔒⏳",
+        "caption": "緊緊坐穩不亂跑＝坐著不動",
+        "examples": [
+          {
+            "en": "Mother told her child to **sit tight** until she comes back.",
+            "zh": "母親告訴孩子坐著不要動，等她回來。"
+          }
+        ]
+      },
+      {
+        "phrase": "sit out",
+        "pos": "v.",
+        "zh": "坐冷板凳，不參加(跳舞)",
+        "syn": "skip",
+        "emojis": "💃❌🪑",
+        "caption": "坐在場邊不下去＝坐冷板凳",
+        "examples": [
+          {
+            "en": "I think I'll **sit out** the next dance; I'm tired.",
+            "zh": "下一支舞我不想跳了，我很累。"
+          }
+        ]
+      },
+      {
+        "phrase": "sit up",
+        "pos": "v.",
+        "zh": "坐起來",
+        "syn": "sit upright",
+        "emojis": "🛏️⬆️👂",
+        "caption": "聽到聲音挺身坐＝坐起身來",
+        "examples": [
+          {
+            "en": "Joe **sat up** when he heard the knock on his bedroom door.",
+            "zh": "喬聽到有人敲寢室的門，就坐起身來。"
+          }
+        ]
+      },
+      {
+        "phrase": "sit about/around",
+        "pos": "v.",
+        "zh": "懶洋洋地閒坐，無所事事",
+        "syn": "lounge around",
+        "emojis": "🛋️😪🕰️",
+        "caption": "到處癱坐發呆＝閒坐無所事",
+        "examples": [
+          {
+            "en": "She **sat around** all day and watched me clean the house.",
+            "zh": "她整天閒坐著看我打掃房子。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "sit in",
+        "zh": "坐某處示威"
+      },
+      {
+        "en": "sit down",
+        "zh": "坐下"
+      },
+      {
+        "en": "sit back and wait",
+        "zh": "坐著等待"
+      },
+      {
+        "en": "have ants in one's pants",
+        "zh": "【口】坐立不安"
+      }
+    ]
+  }
+]

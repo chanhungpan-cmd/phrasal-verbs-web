@@ -1,0 +1,1010 @@
+[
+  {
+    "num": 12,
+    "word": "after",
+    "ipa": "[ˈæftɚ]",
+    "meaning": "prep. 在～之後",
+    "hook": "跟在後頭追→時間接續、依人命名、最後算總帳",
+    "cards": [
+      {
+        "phrase": "name after",
+        "pos": "v.",
+        "zh": "按～命名；與～同名",
+        "syn": "be named for",
+        "emojis": "👶📛👴",
+        "caption": "跟隨長輩名字＝同名",
+        "examples": [
+          {
+            "en": "John was **named after** his uncle.",
+            "zh": "約翰與他叔父同名。"
+          }
+        ]
+      },
+      {
+        "phrase": "after all",
+        "pos": "adv.",
+        "zh": "畢竟",
+        "syn": "anyway",
+        "emojis": "🤔💭💡",
+        "caption": "走到最後才想通＝畢竟",
+        "examples": [
+          {
+            "en": "Don't blame it on him, **after all**, he is a green hand.",
+            "zh": "不要責備他，他畢竟是個新手。"
+          }
+        ]
+      },
+      {
+        "phrase": "day after day",
+        "pos": "adv.",
+        "zh": "日復一日",
+        "syn": "daily",
+        "emojis": "☀️📅🔄",
+        "caption": "一天接一天重複＝日復一日",
+        "examples": [
+          {
+            "en": "Why do you hammer at the subject **day after day**?",
+            "zh": "你為何日復一日地鑽研那個科目？(hammer at v. 敲打；致力於)"
+          }
+        ]
+      },
+      {
+        "phrase": "one after another",
+        "pos": "adv.",
+        "zh": "接連地",
+        "syn": "successively",
+        "emojis": "🚶🚶🚶",
+        "caption": "一個接一個前進＝接連地",
+        "examples": [
+          {
+            "en": "The boys jumped into the pool **one after another**.",
+            "zh": "孩子們相繼地跳進游泳池裡。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "time after time",
+        "zh": "多次、反覆、不斷地"
+      },
+      {
+        "en": "night after night",
+        "zh": "夜復一夜"
+      },
+      {
+        "en": "ask after",
+        "zh": "v. 問候(身體健康)"
+      },
+      {
+        "en": "be after sb./sth.",
+        "zh": "v. 追趕(尋找)某人(物)"
+      }
+    ]
+  },
+  {
+    "num": 13,
+    "word": "again",
+    "ipa": "[əˈgɛn]",
+    "meaning": "adv. 又；再次",
+    "hook": "折返原地重來一次→不時出現、從頭再來、深表贊同",
+    "cards": [
+      {
+        "phrase": "now and again",
+        "pos": "adv.",
+        "zh": "不時",
+        "syn": "occasionally",
+        "emojis": "⏰✨⏰",
+        "caption": "現在出現又再來＝不時",
+        "examples": [
+          {
+            "en": "He threw in a word or two **now and again**.",
+            "zh": "他不時插一兩句話。"
+          }
+        ]
+      },
+      {
+        "phrase": "You can say that again.",
+        "pos": "",
+        "zh": "一點兒也沒錯",
+        "syn": "I totally agree",
+        "emojis": "🗣️👍💯",
+        "caption": "很同意你再說一遍＝沒錯",
+        "examples": [
+          {
+            "en": "A: Shirley is a clever girl. B: **You can say that again**!",
+            "zh": "A：雪莉是個聰明的女孩子。 B：你說得對！"
+          }
+        ]
+      },
+      {
+        "phrase": "all over again",
+        "pos": "adv.",
+        "zh": "重新；再一遍",
+        "syn": "anew",
+        "emojis": "🔄🎨🆕",
+        "caption": "全部重頭再來＝再一遍",
+        "examples": [
+          {
+            "en": "Can't we start **all over again**?",
+            "zh": "我們不能再從頭開始嗎？"
+          }
+        ]
+      },
+      {
+        "phrase": "time and time again",
+        "pos": "adv.",
+        "zh": "反覆",
+        "syn": "repeatedly",
+        "emojis": "📖🔁📖",
+        "caption": "一次又一次重複＝反覆",
+        "examples": [
+          {
+            "en": "A book worth reading once is worth reading **time and time again**.",
+            "zh": "值得一看的書值得你一看再看。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "once again",
+        "zh": "adv. 再一次"
+      },
+      {
+        "en": "as large again as",
+        "zh": "adv. 兩倍於；比～大一倍"
+      },
+      {
+        "en": "half as much/many again as",
+        "zh": "adv. 是～的一倍半、比～多一半"
+      },
+      {
+        "en": "be oneself again",
+        "zh": "v. (身體或精神)恢復正常"
+      }
+    ]
+  },
+  {
+    "num": 14,
+    "word": "age",
+    "ipa": "[edʒ]",
+    "meaning": "n. 年齡",
+    "hook": "時間累積成生命刻度→個人歲數與歷史時代",
+    "cards": [
+      {
+        "phrase": "be/come of age",
+        "pos": "n.",
+        "zh": "成年",
+        "syn": "reach adulthood",
+        "emojis": "🎂🪪🧑",
+        "caption": "到達法定歲數＝成年",
+        "examples": [
+          {
+            "en": "Who can prevent us from getting married now that you **are of age**?",
+            "zh": "既然已成年，誰能阻止我們結婚呢？"
+          }
+        ]
+      },
+      {
+        "phrase": "of all ages",
+        "pos": "n.",
+        "zh": "各年齡層；各時代",
+        "syn": "every generation",
+        "emojis": "👶🧑👴",
+        "caption": "老中青全包＝各年齡層",
+        "examples": [
+          {
+            "en": "Be honest in business and fair to the people **of all ages**.",
+            "zh": "公平交易，童叟無欺。"
+          },
+          {
+            "en": "The work challenges the admiration **of all ages**.",
+            "zh": "這作品值得受各年齡層的人讚賞。"
+          }
+        ]
+      },
+      {
+        "phrase": "under age",
+        "pos": "adj.",
+        "zh": "未成年",
+        "syn": "underage",
+        "emojis": "🧒🚫🍺",
+        "caption": "歲數在門檻之下＝未成年",
+        "examples": [
+          {
+            "en": "If you are **under age**, you can't get into the bar.",
+            "zh": "你若未成年，就不能進酒吧。"
+          }
+        ]
+      },
+      {
+        "phrase": "over age",
+        "pos": "adj.",
+        "zh": "超齡的",
+        "syn": "overage",
+        "emojis": "👴🚫🎖️",
+        "caption": "歲數超過門檻＝超齡",
+        "examples": [
+          {
+            "en": "Jack won't be called up for military service because he is **over age**.",
+            "zh": "傑克不會被徵召服兵役，因他已超齡。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "in all ages",
+        "zh": "adv. 從古至今"
+      },
+      {
+        "en": "act one's age",
+        "zh": "v. 行為和年齡相稱"
+      },
+      {
+        "en": "for ages",
+        "zh": "adv. 很久"
+      },
+      {
+        "en": "bear one's age well",
+        "zh": "v. 不顯得老"
+      }
+    ]
+  },
+  {
+    "num": 15,
+    "word": "agree",
+    "ipa": "[əˈgri]",
+    "meaning": "vi. 同意、贊成～的意見；與～一致、適合",
+    "hook": "a+GREE(悅意)=心意合拍→贊同人/事/協議或適合",
+    "cards": [
+      {
+        "phrase": "agree in",
+        "pos": "v.",
+        "zh": "相合、一致",
+        "syn": "correspond in",
+        "emojis": "🧩✨🧩",
+        "caption": "在某面向合拍＝一致",
+        "examples": [
+          {
+            "en": "The subject of a sentence and its verb must **agree in** number.",
+            "zh": "句子的主詞和動詞的數必須一致。"
+          }
+        ]
+      },
+      {
+        "phrase": "agree on",
+        "pos": "v.",
+        "zh": "同意、協定",
+        "syn": "settle on",
+        "emojis": "🤝📋✅",
+        "caption": "就同一議題拍板＝協定",
+        "examples": [
+          {
+            "en": "As we can't all **agree on** this matter, let's vote on it.",
+            "zh": "大家意見不一，我們表決好了。【vote on v. 表決】"
+          }
+        ]
+      },
+      {
+        "phrase": "agree to",
+        "pos": "v.",
+        "zh": "接受；同意(某事)",
+        "syn": "accept",
+        "emojis": "📄👌🙂",
+        "caption": "點頭接受提案＝同意",
+        "examples": [
+          {
+            "en": "I don't **agree to** your plan.",
+            "zh": "我不同意你的計畫。"
+          }
+        ]
+      },
+      {
+        "phrase": "agree with",
+        "pos": "v.",
+        "zh": "與～相符或一致；適合",
+        "syn": "suit",
+        "emojis": "🗣️🤝🍷",
+        "caption": "與人同心、與胃合拍＝適合",
+        "examples": [
+          {
+            "en": "I quite **agree with** what you say.",
+            "zh": "我相當贊同你所說的。"
+          },
+          {
+            "en": "The liquor did not **agree with** me.",
+            "zh": "這酒不適合我喝。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "agree to differ",
+        "zh": "v. 各自保留不同的意見"
+      },
+      {
+        "en": "beg to differ",
+        "zh": "v. 恕不苟同"
+      },
+      {
+        "en": "disagree with",
+        "zh": "v. 不同意，不一致，不適合"
+      },
+      {
+        "en": "agree like cats and dogs",
+        "zh": "v. 【口】像貓狗一樣合不來，水火不容"
+      }
+    ]
+  },
+  {
+    "num": 16,
+    "word": "aid",
+    "ipa": "[ed]",
+    "meaning": "n. 幫助，援助",
+    "hook": "拉人一把的援手→借助工具、為公益出力或急難相助",
+    "cards": [
+      {
+        "phrase": "by/with the aid of",
+        "pos": "prep.",
+        "zh": "借助，依靠",
+        "syn": "with the help of",
+        "emojis": "🦯🚶🌳",
+        "caption": "靠外物撐住前進＝借助",
+        "examples": [
+          {
+            "en": "He crossed the river **by the aid of** a tree.",
+            "zh": "他借助一棵樹過了河。"
+          },
+          {
+            "en": "He walks **with the aid of** a stick.",
+            "zh": "他靠著一根手杖走路。"
+          }
+        ]
+      },
+      {
+        "phrase": "come to sb.'s aid",
+        "pos": "v.",
+        "zh": "幫助某人",
+        "syn": "help out",
+        "emojis": "🎣🏃🆘",
+        "caption": "趕赴現場拉一把＝援助",
+        "examples": [
+          {
+            "en": "If you hook something truly big we can **come to your aid**.",
+            "zh": "如果你真釣到了大魚，我們會趕去幫你的忙。"
+          }
+        ]
+      },
+      {
+        "phrase": "in aid of",
+        "pos": "prep.",
+        "zh": "作為援助～之用；為了",
+        "syn": "in support of",
+        "emojis": "🎭💝🎗️",
+        "caption": "募款相挺的善舉＝為了援助",
+        "examples": [
+          {
+            "en": "They gave a show **in aid of** charity.",
+            "zh": "他們為贊助慈善事業而舉辦表演會。"
+          },
+          {
+            "en": "What's it all **in aid of**?",
+            "zh": "這是為了什麼目的？"
+          }
+        ]
+      },
+      {
+        "phrase": "call in sb.'s aid",
+        "pos": "v.",
+        "zh": "請某人援助",
+        "syn": "seek help from",
+        "emojis": "📞🙋🆘",
+        "caption": "呼喚外援進場＝請求援助",
+        "examples": [
+          {
+            "en": "He **called in our aid**.",
+            "zh": "他向我們請求援助。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "go to (sb's) aid",
+        "zh": "v. 去援助(某人)"
+      },
+      {
+        "en": "first aid",
+        "zh": "n. (對傷患者的)急救"
+      },
+      {
+        "en": "depend on",
+        "zh": "v. 依靠"
+      },
+      {
+        "en": "with the help of",
+        "zh": "prep. 在～幫助下"
+      }
+    ]
+  },
+  {
+    "num": 17,
+    "word": "air",
+    "ipa": "[ɛr]",
+    "meaning": "n. 空氣；氣氛",
+    "hook": "空氣無形抓不住→懸空未定、白費力氣或假裝派頭",
+    "cards": [
+      {
+        "phrase": "(build) castles in the air",
+        "pos": "",
+        "zh": "空中樓閣，不切實際的計畫",
+        "syn": "daydream",
+        "emojis": "🏰☁️💭",
+        "caption": "蓋在雲端沒地基＝空想",
+        "examples": [
+          {
+            "en": "It's **building castles in the air**.",
+            "zh": "這是空中樓閣，不切實際。"
+          },
+          {
+            "en": "His schemes are just **castles in the air**.",
+            "zh": "他的種種方案均屬空想。"
+          }
+        ]
+      },
+      {
+        "phrase": "in the air",
+        "pos": "adv.",
+        "zh": "(謠言等)在流傳；(計畫等)尚未定案",
+        "syn": "uncertain",
+        "emojis": "🌬️🗣️❓",
+        "caption": "飄在空中未落地＝未定案",
+        "examples": [
+          {
+            "en": "The rumor is **in the air**.",
+            "zh": "謠言在傳播中。"
+          },
+          {
+            "en": "All our plans are **(up) in the air**.",
+            "zh": "我們的計畫還沒有定下來。"
+          }
+        ]
+      },
+      {
+        "phrase": "airs and graces",
+        "pos": "n.",
+        "zh": "裝腔作勢、做作",
+        "syn": "pretension",
+        "emojis": "🎩😒💅",
+        "caption": "擺出虛浮氣派＝裝腔作勢",
+        "examples": [
+          {
+            "en": "The rich man has lost many friends because of his **airs and graces**.",
+            "zh": "那個富人因為架子大，已失去了很多朋友。"
+          }
+        ]
+      },
+      {
+        "phrase": "beat/plow the air",
+        "pos": "v.",
+        "zh": "徒勞無功",
+        "syn": "work in vain",
+        "emojis": "🥊💨😩",
+        "caption": "揮拳打空氣＝白費工夫",
+        "examples": [
+          {
+            "en": "All you are doing is **beating the air**.",
+            "zh": "你正在做的一切都是徒勞無功的。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "assume an air of",
+        "zh": "v. 裝出～的樣子"
+      },
+      {
+        "en": "put on an air of",
+        "zh": "v. 裝出～的樣子"
+      },
+      {
+        "en": "in the balance",
+        "zh": "adv. 懸而未決"
+      },
+      {
+        "en": "live on air",
+        "zh": "v. 【口】喝西北風過日子、餓肚子過活"
+      }
+    ]
+  },
+  {
+    "num": 18,
+    "word": "air",
+    "ipa": "[ɛr]",
+    "meaning": "n. 空氣；氣氛",
+    "hook": "氣流清澈流通→飄然得意、無線電波播送或消散無蹤",
+    "cards": [
+      {
+        "phrase": "walk on air",
+        "pos": "v.",
+        "zh": "飄飄然；洋洋得意",
+        "syn": "be overjoyed",
+        "emojis": "🚶☁️😄",
+        "caption": "踩在雲端飄起來＝得意",
+        "examples": [
+          {
+            "en": "She was **walking on air** after she got the job.",
+            "zh": "找到這份工作後，她顯得格外興奮。"
+          }
+        ]
+      },
+      {
+        "phrase": "clear the air",
+        "pos": "v.",
+        "zh": "使空氣流通；澄清事實、消除誤會",
+        "syn": "resolve misunderstanding",
+        "emojis": "⛈️☀️🤝",
+        "caption": "烏雲散去空氣新＝除誤會",
+        "examples": [
+          {
+            "en": "The storm has **cleared the air**.",
+            "zh": "這場暴雨讓空氣清新了許多。"
+          },
+          {
+            "en": "A frank discussion can help to **clear the air**.",
+            "zh": "坦率的對話有助於消除疑慮。"
+          }
+        ]
+      },
+      {
+        "phrase": "on the air",
+        "pos": "adv.",
+        "zh": "在廣播；播放中",
+        "syn": "broadcasting",
+        "emojis": "🎙️📡🔴",
+        "caption": "訊號傳送空中＝放送中",
+        "examples": [
+          {
+            "en": "The program is **on the air** every day.",
+            "zh": "這個節目每天都播放。"
+          }
+        ]
+      },
+      {
+        "phrase": "vanish into thin air",
+        "pos": "v.",
+        "zh": "完全消失無影無蹤",
+        "syn": "disappear completely",
+        "emojis": "💨😶‍🌫️❓",
+        "caption": "化入稀薄空氣＝無影無蹤",
+        "examples": [
+          {
+            "en": "He has already **vanished into thin air**.",
+            "zh": "他已經消失得無影無蹤。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "off the air",
+        "zh": "adv. 停止廣播"
+      },
+      {
+        "en": "take the air",
+        "zh": "v. 到戶外；透透氣"
+      },
+      {
+        "en": "out of thin air",
+        "zh": "adv. 無中生有地"
+      },
+      {
+        "en": "keep sb. in the air",
+        "zh": "v. 使(某人)進退兩難，沒有著落"
+      }
+    ]
+  },
+  {
+    "num": 19,
+    "word": "alive",
+    "ipa": "[əˈlaɪv]",
+    "meaning": "adj. 活著的；活潑的",
+    "hook": "a+LIVE(活)=充滿生機→活力充沛、敏銳察覺、熱鬧",
+    "cards": [
+      {
+        "phrase": "alive and kicking",
+        "pos": "adj.",
+        "zh": "【口】生氣蓬勃的、精力充沛的",
+        "syn": "healthy and active",
+        "emojis": "💪🦵⚡",
+        "caption": "活著還能踢腿＝精力充沛",
+        "examples": [
+          {
+            "en": "He's still **alive and kicking**.",
+            "zh": "他還是那麼地精力充沛。"
+          }
+        ]
+      },
+      {
+        "phrase": "come alive",
+        "pos": "v.",
+        "zh": "活躍起來",
+        "syn": "become lively",
+        "emojis": "💰👀✨",
+        "caption": "瞬間精神振作＝活躍起來",
+        "examples": [
+          {
+            "en": "When I mentioned money, they **came alive**.",
+            "zh": "我一提起錢，他們的精神就為之一振。"
+          }
+        ]
+      },
+      {
+        "phrase": "be alive to",
+        "pos": "adj.",
+        "zh": "敏感；覺察",
+        "syn": "aware of",
+        "emojis": "🦌👂⚡",
+        "caption": "感官警覺醒著＝敏銳察覺",
+        "examples": [
+          {
+            "en": "Animals **are alive to** sound.",
+            "zh": "動物對聲音敏感。"
+          }
+        ]
+      },
+      {
+        "phrase": "be alive with",
+        "pos": "v.",
+        "zh": "充滿(活動的東西)",
+        "syn": "teeming with",
+        "emojis": "🏙️👥🎉",
+        "caption": "街頭擠滿人潮＝熱鬧充滿",
+        "examples": [
+          {
+            "en": "The street **is** still **alive with** people.",
+            "zh": "街上還是人聲鼎沸。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "keep alive",
+        "zh": "v. 使活著；不使熄滅"
+      },
+      {
+        "en": "look alive",
+        "zh": "v. 【口】注意；快點、趕快；加油"
+      },
+      {
+        "en": "(be) in full swing",
+        "zh": "adv. 活躍地，全力進行地，正起勁地"
+      },
+      {
+        "en": "ball of fire",
+        "zh": "v. 精力充沛的人"
+      }
+    ]
+  },
+  {
+    "num": 20,
+    "word": "all",
+    "ipa": "[ɔl]",
+    "meaning": "adj. 全部的",
+    "hook": "百分之百全投入→全身耳目專注、手腳並用或只差一點",
+    "cards": [
+      {
+        "phrase": "all ears",
+        "pos": "adv.",
+        "zh": "極注意，傾聽",
+        "syn": "attentive",
+        "emojis": "👂👂🎧",
+        "caption": "全身變成耳朵＝專心傾聽",
+        "examples": [
+          {
+            "en": "The students were **all ears** to his speech.",
+            "zh": "學生們都非常認真地聽他的演講。"
+          }
+        ]
+      },
+      {
+        "phrase": "all fours",
+        "pos": "adv.",
+        "zh": "(獸的)四肢；(人的)手腳",
+        "syn": "hands and knees",
+        "emojis": "👶🐾🙇",
+        "caption": "手腳四肢並用＝爬行",
+        "examples": [
+          {
+            "en": "The baby came in on **all fours**.",
+            "zh": "這名嬰兒爬著進來。"
+          }
+        ]
+      },
+      {
+        "phrase": "all but",
+        "pos": "adv.",
+        "zh": "幾乎，差一點",
+        "syn": "almost",
+        "emojis": "🤏💯🚫",
+        "caption": "只差臨門一腳＝幾乎",
+        "examples": [
+          {
+            "en": "It's **all but** impossible.",
+            "zh": "這是幾乎不可能的。"
+          }
+        ]
+      },
+      {
+        "phrase": "all at once",
+        "pos": "adv.",
+        "zh": "突然",
+        "syn": "suddenly",
+        "emojis": "🚪💥⚡",
+        "caption": "一瞬間全發生＝突然",
+        "examples": [
+          {
+            "en": "**All at once** the door opened.",
+            "zh": "門突然開了。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "all eyes",
+        "zh": "adv. 非常留意；全神貫注"
+      },
+      {
+        "en": "all day long",
+        "zh": "adv. 整天"
+      },
+      {
+        "en": "all of a sudden",
+        "zh": "adv. 突然"
+      },
+      {
+        "en": "be all attention",
+        "zh": "v. 十分注意，全神貫注"
+      }
+    ]
+  },
+  {
+    "num": 21,
+    "word": "all",
+    "ipa": "[ɔl]",
+    "meaning": "adj. 全部的",
+    "hook": "把一切算進去→總計、最重要的一切，或推到極限根本",
+    "cards": [
+      {
+        "phrase": "all in all",
+        "pos": "adv. / n.",
+        "zh": "總而言之；頭等重要的東西",
+        "syn": "on the whole",
+        "emojis": "🎨🏆💖",
+        "caption": "全部中最珍貴＝總言之／一切",
+        "examples": [
+          {
+            "en": "**All in all** it had been a great success.",
+            "zh": "總而言之，那已是極大的成功。"
+          },
+          {
+            "en": "Painting became his **all in all**.",
+            "zh": "繪畫成了他的一切。"
+          }
+        ]
+      },
+      {
+        "phrase": "for all I know (care)",
+        "pos": "",
+        "zh": "就我所知",
+        "syn": "as far as I know",
+        "emojis": "🤷💭🔍",
+        "caption": "就我所知全部＝據我所知",
+        "examples": [
+          {
+            "en": "**For all I know**, the matter may have been settled.",
+            "zh": "據我所知，這事或許已解決了。"
+          }
+        ]
+      },
+      {
+        "phrase": "in all",
+        "pos": "adv.",
+        "zh": "總共",
+        "syn": "altogether",
+        "emojis": "💵➕🧾",
+        "caption": "全部加在一起＝總共",
+        "examples": [
+          {
+            "en": "Sixty-five dollars **in all**.",
+            "zh": "總計65美元。"
+          }
+        ]
+      },
+      {
+        "phrase": "at all",
+        "pos": "adv.",
+        "zh": "根本",
+        "syn": "in the least",
+        "emojis": "😌❌😰",
+        "caption": "在任何程度都無＝根本",
+        "examples": [
+          {
+            "en": "He was not **at all** nervous, for he knew what to expect.",
+            "zh": "他心裡有數，根本不緊張。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "after all",
+        "zh": "adv. 畢竟"
+      },
+      {
+        "en": "to sum up",
+        "zh": "adv. 總而言之"
+      },
+      {
+        "en": "root and branch",
+        "zh": "adv. 完全地；徹底地"
+      },
+      {
+        "en": "as far as I know",
+        "zh": "adv. 據我所知"
+      }
+    ]
+  },
+  {
+    "num": 22,
+    "word": "all",
+    "ipa": "[ɔl]",
+    "meaning": "adj. 全部的",
+    "hook": "一次到底不留尾巴→永久、徹底解決或儘管有這一切",
+    "cards": [
+      {
+        "phrase": "once and for all",
+        "pos": "adv.",
+        "zh": "只此一次，最終地",
+        "syn": "decisively",
+        "emojis": "✂️🧶✅",
+        "caption": "一次了結全事＝徹底解決",
+        "examples": [
+          {
+            "en": "The problem must be solved **once and for all**, without leaving any loose ends.",
+            "zh": "問題要徹底解決，不要拖個尾巴。【loose ends n. 未扣牢的一端】"
+          }
+        ]
+      },
+      {
+        "phrase": "for good and all",
+        "pos": "adv.",
+        "zh": "永久地",
+        "syn": "permanently",
+        "emojis": "👋🔒♾️",
+        "caption": "為了永遠徹底＝永久地",
+        "examples": [
+          {
+            "en": "She had hoped to get rid of the disgusting man **for good and all**.",
+            "zh": "她原想永久地把這個討厭的男人趕走。"
+          }
+        ]
+      },
+      {
+        "phrase": "for (with) all that",
+        "pos": "prep.",
+        "zh": "雖然",
+        "syn": "despite that",
+        "emojis": "💎💰😔",
+        "caption": "儘管擁有這一切＝雖然",
+        "examples": [
+          {
+            "en": "He has great power and wealth, but is still unhappy **for all that**.",
+            "zh": "他有錢有勢，儘管如此，但他並不快樂。"
+          }
+        ]
+      },
+      {
+        "phrase": "when all is said (and done)",
+        "pos": "adv.",
+        "zh": "歸根結底；畢竟；結果",
+        "syn": "ultimately",
+        "emojis": "🗣️✅🍚",
+        "caption": "該說該做都完後＝歸根結底",
+        "examples": [
+          {
+            "en": "**When all is said and done**, we still must eat.",
+            "zh": "說到底，我們還是得吃飯。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "not at all",
+        "zh": "adv. 一點也不"
+      },
+      {
+        "en": "forever and ever",
+        "zh": "adv. 永遠"
+      },
+      {
+        "en": "not a bit of it",
+        "zh": "adv. 一點也不"
+      },
+      {
+        "en": "in final analysis",
+        "zh": "adv. 歸根結底"
+      }
+    ]
+  },
+  {
+    "num": 23,
+    "word": "allow",
+    "ipa": "[əˈlaʊ]",
+    "meaning": "vt. 允許；承認",
+    "hook": "ad+LAUD(讚許)=點頭放行→預留體諒或容許",
+    "cards": [
+      {
+        "phrase": "allow for",
+        "pos": "v.",
+        "zh": "慮及；體諒",
+        "syn": "take into account",
+        "emojis": "📦💔🧮",
+        "caption": "為損耗預留空間＝考慮體諒",
+        "examples": [
+          {
+            "en": "In calculating profit, retailers must **allow for** breakage and spoilage.",
+            "zh": "計算利潤時，零售商們必須考慮到破碎和損壞情況。"
+          },
+          {
+            "en": "In judging the quality of his work, we must **allow for** his young age.",
+            "zh": "在評定他的工作品質時，我們必須考慮到他還年輕。"
+          }
+        ]
+      },
+      {
+        "phrase": "allow of",
+        "pos": "v.",
+        "zh": "容許",
+        "syn": "permit of",
+        "emojis": "🔍💡✅",
+        "caption": "事實留下餘地＝容許可能",
+        "examples": [
+          {
+            "en": "The facts **allow of** only one explanation.",
+            "zh": "這些事實只能有一種解釋。"
+          },
+          {
+            "en": "These facts **allow of** many possible interpretations.",
+            "zh": "這些事實有多種可能的解釋。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "permit of",
+        "zh": "v. 【常用於否定句】容許"
+      },
+      {
+        "en": "admit of",
+        "zh": "v. 容許"
+      },
+      {
+        "en": "make allowance for",
+        "zh": "v. 體諒；為～留餘地；顧慮到"
+      },
+      {
+        "en": "in consideration/view of",
+        "zh": "adv. 考慮到；由於"
+      }
+    ]
+  }
+]

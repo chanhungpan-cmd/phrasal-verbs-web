@@ -1,0 +1,1044 @@
+[
+  {
+    "num": 122,
+    "word": "fool",
+    "ipa": "[ful]",
+    "meaning": "n. 愚人  vi. 做傻事，遊蕩",
+    "hook": "fool=傻瓜→像傻瓜般亂晃、浪費時間或戲弄人",
+    "cards": [
+      {
+        "phrase": "make a fool of (sb.)",
+        "pos": "v.",
+        "zh": "愚弄(某人)",
+        "syn": "trick",
+        "emojis": "🤡👉😂",
+        "caption": "把人當小丑＝愚弄出洋相",
+        "examples": [
+          {
+            "en": "Don't **make a fool of** yourself.",
+            "zh": "你別出洋相了。"
+          }
+        ]
+      },
+      {
+        "phrase": "fool about",
+        "pos": "v.",
+        "zh": "閒蕩",
+        "syn": "loaf",
+        "emojis": "🤡🚶🌀",
+        "caption": "到處傻晃無所事事＝閒蕩",
+        "examples": [
+          {
+            "en": "It is ridiculous for you to **fool about** that way.",
+            "zh": "你那樣的混日子實在荒唐。"
+          }
+        ]
+      },
+      {
+        "phrase": "fool away",
+        "pos": "v.",
+        "zh": "浪費，虛度",
+        "syn": "waste",
+        "emojis": "⏳💸💨",
+        "caption": "時間像傻錢般流走＝虛度",
+        "examples": [
+          {
+            "en": "Don't **fool away** your time, there's a lot of work to be done.",
+            "zh": "別浪費時間啦，要做的工作還多呢。"
+          }
+        ]
+      },
+      {
+        "phrase": "fool with",
+        "pos": "v.",
+        "zh": "擺弄，玩弄",
+        "syn": "meddle",
+        "emojis": "🤡🤏🔫",
+        "caption": "隨手亂摸危險物＝擺弄",
+        "examples": [
+          {
+            "en": "Don't **fool with** that gun.",
+            "zh": "別玩弄那支槍。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "dream away",
+        "zh": "虛度"
+      },
+      {
+        "en": "play the fool",
+        "zh": "做蠢事，胡鬧"
+      },
+      {
+        "en": "toy with",
+        "zh": "玩弄"
+      },
+      {
+        "en": "April fool's day",
+        "zh": "愚人節(4月1日)"
+      }
+    ]
+  },
+  {
+    "num": 123,
+    "word": "free",
+    "ipa": "[fri]",
+    "meaning": "adj. 自由的",
+    "hook": "free=自由無拘束→擺脫束縛、輕鬆隨意使用",
+    "cards": [
+      {
+        "phrase": "free of",
+        "pos": "adj.",
+        "zh": "無～的，擺脫～的",
+        "syn": "without",
+        "emojis": "🕊️⛓️✨",
+        "caption": "擺脫沉重鎖鏈＝無～的",
+        "examples": [
+          {
+            "en": "He seemed **free of** the obsession with detail.",
+            "zh": "他不拘小節。"
+          }
+        ]
+      },
+      {
+        "phrase": "make free with",
+        "pos": "v.",
+        "zh": "隨意使用",
+        "syn": "use freely",
+        "emojis": "🚲🔑🙌",
+        "caption": "沒鎖自由騎走＝隨意使用",
+        "examples": [
+          {
+            "en": "You can **make free with** my bicycle any time.",
+            "zh": "你什麼時候使用我的自行車都可以。"
+          }
+        ]
+      },
+      {
+        "phrase": "free and easy",
+        "pos": "adj.",
+        "zh": "隨便的，不拘小節的",
+        "syn": "casual",
+        "emojis": "☕🛋️😌",
+        "caption": "喝茶聊天沒壓力＝隨便輕鬆",
+        "examples": [
+          {
+            "en": "The atmosphere in the office is quite **free and easy**.",
+            "zh": "辦公室的氣氛很輕鬆。"
+          }
+        ]
+      },
+      {
+        "phrase": "free from",
+        "pos": "v.",
+        "zh": "解除，免～的",
+        "syn": "exempt",
+        "emojis": "🛡️🚫🎭",
+        "caption": "卸下偽裝面具＝免於做作",
+        "examples": [
+          {
+            "en": "The acting of the little girl is natural and **free from** affectation.",
+            "zh": "那個小女孩的表演很自然並不做作。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "take it easy",
+        "zh": "輕鬆，從容"
+      },
+      {
+        "en": "release from",
+        "zh": "解除"
+      },
+      {
+        "en": "shake off",
+        "zh": "抖落，擺脫"
+      },
+      {
+        "en": "make use of",
+        "zh": "利用，使用"
+      }
+    ]
+  },
+  {
+    "num": 124,
+    "word": "free",
+    "ipa": "[fri]",
+    "meaning": "adj. 自由的",
+    "hook": "free=免錢又放手→無償可得、放手任人發揮",
+    "cards": [
+      {
+        "phrase": "there's no free lunch",
+        "pos": "phr.",
+        "zh": "沒有免費的午餐；沒有不勞而獲的事",
+        "syn": "",
+        "emojis": "🍱💰🚫",
+        "caption": "天下沒白吃便當＝不勞無獲",
+        "examples": [
+          {
+            "en": "You get what you pay for; **there is no free lunch**.",
+            "zh": "你付什麼代價，就會得到什麼收穫；世間沒有不勞而獲的事。"
+          }
+        ]
+      },
+      {
+        "phrase": "give sb. a free hand/rein",
+        "pos": "v.",
+        "zh": "讓某人自由行動（全權處理），隨心所欲",
+        "syn": "allow freedom",
+        "emojis": "🐎✋🕊️",
+        "caption": "鬆開手中韁繩＝放手任其行",
+        "examples": [
+          {
+            "en": "Father is strict with the children, but Mother **gives** them **free rein**.",
+            "zh": "父親對孩子很嚴，但母親卻任其隨心所欲。"
+          }
+        ]
+      },
+      {
+        "phrase": "for free",
+        "pos": "adv.",
+        "zh": "【口】免費地，無償地",
+        "syn": "gratis",
+        "emojis": "🎁🆓😊",
+        "caption": "免費拿取試用品＝無償獲得",
+        "examples": [
+          {
+            "en": "I got the sample **for free**.",
+            "zh": "我免費得到這樣品。"
+          }
+        ]
+      },
+      {
+        "phrase": "free sb. (up) to do sth.",
+        "pos": "v.",
+        "zh": "讓某人專注做某事",
+        "syn": "enable",
+        "emojis": "📦💨👩‍🏫",
+        "caption": "卸下雜務重擔＝騰出時間",
+        "examples": [
+          {
+            "en": "Taking away the burden of administration will **free** teachers **to** concentrate on teaching.",
+            "zh": "卸掉行政的負擔，老師們就能專注於教學。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "cost sb. an arm and a leg",
+        "zh": "代價高昂，所費不貲"
+      },
+      {
+        "en": "at one's pleasure",
+        "zh": "隨心所欲"
+      },
+      {
+        "en": "feel free to do ~",
+        "zh": "歡迎做～；隨意"
+      }
+    ]
+  },
+  {
+    "num": 125,
+    "word": "gain",
+    "ipa": "[gen]",
+    "meaning": "n. &. v. 獲得，增加",
+    "hook": "gain=一步步獲得更多→領先逼近、贏得人心與目標",
+    "cards": [
+      {
+        "phrase": "gain ground",
+        "pos": "v.",
+        "zh": "進展，發展，壯大",
+        "syn": "advance",
+        "emojis": "⚔️🚩📈",
+        "caption": "搶下更多土地＝向前推進",
+        "examples": [
+          {
+            "en": "The soldier fought hard and began to **gain ground**.",
+            "zh": "士兵們努力奮戰，開始向前推進。"
+          },
+          {
+            "en": "The patient began to **gain ground** as soon as she had good food.",
+            "zh": "這位病人有良好的飲食後，她的病情就開始好轉了。"
+          }
+        ]
+      },
+      {
+        "phrase": "gain on",
+        "pos": "v.",
+        "zh": "逼近，超過，侵蝕",
+        "syn": "catch up",
+        "emojis": "🏇💨🎯",
+        "caption": "距離越追越近＝逼近超過",
+        "examples": [
+          {
+            "en": "The horsemen were rapidly **gaining on** their enemy.",
+            "zh": "騎士們很快就追上了敵人。"
+          },
+          {
+            "en": "Solid embankments have been constructed to prevent the river from **gaining on** the land.",
+            "zh": "人們修築堅固的堤岸，以防止河水對土地的侵蝕。"
+          }
+        ]
+      },
+      {
+        "phrase": "gain one's ends",
+        "pos": "v.",
+        "zh": "達到目的",
+        "syn": "achieve",
+        "emojis": "🎯🏆✊",
+        "caption": "抓緊終點目標＝達成目的",
+        "examples": [
+          {
+            "en": "They hesitated at nothing to **gain their ends**.",
+            "zh": "他們不惜一切來達到目的。"
+          }
+        ]
+      },
+      {
+        "phrase": "gain over",
+        "pos": "v.",
+        "zh": "說服某人，拉攏某人",
+        "syn": "persuade",
+        "emojis": "🗣️🤝💡",
+        "caption": "把人拉到這邊＝說服拉攏",
+        "examples": [
+          {
+            "en": "They at last **gain** me **over** in the debate.",
+            "zh": "他們終於在辯論中說服我了。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "close in upon",
+        "zh": "逼近"
+      },
+      {
+        "en": "go beyond",
+        "zh": "超出"
+      },
+      {
+        "en": "hit the mark",
+        "zh": "達到目的"
+      },
+      {
+        "en": "talk into",
+        "zh": "說服"
+      }
+    ]
+  },
+  {
+    "num": 126,
+    "word": "gather",
+    "ipa": "['gæðɚ]",
+    "meaning": "n. &. v. 聚集",
+    "hook": "gather=收攏聚集→圍成一圈、收拾概括或振作精神",
+    "cards": [
+      {
+        "phrase": "gather oneself up",
+        "pos": "v.",
+        "zh": "鼓起勇氣；振作精神",
+        "syn": "brace up",
+        "emojis": "😮‍💨💪🔥",
+        "caption": "收攏心神挺起腰＝鼓起勇氣",
+        "examples": [
+          {
+            "en": "After the failure, we should **gather ourselves up** to solve these problems.",
+            "zh": "經此失敗，我們應該鼓起勇氣解決這些難題。"
+          }
+        ]
+      },
+      {
+        "phrase": "gather round",
+        "pos": "v.",
+        "zh": "聚集",
+        "syn": "cluster",
+        "emojis": "👥⭕📖",
+        "caption": "大家圍成一圈＝聚集傾聽",
+        "examples": [
+          {
+            "en": "**Gather round**, and I will tell you a story.",
+            "zh": "大家圍過來，我講個故事給大家聽。"
+          }
+        ]
+      },
+      {
+        "phrase": "gather up",
+        "pos": "v.",
+        "zh": "收集起，蜷縮，概括",
+        "syn": "collect",
+        "emojis": "🧳🦵📝",
+        "caption": "東西全收攏起來＝收拾概括",
+        "examples": [
+          {
+            "en": "The people had to **gather up** their few possessions and escaped abroad.",
+            "zh": "人們必須收拾起僅有的一點財產逃到國外。"
+          },
+          {
+            "en": "The title best **gathers up** the subject.",
+            "zh": "這個標題很完整地概括了這個主題。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "get together",
+        "zh": "聚集"
+      },
+      {
+        "en": "sum up",
+        "zh": "計算～的總數，概括，總結"
+      },
+      {
+        "en": "get/pull oneself together",
+        "zh": "鼓起勇氣；振作精神"
+      },
+      {
+        "en": "pluck up one's courage",
+        "zh": "鼓起勇氣"
+      }
+    ]
+  },
+  {
+    "num": 127,
+    "word": "gaze",
+    "ipa": "[gez]",
+    "meaning": "v. 盯，凝",
+    "hook": "gaze=眼睛定住不動→專注凝視、四處張望或目送遠方",
+    "cards": [
+      {
+        "phrase": "gaze at",
+        "pos": "v.",
+        "zh": "盯住",
+        "syn": "stare at",
+        "emojis": "👀💞✨",
+        "caption": "雙眼緊緊鎖定＝深情盯住",
+        "examples": [
+          {
+            "en": "They continued to **gaze at** each other.",
+            "zh": "他們繼續互相凝視著。"
+          }
+        ]
+      },
+      {
+        "phrase": "gaze away",
+        "pos": "v.",
+        "zh": "長時間注視；凝視遠方",
+        "syn": "gaze long",
+        "emojis": "🖼️👀⏳",
+        "caption": "望著畫作發呆許久＝凝視",
+        "examples": [
+          {
+            "en": "I love this painting, and can **gaze away** at it for hours.",
+            "zh": "我喜愛這幅畫，可以一連看上幾個鐘頭。"
+          }
+        ]
+      },
+      {
+        "phrase": "gaze round/around",
+        "pos": "v.",
+        "zh": "左顧右盼",
+        "syn": "look around",
+        "emojis": "👀⬅️➡️",
+        "caption": "眼神四處亂轉＝左顧右盼",
+        "examples": [
+          {
+            "en": "Don't **gaze round**!",
+            "zh": "不要左顧右盼！"
+          }
+        ]
+      },
+      {
+        "phrase": "gaze after (sb.)",
+        "pos": "v.",
+        "zh": "目送(某人)",
+        "syn": "watch depart",
+        "emojis": "👀⛵👋",
+        "caption": "望著帆影遠去＝熱切目送",
+        "examples": [
+          {
+            "en": "With longing eyes I was **gazing after** the lessening sail.",
+            "zh": "我熱切地目送那逐漸縮小的帆影。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "lower/drop one's gaze",
+        "zh": "俯首，低眉"
+      },
+      {
+        "en": "stare at",
+        "zh": "凝視，盯住"
+      },
+      {
+        "en": "see off",
+        "zh": "為(某人)送行"
+      },
+      {
+        "en": "be absorbed in",
+        "zh": "全神貫注於，專心於"
+      }
+    ]
+  },
+  {
+    "num": 128,
+    "word": "gear",
+    "ipa": "[gɪr]",
+    "meaning": "n. 齒輪，傳動裝置  v. 換檔，調整",
+    "hook": "gear=齒輪檔位→降檔減速、升檔衝刺、脫檔就失常",
+    "cards": [
+      {
+        "phrase": "gear down",
+        "pos": "v.",
+        "zh": "換慢速檔，減速",
+        "syn": "slow down",
+        "emojis": "⚙️⬇️🚗",
+        "caption": "轉彎切換低速檔＝減速行駛",
+        "examples": [
+          {
+            "en": "You must **gear down** when you turn a corner.",
+            "zh": "轉彎時必須減速行駛。"
+          }
+        ]
+      },
+      {
+        "phrase": "out of gear",
+        "pos": "adv.",
+        "zh": "脫檔，失常",
+        "syn": "disengaged",
+        "emojis": "⚙️❌💥",
+        "caption": "齒輪卡不住脫落＝失常停擺",
+        "examples": [
+          {
+            "en": "When a car is **out of gear** it cannot run.",
+            "zh": "汽車脫檔後，就不能開動了。"
+          },
+          {
+            "en": "My work has been put **out of gear** by that mishap.",
+            "zh": "我的工作讓這倒楣事給弄亂了。"
+          }
+        ]
+      },
+      {
+        "phrase": "gear up",
+        "pos": "v.",
+        "zh": "換高速檔，促進，增加",
+        "syn": "step up",
+        "emojis": "⚙️⬆️🚀",
+        "caption": "推上高速檔加速＝促進提升",
+        "examples": [
+          {
+            "en": "When you are going fast enough, you will be able to **gear up**.",
+            "zh": "你把車速加快到一定程度，就可以換快檔。"
+          },
+          {
+            "en": "We must **gear up** industry to meet defense needs.",
+            "zh": "我們必須促進工業生產，以滿足防衛需要。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "speed down",
+        "zh": "減速"
+      },
+      {
+        "en": "speed up",
+        "zh": "加速"
+      },
+      {
+        "en": "step up",
+        "zh": "促進；加快"
+      },
+      {
+        "en": "break down",
+        "zh": "(機器)損壞"
+      }
+    ]
+  },
+  {
+    "num": 129,
+    "word": "get",
+    "ipa": "[gɛt]",
+    "meaning": "v. 獲得，到達，變得",
+    "hook": "get=取得並移動到達→跨過對岸、走在前頭、相處進展",
+    "cards": [
+      {
+        "phrase": "get across",
+        "pos": "v.",
+        "zh": "(使)越過，通過，被理解",
+        "syn": "convey",
+        "emojis": "🌉🚶💬",
+        "caption": "話像過橋傳到對岸＝被理解",
+        "examples": [
+          {
+            "en": "The bridge was destroyed, so they couldn't **get across**.",
+            "zh": "橋壞了，所以他們過不去。"
+          },
+          {
+            "en": "Your meaning didn't really **get across**.",
+            "zh": "你的意思沒有被別人真正的理解。"
+          }
+        ]
+      },
+      {
+        "phrase": "get ahead",
+        "pos": "v.",
+        "zh": "(使)走在前面，進步",
+        "syn": "advance",
+        "emojis": "🏃💨🥇",
+        "caption": "衝到最前頭領先＝取得進步",
+        "examples": [
+          {
+            "en": "Let us cut through the wood and **get ahead** of them.",
+            "zh": "我們穿過樹林，抄近路趕在他們前面去。"
+          },
+          {
+            "en": "He really wants to **get ahead**.",
+            "zh": "他真的很想進步。"
+          }
+        ]
+      },
+      {
+        "phrase": "get along",
+        "pos": "v.",
+        "zh": "生活；(with)融洽相處；進展",
+        "syn": "manage",
+        "emojis": "🤝😊🌱",
+        "caption": "並肩同行不衝突＝相處進展",
+        "examples": [
+          {
+            "en": "Kate has such a sweet disposition that anybody can **get along** with her.",
+            "zh": "凱特性格和藹溫柔，任何人都能和她合得來。"
+          },
+          {
+            "en": "How did you **get along** on your driving test?",
+            "zh": "你的駕駛考試進展如何了？"
+          }
+        ]
+      },
+      {
+        "phrase": "get about",
+        "pos": "v.",
+        "zh": "(到處)走動；傳開",
+        "syn": "spread",
+        "emojis": "🚶📢🌐",
+        "caption": "人或消息到處繞＝走動傳開",
+        "examples": [
+          {
+            "en": "Since he broke his legs, he can't **get about**.",
+            "zh": "由於他摔斷腿了，所以不能到處走動。"
+          },
+          {
+            "en": "How long would it take for the news to **get about**?",
+            "zh": "消息傳開需要多少時間？"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "get abroad",
+        "zh": "(消息等)傳開"
+      },
+      {
+        "en": "go after",
+        "zh": "追逐，追求"
+      },
+      {
+        "en": "make progress",
+        "zh": "進步"
+      },
+      {
+        "en": "get on with",
+        "zh": "與～友好相處，繼續"
+      }
+    ]
+  },
+  {
+    "num": 130,
+    "word": "get",
+    "ipa": "[gɛt]",
+    "meaning": "v. 獲得，到達，變得",
+    "hook": "get+方向=移動到位→逃離現場、觸及目標、返回復原",
+    "cards": [
+      {
+        "phrase": "get away",
+        "pos": "v.",
+        "zh": "(from)逃脫，離開",
+        "syn": "escape",
+        "emojis": "🏃💨🚓",
+        "caption": "拔腿甩開追兵＝逃脫離開",
+        "examples": [
+          {
+            "en": "He is skipping from the town to **get away** from the cops.",
+            "zh": "他匆匆出城，以免落在警察手中。"
+          },
+          {
+            "en": "I need to **get away** and rest up a little.",
+            "zh": "我需要離開，然後休息一會。"
+          }
+        ]
+      },
+      {
+        "phrase": "get at",
+        "pos": "v.",
+        "zh": "到達，拿到，瞭解",
+        "syn": "reach",
+        "emojis": "✈️📚💡",
+        "caption": "伸手摸到那一點＝到達瞭解",
+        "examples": [
+          {
+            "en": "I can't **get at** the book on the shelf.",
+            "zh": "我拿不到架子上的書。"
+          },
+          {
+            "en": "I can't **get at** the author's meaning.",
+            "zh": "我不瞭解作者的意思。"
+          }
+        ]
+      },
+      {
+        "phrase": "get by",
+        "pos": "v.",
+        "zh": "通過，混過",
+        "syn": "pass",
+        "emojis": "🚶‍♂️📝😅",
+        "caption": "側身擦邊剛剛好過＝勉強過關",
+        "examples": [
+          {
+            "en": "Move to the right a little, so he can **get by**.",
+            "zh": "往右移一點，這樣他就能通過了。"
+          },
+          {
+            "en": "He should just about **get by** in the exam.",
+            "zh": "他這次考試應該能勉強及格。"
+          }
+        ]
+      },
+      {
+        "phrase": "get back",
+        "pos": "v.",
+        "zh": "回來，恢復，重新(執政)",
+        "syn": "return",
+        "emojis": "🔙👀🏛️",
+        "caption": "轉身回到原點＝歸來恢復",
+        "examples": [
+          {
+            "en": "Bill will manage the telephone switchboard till we **get back**.",
+            "zh": "我們回來前，由比爾管理電話總機。"
+          },
+          {
+            "en": "Later an operation helped her to **get back** part of her sight.",
+            "zh": "後來，動了一次手術使她恢復了部分視力。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "take time off",
+        "zh": "【美】抽出一部分時間"
+      },
+      {
+        "en": "arrive at/in",
+        "zh": "到達"
+      },
+      {
+        "en": "escape from",
+        "zh": "逃脫"
+      },
+      {
+        "en": "come back",
+        "zh": "恢復"
+      }
+    ]
+  },
+  {
+    "num": 131,
+    "word": "get",
+    "ipa": "[gɛt]",
+    "meaning": "v. 獲得，到達，變得",
+    "hook": "get=進入或往下→走進空間、陷入麻煩、沉下心做事或疲憊",
+    "cards": [
+      {
+        "phrase": "get down",
+        "pos": "v.",
+        "zh": "取下；(to)認真(沈潛於某事)；使～疲憊／沮喪",
+        "syn": "depress",
+        "emojis": "🍽️✍️😩",
+        "caption": "拉下來或沉下去＝取下／沮喪",
+        "examples": [
+          {
+            "en": "Let's **get down** to work.",
+            "zh": "讓我們認真工作吧。"
+          },
+          {
+            "en": "The heat was **getting** me **down**.",
+            "zh": "炎熱使我筋疲力盡。"
+          }
+        ]
+      },
+      {
+        "phrase": "get in",
+        "pos": "v.",
+        "zh": "進入，到達，收回",
+        "syn": "enter",
+        "emojis": "🚪✈️💰",
+        "caption": "人車進門錢進袋＝進入收回",
+        "examples": [
+          {
+            "en": "The Union Hall was so crowded that nobody was able to **get in**.",
+            "zh": "聯合大樓內擠得水洩不通，沒人能進入。"
+          },
+          {
+            "en": "What time does the flight **get in**?",
+            "zh": "飛機什麼時候到達？"
+          }
+        ]
+      },
+      {
+        "phrase": "get into",
+        "pos": "v.",
+        "zh": "進入，陷入，穿上",
+        "syn": "put on",
+        "emojis": "🏫🌀🧥",
+        "caption": "鑽進裡面去＝錄取、陷入、穿衣",
+        "examples": [
+          {
+            "en": "Will you **get into** the school?",
+            "zh": "你會被學校錄取嗎？"
+          },
+          {
+            "en": "The first thing I did was to **get into** my down jacket.",
+            "zh": "我做的第一件事是穿上羽絨衣。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "come into",
+        "zh": "進入"
+      },
+      {
+        "en": "run into",
+        "zh": "陷入"
+      },
+      {
+        "en": "come down",
+        "zh": "下來"
+      },
+      {
+        "en": "set out",
+        "zh": "出發"
+      }
+    ]
+  },
+  {
+    "num": 132,
+    "word": "get",
+    "ipa": "[gɛt]",
+    "meaning": "v. 獲得，到達，變得",
+    "hook": "get=突破障礙→走出困境、翻越障礙、熬過難關與抵達",
+    "cards": [
+      {
+        "phrase": "get out",
+        "pos": "v.",
+        "zh": "出去；(of)離開；(of)逃脫",
+        "syn": "leave",
+        "emojis": "🚪🏃💨",
+        "caption": "往門外衝出去＝離開逃脫",
+        "examples": [
+          {
+            "en": "Stop talking like this or **get out**.",
+            "zh": "不要這樣講話，要不就滾出去。"
+          },
+          {
+            "en": "How can I **get out** of this jam?",
+            "zh": "我要怎樣才能擺脫困境呢？"
+          }
+        ]
+      },
+      {
+        "phrase": "get through",
+        "pos": "v.",
+        "zh": "做完，通過，度過",
+        "syn": "finish",
+        "emojis": "📋✅⛈️",
+        "caption": "從頭穿到尾＝做完、通過、熬過",
+        "examples": [
+          {
+            "en": "As soon as I **get through** the work I will join you.",
+            "zh": "我工作一做完就來找你們。"
+          },
+          {
+            "en": "She must make an effort to **get through** the difficulty.",
+            "zh": "她必須努力熬過這一關。"
+          }
+        ]
+      },
+      {
+        "phrase": "get to",
+        "pos": "v.",
+        "zh": "到達，接觸到，開始",
+        "syn": "reach",
+        "emojis": "⛰️🎯💼",
+        "caption": "一路走到終點＝抵達、開始",
+        "examples": [
+          {
+            "en": "Can you **get to** the top of the mountain in one day?",
+            "zh": "你一天的時間能到山頂嗎？"
+          },
+          {
+            "en": "Let's **get to** work.",
+            "zh": "我們開始工作吧。"
+          }
+        ]
+      },
+      {
+        "phrase": "get over",
+        "pos": "v.",
+        "zh": "爬過，克服，恢復",
+        "syn": "overcome",
+        "emojis": "🧱🧗🌈",
+        "caption": "翻越高牆過去＝克服與恢復",
+        "examples": [
+          {
+            "en": "If you give me a hand, I can **get over** the wall.",
+            "zh": "如果你幫我一把，我便能翻過這堵牆。"
+          },
+          {
+            "en": "He will **get over** the shock.",
+            "zh": "他會從驚恐中恢復過來的。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "come back",
+        "zh": "恢復"
+      },
+      {
+        "en": "have done with",
+        "zh": "做完"
+      },
+      {
+        "en": "live/weather through",
+        "zh": "度過"
+      },
+      {
+        "en": "come into contact with",
+        "zh": "接觸到"
+      }
+    ]
+  },
+  {
+    "num": 133,
+    "word": "give",
+    "ipa": "[gɪv]",
+    "meaning": "v. 給",
+    "hook": "give=交出去→送出分發、讓出立場、呈交屈服或朝向某處",
+    "cards": [
+      {
+        "phrase": "give away",
+        "pos": "v.",
+        "zh": "送掉，分發，放棄",
+        "syn": "donate",
+        "emojis": "🎁🏅👋",
+        "caption": "把東西送走＝分發或放棄機會",
+        "examples": [
+          {
+            "en": "He is **giving away** medals at a sports meeting.",
+            "zh": "他正在運動會上分發獎章。"
+          },
+          {
+            "en": "I can never **give away** such a good chance.",
+            "zh": "我絕不能放棄這麼好的機會。"
+          }
+        ]
+      },
+      {
+        "phrase": "give in",
+        "pos": "v.",
+        "zh": "投降，屈服，呈交",
+        "syn": "surrender",
+        "emojis": "🏳️🙇📄",
+        "caption": "把武器或作業交進去＝屈服呈交",
+        "examples": [
+          {
+            "en": "He told me plump that he would not **give in**.",
+            "zh": "他直截了當地告訴我，他不會讓步。"
+          },
+          {
+            "en": "\"Please **give in** your essays now,\" said the teacher.",
+            "zh": "老師說：「現在請你們把你們的作文交給我。」"
+          }
+        ]
+      },
+      {
+        "phrase": "give ground",
+        "pos": "v.",
+        "zh": "退卻，讓步，失利，撤退",
+        "syn": "retreat",
+        "emojis": "🛡️👣⬅️",
+        "caption": "把腳下土地讓出＝退卻讓步",
+        "examples": [
+          {
+            "en": "He refused to **give ground** in the argument.",
+            "zh": "在爭論中他拒絕讓步。"
+          },
+          {
+            "en": "After fighting for a while the troops began to **give ground** slowly.",
+            "zh": "在作戰一陣子後，部隊開始慢慢撤退。"
+          }
+        ]
+      },
+      {
+        "phrase": "give on (to)",
+        "pos": "v.",
+        "zh": "(門、窗等)向著",
+        "syn": "face",
+        "emojis": "🪟➡️🛣️",
+        "caption": "窗戶把視野給向街道＝向著",
+        "examples": [
+          {
+            "en": "The bedroom windows **give on to** the street.",
+            "zh": "臥室的窗戶面向街道。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "hand out",
+        "zh": "分發"
+      },
+      {
+        "en": "revert to",
+        "zh": "歸還，回復到"
+      },
+      {
+        "en": "draw back",
+        "zh": "退卻"
+      },
+      {
+        "en": "hand in",
+        "zh": "交上，呈交"
+      }
+    ]
+  }
+]

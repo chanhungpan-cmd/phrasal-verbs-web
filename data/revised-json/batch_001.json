@@ -1,0 +1,936 @@
+[
+  {
+    "num": 1,
+    "word": "abide",
+    "ipa": "[əˈbaɪd]",
+    "meaning": "vi. 堅持、遵守  vt. 忍受、容忍",
+    "hook": "a+BIDE(停留)=站著不動 → 遵守/忍受",
+    "cards": [
+      {
+        "phrase": "abide by",
+        "pos": "v.",
+        "zh": "遵守",
+        "syn": "obey",
+        "emojis": "🧍📜✅",
+        "caption": "站在規則旁邊＝遵守",
+        "examples": [
+          {
+            "en": "We must **abide by** the contract.",
+            "zh": "我們必須信守合約。"
+          },
+          {
+            "en": "I **abide by** what I said.",
+            "zh": "我講過的話是算數的。"
+          }
+        ]
+      },
+      {
+        "phrase": "can't abide",
+        "pos": "v.",
+        "zh": "無法忍受",
+        "syn": "cannot stand",
+        "emojis": "😣🔊🚫",
+        "caption": "噪音大到待不住＝忍不了",
+        "examples": [
+          {
+            "en": "I **can't abide** people who keep me waiting.",
+            "zh": "我無法忍受叫我久等的人。"
+          },
+          {
+            "en": "I **can't abide** loud noise.",
+            "zh": "我忍受不了吵雜聲。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "keep one's word",
+        "zh": "遵守諾言"
+      },
+      {
+        "en": "comply with",
+        "zh": "遵守、遵照"
+      },
+      {
+        "en": "put up with",
+        "zh": "忍受、容忍"
+      },
+      {
+        "en": "suffer from",
+        "zh": "忍受、遭受"
+      }
+    ]
+  },
+  {
+    "num": 2,
+    "word": "abroad",
+    "ipa": "[əˈbrɔd]",
+    "meaning": "adv. 到國外、在國外；到處、廣泛、遍布",
+    "hook": "a(向)+broad(寬廣)=走向寬廣處→國外/傳遍",
+    "cards": [
+      {
+        "phrase": "be all abroad",
+        "pos": "adv.",
+        "zh": "茫然不解；莫名其妙",
+        "syn": "puzzled",
+        "emojis": "🧭🌊❓",
+        "caption": "流落寬廣大海＝茫然不解",
+        "examples": [
+          {
+            "en": "He **is all abroad** as to how things stack up today.",
+            "zh": "他對形勢到目前的進展一無所知。【stack up v. 加起來，(形勢)進展】"
+          }
+        ]
+      },
+      {
+        "phrase": "from abroad",
+        "pos": "adv.",
+        "zh": "從國外、從海外",
+        "syn": "from overseas",
+        "emojis": "🌍✈️📩",
+        "caption": "越過寬廣海洋寄來＝來自海外",
+        "examples": [
+          {
+            "en": "The news **from abroad** indicate that war is about to begin.",
+            "zh": "來自國外的消息表明戰爭即將開始。"
+          }
+        ]
+      },
+      {
+        "phrase": "get abroad",
+        "pos": "v.",
+        "zh": "(消息等)傳開",
+        "syn": "spread",
+        "emojis": "🗣️💨🌐",
+        "caption": "消息走到寬廣處＝傳開了",
+        "examples": [
+          {
+            "en": "The bad news **got abroad** very quickly.",
+            "zh": "這個壞消息很快傳開了。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "at a loss",
+        "zh": "困惑"
+      },
+      {
+        "en": "at sea",
+        "zh": "迷茫、不知所措"
+      },
+      {
+        "en": "set abroad",
+        "zh": "散播(傳聞)"
+      },
+      {
+        "en": "go abroad",
+        "zh": "出國"
+      }
+    ]
+  },
+  {
+    "num": 3,
+    "word": "absence",
+    "ipa": "[ˈæbsəns]",
+    "meaning": "n. 不在、缺席；缺乏；沒有",
+    "hook": "ab(離)+es(在)+ence=不在場→缺席/缺乏",
+    "cards": [
+      {
+        "phrase": "in somebody's absence",
+        "pos": "adv.",
+        "zh": "(某人)不在時；背地裡",
+        "syn": "while away",
+        "emojis": "👤💨🪑💼",
+        "caption": "本人不在座位時＝背地裡",
+        "examples": [
+          {
+            "en": "John acted as chairman **in his absence**.",
+            "zh": "他不在時，約翰充當主席。【act as v. 擔任】"
+          }
+        ]
+      },
+      {
+        "phrase": "in the absence of",
+        "pos": "prep.",
+        "zh": "缺乏～時；當～不在時",
+        "syn": "lacking",
+        "emojis": "🔍📂❌",
+        "caption": "找不到證據時＝缺乏之際",
+        "examples": [
+          {
+            "en": "**In the absence of** evidence, he was acquitted.",
+            "zh": "因證據不足，他被開釋。【acquit [əˈkwɪt] vt. 宣告無罪】"
+          }
+        ]
+      },
+      {
+        "phrase": "absence from (school; office)",
+        "pos": "n.",
+        "zh": "缺(課)、曠(職)",
+        "syn": "truancy",
+        "emojis": "🏫🪑💨",
+        "caption": "離開學校座位＝缺課曠職",
+        "examples": [
+          {
+            "en": "He could not account for his **absence from** school.",
+            "zh": "他無法說清為何缺課。【account for vt. 說明】"
+          }
+        ]
+      },
+      {
+        "phrase": "absence of mind",
+        "pos": "n.",
+        "zh": "心不在焉",
+        "syn": "inattention",
+        "emojis": "🧠☁️😵",
+        "caption": "心思飛出腦袋＝心不在焉",
+        "examples": [
+          {
+            "en": "He failed in the exam because of his **absence of mind**.",
+            "zh": "他因心不在焉而考試不及格。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "absent without leave (= AWOL)",
+        "zh": "【軍】擅離職守 (簡稱 AWOL)"
+      },
+      {
+        "en": "conspicuous by one's absence",
+        "zh": "因缺席而引人注意"
+      },
+      {
+        "en": "in an absent sort of way",
+        "zh": "心不在焉地；茫然地；恍惚地"
+      }
+    ]
+  },
+  {
+    "num": 4,
+    "word": "aboard",
+    "ipa": "[əˈbɔrd]",
+    "meaning": "adv. 在船(飛機、車)上；上船(飛機、車)靠船邊；(棒球)在壘上",
+    "hook": "a(在)+board(甲板)=踏上甲板→在船/車上",
+    "cards": [
+      {
+        "phrase": "all aboard",
+        "pos": "adv.",
+        "zh": "(對客人)請各位上船(車、飛機)；(對駕駛員)全部上完了(可以出發)",
+        "syn": "everyone on",
+        "emojis": "🚂📢🧑‍🤝‍🧑",
+        "caption": "廣播催促全部登板＝上車囉",
+        "examples": [
+          {
+            "en": "The train's about to leave. **All aboard**!",
+            "zh": "火車馬上就要開了，請各位上車！"
+          }
+        ]
+      },
+      {
+        "phrase": "fall aboard",
+        "pos": "v.",
+        "zh": "與船碰撞",
+        "syn": "collide with",
+        "emojis": "🚢💥⛵",
+        "caption": "失控倒向別船甲板＝撞船",
+        "examples": [
+          {
+            "en": "Steer carefully or you'll **fall aboard** that cargo barge!",
+            "zh": "小心掌舵，否則就會和那艘運貨駁船相撞！"
+          }
+        ]
+      },
+      {
+        "phrase": "go (get) aboard",
+        "pos": "v.",
+        "zh": "上船、上車",
+        "syn": "board",
+        "emojis": "🧳🚶🚢",
+        "caption": "提行李走上甲板＝登船上車",
+        "examples": [
+          {
+            "en": "There goes the siren for passengers to **go aboard**.",
+            "zh": "汽笛響了，旅客們該登船了。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "get off",
+        "zh": "下車"
+      },
+      {
+        "en": "go ashore",
+        "zh": "上岸；登陸"
+      },
+      {
+        "en": "get on",
+        "zh": "上車"
+      },
+      {
+        "en": "let off",
+        "zh": "讓～離開；卸下"
+      }
+    ]
+  },
+  {
+    "num": 5,
+    "word": "abound",
+    "ipa": "[əˈbaʊnd]",
+    "meaning": "vi. 多、大量；存在；富於；充滿",
+    "hook": "ab(強)+ound(浪)=波浪湧出→豐富/充滿",
+    "cards": [
+      {
+        "phrase": "abound in",
+        "pos": "v.",
+        "zh": "富於",
+        "syn": "be rich in",
+        "emojis": "🏞️🐟🐟",
+        "caption": "大河裡面滿滿鮭魚＝富於",
+        "examples": [
+          {
+            "en": "Salmon **abound in** that river.",
+            "zh": "那條河裡有很多鮭魚。"
+          },
+          {
+            "en": "Similar instances **abound in** our company.",
+            "zh": "我們公司類似的事例也很多。"
+          }
+        ]
+      },
+      {
+        "phrase": "abound with",
+        "pos": "v.",
+        "zh": "富於",
+        "syn": "teem with",
+        "emojis": "🏡🌸🌼",
+        "caption": "花園裡開滿鮮花＝充滿著",
+        "examples": [
+          {
+            "en": "The streams **abound with** fishes.",
+            "zh": "河裡魚很多。"
+          },
+          {
+            "en": "The gardens **abound with** flowers.",
+            "zh": "花園裡有很多花。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "a lot of",
+        "zh": "大量的、許多的"
+      },
+      {
+        "en": "be abundant in",
+        "zh": "富於"
+      },
+      {
+        "en": "a large quantity/amount of",
+        "zh": "大量"
+      },
+      {
+        "en": "a great/good deal of",
+        "zh": "許多的、大量的"
+      }
+    ]
+  },
+  {
+    "num": 6,
+    "word": "above",
+    "ipa": "[əˈbʌv]",
+    "meaning": "prep. 在～上方，超出",
+    "hook": "a(在)+bove(上方)=位在正上方→超出/高於",
+    "cards": [
+      {
+        "phrase": "above and beyond",
+        "pos": "prep.",
+        "zh": "大於；多於；遠於",
+        "syn": "exceeding",
+        "emojis": "🚀📈💪",
+        "caption": "飛越職責最高線＝遠遠超出",
+        "examples": [
+          {
+            "en": "an effort **above and beyond** the call of duty",
+            "zh": "超越自己工作範圍所要的努力"
+          }
+        ]
+      },
+      {
+        "phrase": "above all",
+        "pos": "adv.",
+        "zh": "最重要的是；首先；特別是",
+        "syn": "most importantly",
+        "emojis": "🥇⭐☝️",
+        "caption": "排在所有事項最上方＝首先",
+        "examples": [
+          {
+            "en": "**Above all**, I want to thank all my fans for their support.",
+            "zh": "首先，我要感謝所有歌迷對我的支援。"
+          },
+          {
+            "en": "**Above all**, you must be independent.",
+            "zh": "最重要的是，你必須獨立。"
+          }
+        ]
+      },
+      {
+        "phrase": "a cut above",
+        "pos": "prep.",
+        "zh": "【口】高～一等；比～強些",
+        "syn": "superior to",
+        "emojis": "🏆🪜👩",
+        "caption": "在基準線再切高一階＝略勝",
+        "examples": [
+          {
+            "en": "She is **a cut above** the rest.",
+            "zh": "她比其他人略勝一籌。"
+          }
+        ]
+      },
+      {
+        "phrase": "above board",
+        "pos": "adv.",
+        "zh": "公開地；光明正大地",
+        "syn": "open and honest",
+        "emojis": "🃏🤲☀️",
+        "caption": "雙手亮在桌面上＝光明正大",
+        "examples": [
+          {
+            "en": "There's nothing secret about what we're doing; it's all perfectly **above board**.",
+            "zh": "我們做的毫無保密之處，完全是正大光明的。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "first of all",
+        "zh": "首先"
+      },
+      {
+        "en": "in particular",
+        "zh": "特別是、尤其是"
+      },
+      {
+        "en": "beyond/without doubt",
+        "zh": "無疑地；確實地"
+      },
+      {
+        "en": "on the table",
+        "zh": "在桌面上；公開地"
+      }
+    ]
+  },
+  {
+    "num": 7,
+    "word": "above",
+    "ipa": "[əˈbʌv]",
+    "meaning": "prep. 在～上方；超出",
+    "hook": "頭在水面之上(above)=安全不欠債/水準之上",
+    "cards": [
+      {
+        "phrase": "from above",
+        "pos": "adv.",
+        "zh": "自高處；自上級",
+        "syn": "from superiors",
+        "emojis": "🏢👔⬇️",
+        "caption": "指令從高樓層往下傳＝上級",
+        "examples": [
+          {
+            "en": "We just obey orders **from above**.",
+            "zh": "我們只是服從上級的命令。"
+          }
+        ]
+      },
+      {
+        "phrase": "over and above",
+        "pos": "prep.",
+        "zh": "除～之外(還)；在～之上",
+        "syn": "in addition to",
+        "emojis": "💵➕🪙",
+        "caption": "薪資之上再加碼＝除了之外",
+        "examples": [
+          {
+            "en": "The waiters get good tips **over and above** their wages.",
+            "zh": "服務生除了工資外，還有不少小費。"
+          }
+        ]
+      },
+      {
+        "phrase": "keep one's head above water",
+        "pos": "v.",
+        "zh": "不負債",
+        "syn": "stay solvent",
+        "emojis": "🏊🌊😮‍💨",
+        "caption": "頭頂露在水面呼吸＝不負債",
+        "examples": [
+          {
+            "en": "I'm managing to **keep my head above water**, though I'm not earning much.",
+            "zh": "儘管我收入不多，卻能設法不欠債。"
+          }
+        ]
+      },
+      {
+        "phrase": "well above",
+        "pos": "prep.",
+        "zh": "遠高於",
+        "syn": "far exceeding",
+        "emojis": "📊🚀💰",
+        "caption": "數字衝破平均線＝遠高於",
+        "examples": [
+          {
+            "en": "The salaries we offer are **well above** average.",
+            "zh": "我們提供的薪資遠高於平均水平。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "from below",
+        "zh": "自下；從下(面)"
+      },
+      {
+        "en": "in addition to",
+        "zh": "除～之外"
+      },
+      {
+        "en": "keep oneself above water",
+        "zh": "不負債"
+      },
+      {
+        "en": "in advance of",
+        "zh": "優於；較～進步；在～之前"
+      }
+    ]
+  },
+  {
+    "num": 8,
+    "word": "according",
+    "ipa": "[əˈkɔrdɪŋ]",
+    "meaning": "adv. 依照",
+    "hook": "ac(向)+cord(心)=心心相印→一致/依照",
+    "cards": [
+      {
+        "phrase": "according to",
+        "pos": "prep.",
+        "zh": "依照；根據",
+        "syn": "based on",
+        "emojis": "📏✂️🧥",
+        "caption": "看著布料大小剪裁＝依照",
+        "examples": [
+          {
+            "en": "The work was done **according to** her instructs.",
+            "zh": "那工作是依照她的指示做的。"
+          },
+          {
+            "en": "You should cut your coat **according to** your cloth.",
+            "zh": "你應該量布裁衣（量入為出）。"
+          }
+        ]
+      },
+      {
+        "phrase": "according as",
+        "pos": "conj.",
+        "zh": "依照",
+        "syn": "depending on whether",
+        "emojis": "🌡️🔥❄️",
+        "caption": "氣溫一變水銀跟著動＝視乎",
+        "examples": [
+          {
+            "en": "The thermometer rises or falls **according as** the air is hot or cold.",
+            "zh": "溫度計隨著空氣的冷熱而升降。"
+          }
+        ]
+      },
+      {
+        "phrase": "accord with sth.",
+        "pos": "v.",
+        "zh": "符合、一致",
+        "syn": "match",
+        "emojis": "🧩🤝✔️",
+        "caption": "話語和證據拼成一塊＝一致",
+        "examples": [
+          {
+            "en": "What you say does not **accord with** the previous evidence.",
+            "zh": "你所說的與以前的證據不一致。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "in accordance with",
+        "zh": "依照"
+      },
+      {
+        "en": "fit in with",
+        "zh": "一致，符合"
+      },
+      {
+        "en": "in agreement with",
+        "zh": "符合～，依照～，和～一致"
+      },
+      {
+        "en": "coincide with",
+        "zh": "與～一致，與～相符"
+      }
+    ]
+  },
+  {
+    "num": 9,
+    "word": "account",
+    "ipa": "[əˈkaʊnt]",
+    "meaning": "n. 說明；考慮；理由  vi. 說明；總計有",
+    "hook": "ac+count(算帳)=報清帳目→說明/理由/占比例",
+    "cards": [
+      {
+        "phrase": "account for",
+        "pos": "v.",
+        "zh": "說明；占",
+        "syn": "explain",
+        "emojis": "🧾🔍📊",
+        "caption": "對帳說明金額與占比＝解釋",
+        "examples": [
+          {
+            "en": "He was unable to **account for** the deficit in the firm's bank balance.",
+            "zh": "他無法解釋這家公司在銀行的餘額為何不足。"
+          },
+          {
+            "en": "The British **account for** 14% of the immigrant population in Australia.",
+            "zh": "英國人占澳洲移民人口的14%。"
+          }
+        ]
+      },
+      {
+        "phrase": "take into account",
+        "pos": "v.",
+        "zh": "重視；考慮",
+        "syn": "consider",
+        "emojis": "🧠📝⚖️",
+        "caption": "把意見寫進帳本秤量＝考慮",
+        "examples": [
+          {
+            "en": "We should **take into account** the proposals of our parents.",
+            "zh": "我們應該考慮父母的建議。"
+          }
+        ]
+      },
+      {
+        "phrase": "on no account",
+        "pos": "adv.",
+        "zh": "絕不",
+        "syn": "never",
+        "emojis": "🚫🔒☝️",
+        "caption": "任何理由都不准放行＝絕不",
+        "examples": [
+          {
+            "en": "We must **on no account** miss the chance.",
+            "zh": "我們絕不錯過這個機會。"
+          }
+        ]
+      },
+      {
+        "phrase": "on one's account",
+        "pos": "adv.",
+        "zh": "為了某人",
+        "syn": "for one's sake",
+        "emojis": "👤❤️🚶",
+        "caption": "把他的事算在帳上＝為了他",
+        "examples": [
+          {
+            "en": "I only went **on his account**; I didn't really want to go.",
+            "zh": "我只是為了他才去的，並不是真的想去。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "by sb.'s own account",
+        "zh": "根據某人所述"
+      },
+      {
+        "en": "for the sake of",
+        "zh": "為了"
+      },
+      {
+        "en": "in no case",
+        "zh": "絕不"
+      },
+      {
+        "en": "think over",
+        "zh": "考慮"
+      }
+    ]
+  },
+  {
+    "num": 10,
+    "word": "act",
+    "ipa": "[ækt]",
+    "meaning": "n. 動作  v. 行動",
+    "hook": "ACT=動起來/演戲→擔任角色/付諸行動/裝模作樣",
+    "cards": [
+      {
+        "phrase": "act as",
+        "pos": "v.",
+        "zh": "擔任",
+        "syn": "serve as",
+        "emojis": "🐕‍🦺🦯🧑",
+        "caption": "導盲犬上場扮演嚮導＝擔任",
+        "examples": [
+          {
+            "en": "A trained dog can **act as** a guide to a blind person.",
+            "zh": "經過訓練的狗能擔任盲人的嚮導。"
+          }
+        ]
+      },
+      {
+        "phrase": "act out",
+        "pos": "v.",
+        "zh": "將～付諸行動",
+        "syn": "carry out",
+        "emojis": "💡🎬🏃",
+        "caption": "把腦中劇本演出來＝付諸行動",
+        "examples": [
+          {
+            "en": "They are determined to **act out** their ideal.",
+            "zh": "她們決心把自己的理想化為行動。"
+          }
+        ]
+      },
+      {
+        "phrase": "act up",
+        "pos": "v.",
+        "zh": "調皮；運作不正常",
+        "syn": "misbehave",
+        "emojis": "👦😜🚗💨",
+        "caption": "小孩與引擎同時鬧脾氣＝搗蛋",
+        "examples": [
+          {
+            "en": "The children always **act up** when their mother is out.",
+            "zh": "母親不在家時，孩子們總是調皮搗蛋。"
+          },
+          {
+            "en": "The car's engine began to **act up**.",
+            "zh": "汽車的引擎開始出毛病了。"
+          }
+        ]
+      },
+      {
+        "phrase": "put on an act",
+        "pos": "v.",
+        "zh": "裝腔作勢；裝模作樣",
+        "syn": "pretend",
+        "emojis": "🎭😏✨",
+        "caption": "戴上面具演一齣戲＝裝模作樣",
+        "examples": [
+          {
+            "en": "No need to **put on an act**!",
+            "zh": "不要裝神弄鬼！"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "clean up one's act",
+        "zh": "洗心革面"
+      },
+      {
+        "en": "act the fool",
+        "zh": "扮丑角，胡鬧"
+      },
+      {
+        "en": "balancing act",
+        "zh": "平衡作用"
+      },
+      {
+        "en": "catch sb. in the very act (of doing sth.)",
+        "zh": "當場捉到某人"
+      }
+    ]
+  },
+  {
+    "num": 11,
+    "word": "add",
+    "ipa": "[æd]",
+    "meaning": "vi. 加、加起來、增添",
+    "hook": "ad(向)+d(給)=再多給一點→注入/增加/總計",
+    "cards": [
+      {
+        "phrase": "add in",
+        "pos": "v.",
+        "zh": "注入、加入",
+        "syn": "include",
+        "emojis": "🍋🥣🥄",
+        "caption": "擠檸檬汁倒進碗裡＝加入",
+        "examples": [
+          {
+            "en": "You'd better **add in** some lemon juice before mixing the flour with sugar.",
+            "zh": "加糖之前，你最好在麵粉裡加一些檸檬汁。"
+          },
+          {
+            "en": "Please **add in** these items.",
+            "zh": "請加進這幾項。"
+          }
+        ]
+      },
+      {
+        "phrase": "add to",
+        "pos": "v.",
+        "zh": "增加",
+        "syn": "increase",
+        "emojis": "💬➕📄",
+        "caption": "在原本的話上再添補＝增加",
+        "examples": [
+          {
+            "en": "I have nothing to **add to** my earlier statement.",
+            "zh": "我對我先前說的話，沒有什麼要補充的。"
+          }
+        ]
+      },
+      {
+        "phrase": "add up",
+        "pos": "v.",
+        "zh": "加起來",
+        "syn": "sum up",
+        "emojis": "🔢➕🧮",
+        "caption": "把數字一筆筆撥進算盤＝相加",
+        "examples": [
+          {
+            "en": "**Add up** 6, 7 and 8 and you'll get 21.",
+            "zh": "把六、七、八相加，總數是二十一。"
+          }
+        ]
+      },
+      {
+        "phrase": "add up to",
+        "pos": "v.",
+        "zh": "總計達到；說明",
+        "syn": "amount to",
+        "emojis": "📐🔢💯",
+        "caption": "三個角加總剛好達標＝總計",
+        "examples": [
+          {
+            "en": "The three angles of a triangle **add up to** 180°.",
+            "zh": "三角形的三個角總和是一百八十度。"
+          },
+          {
+            "en": "I don't think these facts will **add up to** anything.",
+            "zh": "我認為這些事實不能說明任何問題。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "add on",
+        "zh": "附加"
+      },
+      {
+        "en": "put in",
+        "zh": "加入"
+      },
+      {
+        "en": "stack up",
+        "zh": "堆起來；加起來"
+      },
+      {
+        "en": "add fuel to the flames/fire",
+        "zh": "火上加油"
+      }
+    ]
+  },
+  {
+    "num": 12,
+    "word": "after",
+    "ipa": "[ˈæftɚ]",
+    "meaning": "prep. 在～之後",
+    "hook": "一個接在一個之後(after)→反覆/接連/仿效",
+    "cards": [
+      {
+        "phrase": "name after",
+        "pos": "v.",
+        "zh": "按～命名；與～同名",
+        "syn": "name for",
+        "emojis": "👴📛👶",
+        "caption": "沿用叔父之後取同個名＝同名",
+        "examples": [
+          {
+            "en": "John was **named after** his uncle.",
+            "zh": "約翰與他叔父同名。"
+          }
+        ]
+      },
+      {
+        "phrase": "time after time",
+        "pos": "adv.",
+        "zh": "多次、反覆、不斷地",
+        "syn": "repeatedly",
+        "emojis": "🔁😮✨",
+        "caption": "一次又一次重演驚奇＝不斷地",
+        "examples": [
+          {
+            "en": "The skill you used shocked me **time after time**.",
+            "zh": "你使用的這種技巧一次又一次地使我感到驚訝。"
+          }
+        ]
+      },
+      {
+        "phrase": "after all",
+        "pos": "adv.",
+        "zh": "畢竟",
+        "syn": "nevertheless",
+        "emojis": "🌱🔰🤷",
+        "caption": "想完一切原因後體諒＝畢竟",
+        "examples": [
+          {
+            "en": "Don't blame it on him, **after all**, he is a green hand.",
+            "zh": "不要責備他，他畢竟是個新手。"
+          }
+        ]
+      },
+      {
+        "phrase": "one after another",
+        "pos": "adv.",
+        "zh": "接連地",
+        "syn": "successively",
+        "emojis": "👦💦🏊",
+        "caption": "排成一列一個接一個跳＝接連",
+        "examples": [
+          {
+            "en": "The boys jumped into the pool **one after another**.",
+            "zh": "孩子們相繼地跳進游泳池裡。"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "en": "day after day",
+        "zh": "日復一日"
+      },
+      {
+        "en": "night after night",
+        "zh": "夜復一夜"
+      },
+      {
+        "en": "ask after",
+        "zh": "問候(身體健康)"
+      },
+      {
+        "en": "be after sb./sth.",
+        "zh": "追趕(尋找)某人(物)"
+      }
+    ]
+  }
+]

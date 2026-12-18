@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PhraseMap — Visual Mnemonic Redesign Preview</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', 'Microsoft JhengHei', sans-serif;
+      background: #F4F1EA;
+      color: #1F2937;
+      padding: 2rem 1.5rem 4rem;
+    }
+    header {
+      max-width: 1200px;
+      margin: 0 auto 2rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+    h1 { font-size: 1.75rem; color: #1E5B42; }
+    p.sub { color: #4B5563; margin-top: 0.25rem; }
+    .controls { display: flex; gap: 0.75rem; }
+    button {
+      border: none;
+      padding: 0.65rem 1.15rem;
+      border-radius: 999px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    button:hover { transform: translateY(-1px); box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
+    .btn-primary { background: #1E5B42; color: #fff; }
+    .btn-secondary { background: #fff; color: #1F2937; border: 1px solid #D1D5DB; }
+    .grid {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+      gap: 1.75rem;
+    }
+    .card {
+      background: #fff;
+      border-radius: 20px;
+      padding: 1.25rem;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.06);
+      display: flex;
+      flex-direction: column;
+      gap: 0.9rem;
+    }
+    .card-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .badge {
+      background: #ECFDF5;
+      color: #065F46;
+      padding: 0.25rem 0.7rem;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 700;
+    }
+    .img-wrap {
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid #E5E7EB;
+      background: #FDFBF7;
+    }
+    .img-wrap img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .card-actions {
+      display: flex;
+      justify-content: space-between;
+      gap: 0.5rem;
+    }
+    .card-actions button { flex: 1; font-size: 0.85rem; padding: 0.55rem 0.8rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>✨ PhraseMap — Revised Phrasal Verb Illustrations Preview</h1>
+      <p class="sub" id="previewSubtitle">Before &amp; After comparison for all generated standalone phrasal verb illustrations</p>
+    </div>
+    <div class="controls">
+      <button class="btn-primary" id="toggleAllBtn">👁️ Show Originals</button>
+      <a href="index.html" style="text-decoration:none;"><button class="btn-secondary">← Back to PhraseMap</button></a>
+    </div>
+  </header>
+
+  <main class="grid" id="previewGrid"></main>
+
+  <script src="data/slides-data.js"></script>
+  <script>
+    const allItems = window.PHRASAL_VERBS || [];
+    const slides = allItems
+      .filter(item => item.hasGeneratedImage)
+      .map(item => ({
+        id: String(item.num).padStart(4, '0'),
+        word: item.phrase,
+        definition: item.definition || '',
+        revised: item.standaloneImage || item.image,
+        cardSvg: item.revised,
+        original: item.originalSlide
+      }));
+
+    document.getElementById('previewSubtitle').innerHTML =
+      `Before &amp; After comparison for <strong>${slides.length}</strong> generated phrasal verbs (out of ${allItems.length} total)`;
+
+    let showOriginalAll = false;
+    const grid = document.getElementById('previewGrid');
+
+    function render() {
+      grid.innerHTML = '';
+      if (!slides.length) {
+        grid.innerHTML = '<p style="color:#6B7280;">No revised PNG illustrations generated yet. Run <code>tools/generate_images.py</code> and <code>tools/render_slides.py</code>.</p>';
+        return;
+      }
+      slides.forEach((s, idx) => {
+        const card = document.createElement('div');
+        card.className = 'card';
+        const isOrig = s.showOrig ?? showOriginalAll;
+        card.innerHTML = `
+          <div class="card-head">
+            <div>
+              <strong>#${s.id} ${s.word}</strong>
+              <div style="font-size:0.82rem;color:#6B7280;margin-top:2px;">${s.definition}</div>
+            </div>
+            <span class="badge">${isOrig ? 'Original Slide' : '✨ Revised'}</span>
+          </div>
+          <div class="img-wrap">
+            <img src="${isOrig ? s.original : s.revised}" alt="${s.word}" />
+          </div>
+          <div class="card-actions">
+            <button class="btn-secondary" data-toggle="${idx}">${isOrig ? '✨ View Revised' : '📄 View Original'}</button>
+            <a href="${s.revised}" download="pv_${s.id}.png" style="flex:1;text-decoration:none;">
+              <button class="btn-primary" style="width:100%;">⬇ Download PNG</button>
+            </a>
+          </div>
+        `;
+        grid.appendChild(card);
+      });
+
+      grid.querySelectorAll('[data-toggle]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const i = Number(btn.dataset.toggle);
+          slides[i].showOrig = !(slides[i].showOrig ?? showOriginalAll);
+          render();
+        });
+      });
+    }
+
+    document.getElementById('toggleAllBtn').addEventListener('click', (e) => {
+      showOriginalAll = !showOriginalAll;
+      slides.forEach(s => delete s.showOrig);
+      e.target.textContent = showOriginalAll ? '✨ Show Revised' : '👁️ Show Originals';
+      render();
+    });
+
+    render();
+  </script>
+</body>
+</html>
