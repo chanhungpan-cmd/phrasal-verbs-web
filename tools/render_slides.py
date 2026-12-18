@@ -113,7 +113,7 @@ def split_emojis(emoji_str):
     return ems[:4] or ["💡"]
 
 
-def render_standalone(record, has_png=False):
+def render_standalone(record, img_rel=""):
     """Render a standalone 800x1000 SVG card for a single phrasal verb."""
     num = record["num"]
     slide_num = record["slide_num"]
@@ -153,10 +153,10 @@ def render_standalone(record, has_png=False):
     body.append('<g clip-path="url(#sceneClip)">')
     body.append('<rect x="36" y="138" width="728" height="410" fill="url(#scene)"/>')
 
-    if has_png:
-        png_name = os.path.basename(record["image"])
+    if img_rel:
+        img_name = os.path.basename(img_rel)
         body.append(
-            f'<image href="{escape(png_name)}" x="36" y="138" width="728" height="410" preserveAspectRatio="xMidYMid slice"/>'
+            f'<image href="{escape(img_name)}" x="36" y="138" width="728" height="410" preserveAspectRatio="xMidYMid slice"/>'
         )
     else:
         body.append('<circle cx="700" cy="200" r="46" fill="#fff" opacity="0.55"/>')
@@ -270,17 +270,28 @@ def main():
     manifest_path = write_prompts_manifest(records)
 
     rendered = 0
-    png_count = 0
+    img_count = 0
     js_items = []
 
     for rec in records:
-        png_abs = os.path.join(BASE_DIR, rec["image"])
-        has_png = os.path.exists(png_abs)
-        if has_png:
-            png_count += 1
+        png_rel = rec["image"]
+        scene_rel = os.path.splitext(png_rel)[0] + "_scene.svg"
+        if os.path.exists(os.path.join(BASE_DIR, png_rel)):
+            img_rel = png_rel
+            img_source = "AI Illustrated"
+        elif os.path.exists(os.path.join(BASE_DIR, scene_rel)):
+            img_rel = scene_rel
+            img_source = "Vector Illustration"
+        else:
+            img_rel = ""
+            img_source = ""
+
+        has_img = bool(img_rel)
+        if has_img:
+            img_count += 1
 
         svg_abs = os.path.join(BASE_DIR, rec["svg"])
-        svg = render_standalone(rec, has_png=has_png)
+        svg = render_standalone(rec, img_rel=img_rel)
         with open(svg_abs, "w", encoding="utf-8") as fh:
             fh.write(svg)
         rendered += 1
@@ -298,9 +309,10 @@ def main():
                 "definition": rec["definition"],
                 "example": rec["example_en"],
                 "exampleZh": rec["example_zh"],
-                "image": rec["image"] if has_png else rec["svg"],
-                "standaloneImage": rec["image"],
-                "hasGeneratedImage": has_png,
+                "image": img_rel if has_img else rec["svg"],
+                "standaloneImage": img_rel if has_img else rec["image"],
+                "hasGeneratedImage": has_img,
+                "imageSource": img_source,
                 "revised": rec["svg"],
                 "originalSlide": rec["original_slide"],
                 "prompt": rec["prompt"],
@@ -317,7 +329,7 @@ def main():
 
     print(
         f"Rendered {rendered} standalone phrasal verb cards "
-        f"(embedded PNGs: {png_count}, prompts manifest: {manifest_path})"
+        f"(embedded images: {img_count}, prompts manifest: {manifest_path})"
     )
 
 

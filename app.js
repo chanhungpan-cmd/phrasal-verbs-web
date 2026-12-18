@@ -26,6 +26,13 @@
     return s.image;
   }
 
+  function getImgExt(path) {
+    const lower = String(path || "").toLowerCase();
+    if (lower.endsWith(".svg")) return "svg";
+    if (lower.endsWith(".jpg") || lower.endsWith(".jpeg")) return "jpg";
+    return "png";
+  }
+
   function escapeHtml(str) {
     return String(str || "")
       .replace(/&/g, "&amp;")
@@ -43,6 +50,9 @@
           ${s.exampleZh ? `<div class="flashcard-example-zh">${escapeHtml(s.exampleZh)}</div>` : ""}
         </div>`
       : "";
+    const creditHtml = (s.imageSource && s.imageSource !== "AI Illustrated" && s.imageSource !== "Vector Illustration")
+      ? `<div class="flashcard-credit">Photo: ${escapeHtml(s.imageSource)} (Wikimedia / Wikipedia, Free License)</div>`
+      : "";
     return `
       <div class="flashcard-caption">
         <div class="flashcard-caption-head">
@@ -51,6 +61,7 @@
           ${synHtml}
         </div>
         ${exHtml}
+        ${creditHtml}
       </div>
     `;
   }
@@ -133,8 +144,9 @@
       const toggleBtnHtml = s.originalSlide
         ? `<button type="button" class="card-action-btn" data-toggle-orig="1">${isOrig ? "✨ View Revised" : "📄 Original"}</button>`
         : "";
+      const imgExt = getImgExt(s.standaloneImage);
       const downloadBtnHtml = s.hasGeneratedImage && s.standaloneImage
-        ? `<a href="${escapeHtml(s.standaloneImage)}" download="${escapeHtml(s.id)}.png" class="card-action-btn primary" data-download-png="1">⬇ PNG</a>`
+        ? `<a href="${escapeHtml(s.standaloneImage)}" download="${escapeHtml(s.id)}.${imgExt}" class="card-action-btn primary" data-download-png="1">⬇ ${imgExt.toUpperCase()}</a>`
         : "";
 
       card.innerHTML = `
@@ -183,8 +195,9 @@
     const modeLabel = showOrig
       ? " · 📄 Original Slide"
       : (s.hasGeneratedImage ? " · ✨ Revised Illustration" : " · SVG Card");
+    const modalExt = getImgExt(s.standaloneImage);
     const downloadHtml = s.hasGeneratedImage && s.standaloneImage
-      ? `<a href="${escapeHtml(s.standaloneImage)}" download="${escapeHtml(s.id)}.png" class="btn-chip" style="text-decoration:none;">⬇ Download PNG</a>`
+      ? `<a href="${escapeHtml(s.standaloneImage)}" download="${escapeHtml(s.id)}.${modalExt}" class="btn-chip" style="text-decoration:none;">⬇ Download ${modalExt.toUpperCase()}</a>`
       : "";
     const captionHtml = !showOrig && s.hasGeneratedImage ? buildCaptionHtml(s) : "";
 
@@ -370,7 +383,7 @@
   const revisedCount = SLIDES.filter((s) => s.hasGeneratedImage).length;
   const onlyRevisedBtn = document.getElementById("onlyRevisedBtn");
   if (onlyRevisedBtn) {
-    onlyRevisedBtn.textContent = `🎨 Revised Only (${revisedCount})`;
+    onlyRevisedBtn.textContent = `🎨 Illustrated Only (${revisedCount})`;
     onlyRevisedBtn.addEventListener("click", (e) => {
       onlyRevised = !onlyRevised;
       e.target.dataset.active = String(onlyRevised);

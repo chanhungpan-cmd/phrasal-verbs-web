@@ -96,52 +96,66 @@
   </header>
 
   <main class="grid" id="previewGrid"></main>
+  <div style="max-width:1200px;margin:2rem auto 0;text-align:center;">
+    <button class="btn-secondary" id="loadMorePreviewBtn" style="display:none;padding:0.75rem 1.5rem;">Load More Illustrations</button>
+  </div>
 
   <script src="data/slides-data.js"></script>
   <script>
     const allItems = window.PHRASAL_VERBS || [];
     const slides = allItems
       .filter(item => item.hasGeneratedImage)
-      .map(item => ({
-        id: String(item.num).padStart(4, '0'),
-        word: item.phrase,
-        definition: item.definition || '',
-        revised: item.standaloneImage || item.image,
-        cardSvg: item.revised,
-        original: item.originalSlide
-      }));
+      .map(item => {
+        const imgPath = item.standaloneImage || item.image;
+        const lower = String(imgPath || '').toLowerCase();
+        const ext = lower.endsWith('.svg') ? 'svg' : (lower.endsWith('.jpg') ? 'jpg' : 'png');
+        return {
+          id: String(item.num).padStart(4, '0'),
+          word: item.phrase,
+          definition: item.definition || '',
+          revised: imgPath,
+          ext: ext,
+          source: item.imageSource || '',
+          cardSvg: item.revised,
+          original: item.originalSlide
+        };
+      });
 
     document.getElementById('previewSubtitle').innerHTML =
-      `Before &amp; After comparison for <strong>${slides.length}</strong> generated phrasal verbs (out of ${allItems.length} total)`;
+      `Before &amp; After comparison for <strong>${slides.length}</strong> illustrated phrasal verbs (out of ${allItems.length} total)`;
 
     let showOriginalAll = false;
+    let visibleLimit = 48;
     const grid = document.getElementById('previewGrid');
+    const loadMoreBtn = document.getElementById('loadMorePreviewBtn');
 
     function render() {
       grid.innerHTML = '';
       if (!slides.length) {
-        grid.innerHTML = '<p style="color:#6B7280;">No revised PNG illustrations generated yet. Run <code>tools/generate_images.py</code> and <code>tools/render_slides.py</code>.</p>';
+        grid.innerHTML = '<p style="color:#6B7280;">No revised illustrations generated yet. Run <code>tools/fetch_free_images.py</code> and <code>tools/render_slides.py</code>.</p>';
+        loadMoreBtn.style.display = 'none';
         return;
       }
-      slides.forEach((s, idx) => {
+      slides.slice(0, visibleLimit).forEach((s, idx) => {
         const card = document.createElement('div');
         card.className = 'card';
         const isOrig = s.showOrig ?? showOriginalAll;
+        const badgeText = isOrig ? 'Original Slide' : (s.source === 'AI Illustrated' ? '✨ AI Revised' : '🎨 Vector Scene');
         card.innerHTML = `
           <div class="card-head">
             <div>
               <strong>#${s.id} ${s.word}</strong>
               <div style="font-size:0.82rem;color:#6B7280;margin-top:2px;">${s.definition}</div>
             </div>
-            <span class="badge">${isOrig ? 'Original Slide' : '✨ Revised'}</span>
+            <span class="badge">${badgeText}</span>
           </div>
           <div class="img-wrap">
-            <img src="${isOrig ? s.original : s.revised}" alt="${s.word}" />
+            <img src="${isOrig ? s.original : s.revised}" alt="${s.word}" loading="lazy" />
           </div>
           <div class="card-actions">
             <button class="btn-secondary" data-toggle="${idx}">${isOrig ? '✨ View Revised' : '📄 View Original'}</button>
-            <a href="${s.revised}" download="pv_${s.id}.png" style="flex:1;text-decoration:none;">
-              <button class="btn-primary" style="width:100%;">⬇ Download PNG</button>
+            <a href="${s.revised}" download="pv_${s.id}.${s.ext}" style="flex:1;text-decoration:none;">
+              <button class="btn-primary" style="width:100%;">⬇ Download Image</button>
             </a>
           </div>
         `;
@@ -155,7 +169,19 @@
           render();
         });
       });
+
+      if (visibleLimit < slides.length) {
+        loadMoreBtn.style.display = 'inline-block';
+        loadMoreBtn.textContent = `Load More (${Math.min(visibleLimit, slides.length)} / ${slides.length} shown)`;
+      } else {
+        loadMoreBtn.style.display = 'none';
+      }
     }
+
+    loadMoreBtn.addEventListener('click', () => {
+      visibleLimit += 48;
+      render();
+    });
 
     document.getElementById('toggleAllBtn').addEventListener('click', (e) => {
       showOriginalAll = !showOriginalAll;

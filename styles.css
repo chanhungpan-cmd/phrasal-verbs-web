@@ -170,6 +170,7 @@ body {
 .flashcard-example { background: var(--surface); border-radius: 10px; padding: 0.65rem 0.85rem; border: 1px solid var(--border); }
 .flashcard-example-en { font-size: 0.95rem; font-weight: 600; color: var(--ink); }
 .flashcard-example-zh { font-size: 0.85rem; color: var(--ink-muted); margin-top: 0.2rem; }
+.flashcard-credit { font-size: 0.74rem; color: var(--ink-muted); margin-top: 0.45rem; }
 
 .slide-footer { padding: 0.65rem 0.9rem; display: flex; align-items: center; justify-content: space-between; font-size: 0.82rem; color: var(--ink-muted); }
 .load-more-wrap { text-align: center; margin-top: 2rem; }
